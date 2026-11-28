@@ -1,10 +1,40 @@
 {
-  "generated_at": "2026-11-28T13:33:35.027991+00:00",
+  "generated_at": "2026-11-28T21:17:34.571135+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
   "kept_items": 21,
   "dropped_items": 4,
   "decisions": [
+    {
+      "keep": true,
+      "reason": "EV article kept because no routine-consumer trigger matched",
+      "title": "De Xpeng G9L heeft zijn L dubbel en dwars verdiend",
+      "link": "https://www.autoweek.nl/autotests/artikel/de-xpeng-g9l-heeft-zijn-l-dubbel-en-dwars-verdiend/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "xpeng"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "De Ford Puma Gen-E doet wat de Kona eerder deed, maar dan op kleinere schaal",
+      "link": "https://www.autoweek.nl/autotests/artikel/de-ford-puma-gen-e-doet-wat-de-kona-eerder-deed-maar-dan-op-kleinere-schaal/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [
+          "rijbereik"
+        ],
+        "routine_product": []
+      }
+    },
     {
       "keep": true,
       "reason": "non-EV car news",
@@ -341,34 +371,6 @@
         "exceptional": [],
         "boring": [],
         "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "'Als ik een B-Kadett zie, word ik toch altijd weer een beetje week'",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/als-ik-een-b-kadett-zie-word-ik-toch-altijd-weer-een-beetje-week/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Waarom je dit jaar nog een nieuwe auto moet kopen: maand eerder op kenteken kan ruim €500 schelen",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/waarom-je-dit-jaar-nog-een-nieuwe-auto-moet-kopen-een-maand-eerder-op-kenteken-kan-ruim-e500-schelen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "nieuwe "
-        ]
       }
     }
   ]

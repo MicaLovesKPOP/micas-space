@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-29T10:57:09.681321+00:00",
+  "generated_at": "2026-11-29T19:10:57.537147+00:00",
   "sources": [
     {
       "name": "AutoWeek core",
       "url": "/home/runner/work/micas-space/micas-space/feeds/autoweek/autoweek-filtered.xml",
       "status": "ok",
-      "items": 22
+      "items": 23
     },
     {
       "name": "Autoblog",
@@ -104,6 +104,92 @@
     }
   ],
   "decisions": [
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Formule 1 in Qatar: Pechvogel Russell ziet weer winst aan zijn neus voorbijgaan",
+      "link": "https://www.autoblog.nl/nieuws/formule-1-in-qatar-pechvogel-russell-ziet-weer-winst-aan-zijn-neus-voorbijgaan",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "EV-extra",
+      "title": "Mercedes vindt EV's te saai en komt met meest nutteloze oplossing",
+      "link": "https://www.autoblog.nl/nieuws/mercedes-vindt-ev-s-te-saai-en-komt-met-meest-nutteloze-oplossing",
+      "details": {
+        "ev": [
+          "elektrisch",
+          "ev"
+        ]
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Deze Amsterdamse rapper haalt een opvallend verstandige nieuwe auto op",
+      "link": "https://www.autoblog.nl/nieuws/deze-amsterdamse-rapper-haalt-een-opvallend-verstandige-nieuwe-auto-op",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Jos Verstappen crasht hard in Spa Rally, en dan wordt het nog erger",
+      "link": "https://www.autoblog.nl/nieuws/jos-verstappen-crasht-hard-in-spa-rally-en-dan-wordt-het-nog-erger",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "EV-extra",
+      "title": "Deze EV-fabrikant test zijn batterij op een manier die je niet eerder zag",
+      "link": "https://www.autoblog.nl/nieuws/chinese-fabrikant-test-ev-batterij-met-wel-heel-explosieve-methode",
+      "details": {
+        "ev": [
+          "elektrisch",
+          "ev"
+        ]
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Enige Daytona SP3 op Nederlands kenteken mag nog naar buiten in de herfst",
+      "link": "https://www.autoblog.nl/nieuws/nederlandse-daytona-sp3-durft-nog-naar-buiten-in-de-herfst",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Dit is het waanzinnige wagenpark van de nieuwe Top Gear-presentator",
+      "link": "https://www.autoblog.nl/nieuws/dit-is-het-waanzinnige-wagenpark-van-de-nieuwe-top-gear-presentator",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
     {
       "source": "Autoblog",
       "keep": false,
@@ -306,85 +392,6 @@
       "details": {
         "ev": [
           "elektrisch"
-        ]
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": true,
-      "reason": "Autoblog mijn auto",
-      "title": "Leesvoer: Waarom deze 911-veteraan de overstap maakte naar een nieuwere 911",
-      "link": "https://www.autoblog.nl/nieuws/leesvoer-waarom-deze-911-veteraan-de-overstap-maakte-naar-een-nieuwere-911"
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "F1 GP van Qatar 2026: tijden en alles wat je moet weten",
-      "link": "https://www.autoblog.nl/nieuws/f1-gp-van-qatar-2026-tijden-en-alles-wat-je-moet-weten",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Deze dikke Range Rover op Marktplaats komt van een bekende YouTuber!",
-      "link": "https://www.autoblog.nl/nieuws/koop-de-dikke-range-rover-van-gio-op-marktplaats",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Heterdaadje: man breekt in bij auto van de wijkagent",
-      "link": "https://www.autoblog.nl/nieuws/heterdaadje-man-breekt-in-bij-auto-van-de-wijkagent",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Non-hybride LaFerrari met bekende eerste eigenaar te koop in Nederland!",
-      "link": "https://www.autoblog.nl/nieuws/laferrari-met-unieke-aandrijflijn-staat-te-koop-in-nederland",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Oud vs. nieuw: Volkswagen T-Roc R",
-      "link": "https://www.autoblog.nl/nieuws/oud-vs-nieuw-volkswagen-t-roc-r",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "EV-extra",
-      "title": "12.000 km in de Lucid Air Pure. Een bak ellende, of stiekem toch een goede auto?",
-      "link": "https://www.autoblog.nl/nieuws/12-000-km-in-de-lucid-air-pure-een-bak-ellende-of-stiekem-toch-een-goede-auto",
-      "details": {
-        "ev": [
-          "lucid"
         ]
       }
     },
@@ -1006,15 +1013,22 @@
       "source": "Hagerty Maintenance & Tech",
       "keep": true,
       "reason": "maintenance & tech",
-      "title": "Can You Rebuild a Modern Alternator at Home?",
-      "link": "https://www.hagerty.com/media/maintenance-and-tech/can-you-rebuild-a-modern-alternator-at-home/"
+      "title": "Piston Slap: Restoring a Classic From GM Canada?",
+      "link": "https://www.hagerty.com/media/advice/piston-slap/piston-slap-restoring-a-classic-from-gm-canada/"
     },
     {
       "source": "Hagerty Maintenance & Tech",
       "keep": false,
       "reason": "navigatie/sectielink, geen artikel",
-      "title": "Kyle Smith",
-      "link": "https://www.hagerty.com/media/author/kyle-smith/"
+      "title": "Sajeev Mehta",
+      "link": "https://www.hagerty.com/media/author/sajeev-mehta/"
+    },
+    {
+      "source": "Hagerty Maintenance & Tech",
+      "keep": false,
+      "reason": "navigatie/sectielink, geen artikel",
+      "title": "Restoration",
+      "link": "https://www.hagerty.com/media/tags/restoration/"
     },
     {
       "source": "Hagerty Maintenance & Tech",
@@ -1027,8 +1041,22 @@
       "source": "Hagerty Maintenance & Tech",
       "keep": false,
       "reason": "navigatie/sectielink, geen artikel",
-      "title": "Magazine",
-      "link": "https://www.hagerty.com/media/tags/magazine/"
+      "title": "Piston Slap",
+      "link": "https://www.hagerty.com/media/tags/piston-slap/"
+    },
+    {
+      "source": "Hagerty Maintenance & Tech",
+      "keep": true,
+      "reason": "maintenance & tech",
+      "title": "Can You Rebuild a Modern Alternator at Home?",
+      "link": "https://www.hagerty.com/media/maintenance-and-tech/can-you-rebuild-a-modern-alternator-at-home/"
+    },
+    {
+      "source": "Hagerty Maintenance & Tech",
+      "keep": false,
+      "reason": "navigatie/sectielink, geen artikel",
+      "title": "Kyle Smith",
+      "link": "https://www.hagerty.com/media/author/kyle-smith/"
     },
     {
       "source": "Hagerty Maintenance & Tech",
@@ -1050,27 +1078,6 @@
       "reason": "maintenance & tech",
       "title": "4 Ways to Prepare for Your Classic Car’s (Nervous) Breakdown",
       "link": "https://www.hagerty.com/media/maintenance-and-tech/4-ways-to-prepare-for-your-classic-cars-nervous-breakdown/"
-    },
-    {
-      "source": "Hagerty Maintenance & Tech",
-      "keep": true,
-      "reason": "maintenance & tech",
-      "title": "Watch David Freiburger Fix Everything Wrong With His Crop Duster 383",
-      "link": "https://www.hagerty.com/media/maintenance-and-tech/watch-david-freiburger-fix-everything-wrong-with-his-cropduster-383/"
-    },
-    {
-      "source": "Hagerty Maintenance & Tech",
-      "keep": true,
-      "reason": "maintenance & tech",
-      "title": "5 Best Practices for Keeping Your Car Alive",
-      "link": "https://www.hagerty.com/media/maintenance-and-tech/5-best-practices-for-keeping-your-car-alive/"
-    },
-    {
-      "source": "Hagerty Maintenance & Tech",
-      "keep": true,
-      "reason": "maintenance & tech",
-      "title": "Piston Slap: Getting Familiar with MLS Gaskets",
-      "link": "https://www.hagerty.com/media/advice/piston-slap/piston-slap-getting-familiar-with-mls-gaskets/"
     },
     {
       "source": "Hagerty Buyer's Guides",
@@ -1130,6 +1137,6 @@
     }
   ],
   "duplicates": [],
-  "input_items": 82,
-  "output_items": 82
+  "input_items": 80,
+  "output_items": 80
 }

@@ -1,10 +1,66 @@
 {
-  "generated_at": "2026-11-29T10:57:05.107129+00:00",
+  "generated_at": "2026-11-29T19:10:52.891695+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
-  "kept_items": 22,
-  "dropped_items": 3,
+  "kept_items": 23,
+  "dropped_items": 2,
   "decisions": [
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Appen achter het stuur: zo gevaarlijk is dat",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/appen-achter-het-stuur-zo-gevaarlijk-is-dat/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Langzaam, krap, maar bovenal enorm genieten: dit zijn de ervaringen van 2CV-rijders",
+      "link": "https://www.autoweek.nl/autotests/artikel/langzaam-krap-maar-bovenal-enorm-genieten-dit-zijn-de-ervaringen-van-2cv-rijders/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [
+          "conceptauto"
+        ],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "De Alpine A310 V6 voelt meer als een sportwagen, ook al heeft deze Porsche 924 een turbo",
+      "link": "https://www.autoweek.nl/autotests/artikel/de-alpine-a310-v6-voelt-meer-als-een-sportwagen-ook-al-heeft-deze-porsche-924-een-turbo/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "EV article kept because no routine-consumer trigger matched",
+      "title": "Ook de Zeekr 7GT is ziek snel, nog sneller dan onze snelste duurtester tot nu toe",
+      "link": "https://www.autoweek.nl/autotests/artikel/ook-de-zeekr-7gt-is-ziek-snel-nog-sneller-dan-onze-snelste-duurtester-tot-nu-toe-en-de-fabrieksopgave/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "zeekr"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
     {
       "keep": true,
       "reason": "non-EV car news",
@@ -309,62 +365,6 @@
           "actieradius",
           "rijbereik"
         ],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": false,
-      "reason": "routine EV product/update coverage",
-      "title": "Met deze nieuwe Hyundai kun je net als met een Nio een lege accu omwisselen voor een volle",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/hyundai-mercury-deze-elektrische-hyundai-kan-net-als-een-nio-zijn-accu-wisselen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "nio "
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "nieuwe "
-        ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Voor het eerst komt er ook in de stad een trajectcontrole",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/voor-het-eerst-komt-er-ook-in-de-stad-een-trajectcontrole/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Stellantis legt fabrieken stil vanwege hoge kosten",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/stellantis-legt-fabrieken-stil-vanwege-hoge-kosten/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Deze vijf goedkope auto's hebben stoelverwarming",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/deze-vijf-goedkope-autos-hebben-stoelverwarming/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
         "routine_product": []
       }
     }

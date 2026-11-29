@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-29T02:36:48.864619+00:00",
+  "generated_at": "2026-11-29T10:57:09.681321+00:00",
   "sources": [
     {
       "name": "AutoWeek core",
       "url": "/home/runner/work/micas-space/micas-space/feeds/autoweek/autoweek-filtered.xml",
       "status": "ok",
-      "items": 21
+      "items": 22
     },
     {
       "name": "Autoblog",
@@ -104,6 +104,49 @@
     }
   ],
   "decisions": [
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Deze Audi A1 op Marktplaats zit nog in de verpakking",
+      "link": "https://www.autoblog.nl/nieuws/deze-audi-a1-op-marktplaats-zit-nog-in-de-verpakking",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "De afslag net iets te hard nemen",
+      "link": "https://www.autoblog.nl/video/de-afslag-net-iets-te-hard-nemen",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Oud vs. nieuw: Ferrari Challenge Stradale",
+      "link": "https://www.autoblog.nl/nieuws/oud-vs-nieuw-ferrari-challenge-stradale",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": true,
+      "reason": "Autoblog #mijnauto",
+      "title": "Het bijzondere verhaal achter Willems BMW M3 Touring #MijnAuto",
+      "link": "https://www.autoblog.nl/video/het-bijzondere-verhaal-achter-willems-bmw-m3-touring-mijnauto"
+    },
     {
       "source": "Autoblog",
       "keep": false,
@@ -343,54 +386,6 @@
         "ev": [
           "lucid"
         ]
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "De Golf GTI 1976 viert de handbak, maar deze auto's ook!",
-      "link": "https://www.autoblog.nl/nieuws/de-golf-gti-1976-viert-de-handbak-maar-deze-auto-s-ook",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Urus aan de kant: deze Italiaanse SUV heeft een V12 met 2.100+ pk!",
-      "link": "https://www.autoblog.nl/nieuws/giamaro-albor-is-een-italiaanse-super-suv-met-7-0-liter-v12",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Verkeersboetes worden nóg duurder",
-      "link": "https://www.autoblog.nl/video/verkeersboetes-worden-nog-duurder",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Blijf weg uit Den Haag! Ik herhaal: blijf weg uit Den Haag!",
-      "link": "https://www.autoblog.nl/nieuws/blijf-weg-van-de-a44-ik-herhaal-blijf-weg-van-de-a44",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
       }
     },
     {
@@ -1135,6 +1130,6 @@
     }
   ],
   "duplicates": [],
-  "input_items": 80,
-  "output_items": 80
+  "input_items": 82,
+  "output_items": 82
 }

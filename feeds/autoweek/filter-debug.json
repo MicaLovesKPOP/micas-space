@@ -1,10 +1,49 @@
 {
-  "generated_at": "2026-11-29T02:36:44.723809+00:00",
+  "generated_at": "2026-11-29T10:57:05.107129+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
-  "kept_items": 21,
-  "dropped_items": 4,
+  "kept_items": 22,
+  "dropped_items": 3,
   "decisions": [
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Frans' Prelude schitterde tien jaar geleden in Klokje Rond, het was zijn leukste auto ooit",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/frans-prelude-schitterde-10-jaar-geleden-in-klokje-rond-het-was-zijn-leukste-auto-ooit/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Ook al is Lada een 'moeilijk' merk, deze liefhebbers delen hun liefde voor Lada's al 40 jaar",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/ook-al-is-lada-een-moeilijk-merk-deze-liefhebbers-delen-hun-liefde-voor-ladas-al-40-jaar/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Deze MPV avant la lettre is minder duur dan een Volkswagen T1 maar rijdt stukken beter",
+      "link": "https://www.autoweek.nl/autotests/artikel/deze-mpv-avant-la-lettre-is-minder-duur-dan-een-volkswagen-t1-maar-rijdt-stukken-beter/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
     {
       "keep": true,
       "reason": "EV article kept because no routine-consumer trigger matched",
@@ -321,50 +360,6 @@
       "reason": "non-EV car news",
       "title": "Deze vijf goedkope auto's hebben stoelverwarming",
       "link": "https://www.autoweek.nl/autonieuws/artikel/deze-vijf-goedkope-autos-hebben-stoelverwarming/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Plug-in hybride Geely Monjaro verlegt geen grenzen maar doet ook weinig verkeerd",
-      "link": "https://www.autoweek.nl/autotests/artikel/geely-monjaro-verlegt-geen-grenzen-maar-doet-ook-weinig-verkeerd/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": false,
-      "reason": "routine EV consumer/review/charging/range content",
-      "title": "Xpeng L05: goedkoper dan de G6, duurder dan de L03",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/xpeng-l05-goedkoper-dan-de-g6-duurder-dan-de-l03/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "xpeng"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [
-          "goedkoper",
-          "duurder"
-        ],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Met deze Peugeot 205 gaan we terug naar het begin - In het Wild",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/met-deze-peugeot-205-gaan-we-terug-naar-het-begin-in-het-wild/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
       "matches": {
         "ev": [],
         "major": [],

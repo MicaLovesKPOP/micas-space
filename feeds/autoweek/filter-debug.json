@@ -1,10 +1,79 @@
 {
-  "generated_at": "2026-11-30T01:17:47.151067+00:00",
+  "generated_at": "2026-11-30T10:33:16.869533+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
-  "kept_items": 23,
-  "dropped_items": 2,
+  "kept_items": 25,
+  "dropped_items": 0,
   "decisions": [
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Novitec geeft Ferrari 296 Speciale een gouden randje",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/novitec-geeft-ferrari-296-speciale-een-gouden-randje/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "EV article kept because no routine-consumer trigger matched",
+      "title": "Grote verkoopgroei verwacht in Duitsland, vooral bij elektrische auto's",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/grote-verkoopgroei-verwacht-in-duitsland-vooral-bij-elektrische-autos/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "elektrisch"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "EU stelt verandering uitstootregels voor hybride auto's uit",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/eu-stelt-verandering-uitstootregels-voor-hybride-autos-uit/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Euro 7: de autoregels zijn veranderd",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/vandaag-veranderen-de-europese-autoregels/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Nieuwe Nissan Terrano is grote ruige plug-in hybride",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/nieuwe-nissan-terrano-is-grote-ruige-plug-in-hybride/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": [
+          "nieuwe "
+        ]
+      }
+    },
     {
       "keep": true,
       "reason": "non-EV car news",
@@ -288,84 +357,6 @@
         "routine_product": [
           "facelift"
         ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Benzine is duur: dit zijn de zuinigste benzineauto's die je in Nederland kunt kopen",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/dit-zijn-de-zuinigste-nieuwe-autos-met-een-benzinemotor/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "in nederland"
-        ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Deze zeventien jaar oude Nissan is opeens een plug-in hybride",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/deze-zeventien-jaar-oude-nissan-is-opeens-een-plug-in-hybride/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "De vernieuwde Honda Accord kijkt alsof de zon heel laag staat",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/de-vernieuwde-honda-accord-kijkt-alsof-de-zon-heel-laag-staat/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "vernieuwde "
-        ]
-      }
-    },
-    {
-      "keep": false,
-      "reason": "routine EV consumer/review/charging/range content",
-      "title": "Werkgevers sturen aan op thuis- en kantoorladen van elektrische leaseauto in plaats van snelladen",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/werkgevers-sturen-aan-op-thuis-en-kantoorladen-van-elektrische-leaseauto-in-plaats-van-snelladen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "elektrisch"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [
-          "snelladen"
-        ],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": false,
-      "reason": "routine EV consumer/review/charging/range content",
-      "title": "De elektrische Mercedes-Benz GLA krijgt een nieuw tussenmaatje met actieradius van 550 kilometer",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/de-elektrische-mercedes-benz-gla-krijgt-een-nieuw-tussenmaatje-met-actieradius-van-550-kilometer/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "elektrisch"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [
-          "actieradius",
-          "rijbereik"
-        ],
-        "routine_product": []
       }
     }
   ]

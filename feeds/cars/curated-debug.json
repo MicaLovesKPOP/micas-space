@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-30T01:17:51.743574+00:00",
+  "generated_at": "2026-11-30T10:33:22.840624+00:00",
   "sources": [
     {
       "name": "AutoWeek core",
       "url": "/home/runner/work/micas-space/micas-space/feeds/autoweek/autoweek-filtered.xml",
       "status": "ok",
-      "items": 23
+      "items": 25
     },
     {
       "name": "Autoblog",
@@ -104,6 +104,105 @@
     }
   ],
   "decisions": [
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Rijden door een anti-drone tunnel in Oekraïne",
+      "link": "https://www.autoblog.nl/video/rijden-door-een-anti-drone-tunnel-in-oekraine",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Dit is hoe Isack Hadjar de GP van Qatar verpestte voor Max Verstappen",
+      "link": "https://www.autoblog.nl/nieuws/dit-is-hoe-isack-hadjar-de-gp-van-qatar-verpestte-voor-max-verstappen",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Duitse politie krijgt een dikke Brabus G-Klasse voorgeschoteld",
+      "link": "https://www.autoblog.nl/nieuws/brabus-bouwt-dikke-g-klasse-voor-de-polizei",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Tanken in Duitsland heeft vanaf 1 januari geen zin meer",
+      "link": "https://www.autoblog.nl/nieuws/tanken-in-duitsland-vanaf-1-januari-dit-verandert-er-aan-de-pomp",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": [
+          "accijns"
+        ]
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Voor Nederlanders met diepe zakken: Novitec Ferrari 296 Speciale",
+      "link": "https://www.autoblog.nl/nieuws/novitec-maakt-ferrari-296-speciale-helemaal-af",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Deze perfecte V12-supercar komt er misschien niet door een jaloerse ex",
+      "link": "https://www.autoblog.nl/nieuws/mclaren-vindt-deze-gma-s1-teveel-op-een-mclaren-f1-lijken-en-spant-rechtszaak-aan",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "EV-extra",
+      "title": "EU zet strengere PHEV-regels voorlopig in de ijskast",
+      "link": "https://www.autoblog.nl/nieuws/eu-stelt-strengere-phev-uitstootregels-uit-tot-2030",
+      "details": {
+        "ev": [
+          "actieradius",
+          "elektrisch"
+        ]
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "EV-extra",
+      "title": "Auto's, ook elektrisch, moeten vanaf nu nog schoner zijn",
+      "link": "https://www.autoblog.nl/nieuws/euro-7-geldt-nu-ook-elektrische-auto-s-krijgen-strengere-eisen",
+      "details": {
+        "ev": [
+          "elektrisch"
+        ]
+      }
+    },
     {
       "source": "Autoblog",
       "keep": false,
@@ -292,107 +391,6 @@
         "feature": [],
         "tags": [],
         "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "De geheime Porsche van Michael Schumacher zoekt een nieuwe eigenaar",
-      "link": "https://www.autoblog.nl/nieuws/de-verboden-porsche-carrera-gt-van-michael-schumacher-wordt-geveild",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Blijf weg van de Coenbrug, ik herhaal, blijf weg!!",
-      "link": "https://www.autoblog.nl/nieuws/blijf-weg-van-de-a8-ik-herhaal-blijf-weg",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": [
-          "belasting"
-        ]
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Een lekker opgewarmd uitlaatje",
-      "link": "https://www.autoblog.nl/video/een-lekker-opgewarmd-uitlaatje",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "EV-extra",
-      "title": "In Frankrijk kan je EV opladen op een rode dag duurder zijn dan tanken",
-      "link": "https://www.autoblog.nl/nieuws/als-je-niet-oplet-in-frankrijk-kan-opladen-duurder-zijn-dan-tanken",
-      "details": {
-        "ev": [
-          "ev"
-        ]
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Dure grap in de pitstraat: Red Bull op de bon na pijnlijk moment in Qatar",
-      "link": "https://www.autoblog.nl/nieuws/dure-grap-in-de-pitstraat-red-bull-op-de-bon-na-pijnlijk-moment-in-qatar",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Kabinet wil serieuze hervorming van autobelastingen: wat staat ons te wachten?",
-      "link": "https://www.autoblog.nl/nieuws/kabinet-wil-serieuze-hervorming-van-autobelastingen-wat-staat-ons-te-wachten",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": [
-          "kabinet",
-          "belasting"
-        ]
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Is het veiliger om te zachte banden te hebben in de winter?",
-      "link": "https://www.autoblog.nl/nieuws/moet-je-juist-harde-of-zachte-banden-hebben-in-de-winter",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "EV-extra",
-      "title": "Elektrisch naar je werk, tanken op vakantie: Volvo XC60 T8 (2027) #test",
-      "link": "https://www.autoblog.nl/nieuws/volvo-xc60-t8-2027-tot-200-km-elektrisch-en-gewoon-tanken",
-      "details": {
-        "ev": [
-          "elektrisch"
-        ]
       }
     },
     {
@@ -859,6 +857,13 @@
       "source": "PistonHeads Spotted",
       "keep": true,
       "reason": "Spotted / Brave Pill",
+      "title": "Caterham Seven Miami Special Edition | Spotted",
+      "link": "https://www.pistonheads.com/regulars/ph-spottedykywt/caterham-seven-miami-special-edition--spotted/51965"
+    },
+    {
+      "source": "PistonHeads Spotted",
+      "keep": true,
+      "reason": "Spotted / Brave Pill",
       "title": "The last bonafide AMG V8 at less than £10k?",
       "link": "https://www.pistonheads.com/regulars/ph-spottedykywt/the-last-bonafide-amg-v8-at-less-than-10k/51964"
     },
@@ -959,13 +964,6 @@
       "reason": "Spotted / Brave Pill",
       "title": "Jaguar XE SV Project 8 | PH Auction Block",
       "link": "https://www.pistonheads.com/regulars/ph-spottedykywt/jaguar-xe-sv-project-8--ph-auction-block/51894"
-    },
-    {
-      "source": "PistonHeads Spotted",
-      "keep": true,
-      "reason": "Spotted / Brave Pill",
-      "title": "£10k Mazda MX-5 (ND) | Spotted",
-      "link": "https://www.pistonheads.com/regulars/ph-spottedykywt/-10k-mazda-mx-5-nd--spotted/51888"
     },
     {
       "source": "Hagerty Automotive History",
@@ -1137,6 +1135,6 @@
     }
   ],
   "duplicates": [],
-  "input_items": 80,
-  "output_items": 80
+  "input_items": 82,
+  "output_items": 82
 }

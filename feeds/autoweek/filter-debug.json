@@ -1,10 +1,104 @@
 {
-  "generated_at": "2026-11-30T23:39:52.000305+00:00",
+  "generated_at": "2026-12-01T12:10:47.762753+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
-  "kept_items": 25,
-  "dropped_items": 0,
+  "kept_items": 24,
+  "dropped_items": 1,
   "decisions": [
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Ford stopt Duitse productie na zwakke vraag naar Explorer en Capri",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/ford-stopt-duitse-productie-na-zwakke-vraag-naar-explorer-en-capri/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [
+          "stopzet"
+        ],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "exceptional enthusiast/performance EV story",
+      "title": "Loodzware elektrische SUV breekt record en rijdt ruim 1.000 kilometer zonder bijladen",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/loodzware-elektrische-suv-breekt-record-en-rijdt-ruim-1-000-kilometer-zonder-bijladen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "elektrisch"
+        ],
+        "major": [],
+        "exceptional": [
+          "record"
+        ],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": false,
+      "reason": "routine EV product/update coverage",
+      "title": "EV's domineren bij verkoop nieuwe auto's in november",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/evs-domineren-bij-verkoop-nieuwe-autos-in-november/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "ev"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": [
+          "nieuwe "
+        ]
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Nieuwe KGM Rexton heeft echt niets meer met SsangYong te maken",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/nieuwe-kgm-rexton-heeft-echt-niets-meer-met-ssangyong-te-maken/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": [
+          "nieuwe "
+        ]
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Hemi-V8 meer dan terug: 'nieuwe generatie in de maak'",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/hemi-v8-meer-dan-terug-nieuwe-generatie-in-de-maak/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": [
+          "nieuwe "
+        ]
+      }
+    },
+    {
+      "keep": true,
+      "reason": "EV article kept because no routine-consumer trigger matched",
+      "title": "BYD Whale: de grootste BYD spoelt aan als gigantische MPV!",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/byd-whale-de-grootste-byd-spoelt-aan-als-gigantische-mpv/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "byd"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
     {
       "keep": true,
       "reason": "non-EV car news",
@@ -266,93 +360,6 @@
       "link": "https://www.autoweek.nl/autonieuws/artikel/ook-al-is-lada-een-moeilijk-merk-deze-liefhebbers-delen-hun-liefde-voor-ladas-al-40-jaar/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
       "matches": {
         "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Deze MPV avant la lettre is minder duur dan een Volkswagen T1 maar rijdt stukken beter",
-      "link": "https://www.autoweek.nl/autotests/artikel/deze-mpv-avant-la-lettre-is-minder-duur-dan-een-volkswagen-t1-maar-rijdt-stukken-beter/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "EV article kept because no routine-consumer trigger matched",
-      "title": "De Xpeng G9L heeft zijn L dubbel en dwars verdiend",
-      "link": "https://www.autoweek.nl/autotests/artikel/de-xpeng-g9l-heeft-zijn-l-dubbel-en-dwars-verdiend/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "xpeng"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "De Ford Puma Gen-E doet wat de Kona eerder deed, maar dan op kleinere schaal",
-      "link": "https://www.autoweek.nl/autotests/artikel/de-ford-puma-gen-e-doet-wat-de-kona-eerder-deed-maar-dan-op-kleinere-schaal/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [
-          "rijbereik"
-        ],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Ook als je geen caravan hoeft te trekken is de Toyota RAV4 Plug-in Hybrid 300 AWD fijner dan de 270",
-      "link": "https://www.autoweek.nl/autotests/artikel/ook-als-je-geen-caravan-hoeft-te-trekken-is-de-toyota-rav4-plug-in-hybrid-300-fijner-dan-de-270-al-is-fwd-indrukwekkend-zuinig/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [
-          "kost €",
-          "bestellen"
-        ],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Naast de GTI Edition 30 is de Volkswagen Golf GTI Edition 50 een waar feest",
-      "link": "https://www.autoweek.nl/autotests/artikel/naast-de-gti-edition-30-is-de-volkswagen-golf-gti-edition-50-een-waar-feest/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "EV article kept because no routine-consumer trigger matched",
-      "title": "Met deze Opel is de relatie van Stellantis en Leapmotor niet langer platonisch - Vooruitblik",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/met-deze-opel-is-de-relatie-van-stellantis-en-leapmotor-niet-langer-platonisch-vooruitblik/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "leapmotor"
-        ],
         "major": [],
         "exceptional": [],
         "boring": [],

@@ -1,10 +1,207 @@
 {
-  "generated_at": "2026-12-02T10:46:33.222186+00:00",
+  "generated_at": "2026-12-03T13:18:05.691503+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
-  "kept_items": 22,
-  "dropped_items": 3,
+  "kept_items": 21,
+  "dropped_items": 4,
   "decisions": [
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Nieuwe Audi RS6 laat duidelijk geluid horen op de Nürburgring",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/nieuwe-audi-rs6-laat-duidelijk-geluid-horen-op-de-nurburgring/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [
+          "nürburgring"
+        ],
+        "boring": [],
+        "routine_product": [
+          "nieuwe "
+        ]
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Kia viert Europese productiejubileum",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/kia-viert-europese-productiejubileum/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Deze Fiat shockeert met extreem slecht botsproefresultaat: 'Onacceptabel!'",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/deze-fiat-shockeert-met-extreem-slecht-botsproefresultaat-onacceptabel/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Verkeersveiligheid verslechtert: 8.500 ernstig gewonden",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/verkeersveiligheid-verslechtert-8-500-ernstig-gewonden/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Hyundai Santa Fe vernieuwd: veel de prullenmand in",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/hyundai-santa-fe-vernieuwd-maar-niet-minder-markant/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Benzine is voor het eerst in twee maanden weer duurder geworden",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/de-benzineprijs-stijgt-voor-het-eerst-in-bijna-twee-maanden/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [
+          "duurder"
+        ],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Kabinet wil minder verkeersslachtoffers, meer snelheidscontroles",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/kabinet-wil-minder-verkeersslachtoffers-meer-snelheidscontroles/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "De Chinese auto waar TikTok zich mee heeft bemoeid, komt mogelijk naar Europa",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/de-chinese-auto-waar-tiktok-zich-mee-heeft-bemoeid-komt-mogelijk-naar-europa/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Ronde tankbedragen populairder om hoge brandstofprijs",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/ronde-tankbedragen-populairder-om-hoge-brandstofprijs/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": false,
+      "reason": "routine EV consumer/review/charging/range content",
+      "title": "Hybride Mercedes-Benz GLA is duizenden euro's duurder dan de elektrische",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/mild-hybride-mercedes-benz-gla-is-duurder-dan-de-sterkere-elektrische-gla/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "elektrisch"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [
+          "duurder",
+          "bestellen"
+        ],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Jornt rijdt deze exclusieve Saab 9-5 Hirsch Troll R: 'Ik heb altijd een nieuwe turbo bij me'",
+      "link": "https://www.autoweek.nl/autotests/artikel/jornt-rijdt-deze-exclusieve-saab-9-5-hirsch-troll-r-ik-heb-altijd-een-nieuwe-turbo-bij-me/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": [
+          "nieuwe "
+        ]
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Met deze 'jonge' Mini kan de lente niet snel genoeg komen - Liefhebber Gezocht",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/met-deze-jonge-mini-kan-de-lente-niet-snel-genoeg-komen-liefhebber-gezocht/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "EV article kept because no routine-consumer trigger matched",
+      "title": "Het is nu helemaal klaar voor de Polestar 2: succesnummer wordt volgend jaar vernieuwd",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/het-is-nu-helemaal-klaar-voor-de-polestar-2-succesnummer-wordt-volgend-jaar-vernieuwd/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "polestar"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Einde van productie Explorer en Capri kost Ford miljarden",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/einde-van-productie-explorer-en-capri-kost-ford-miljarden/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
     {
       "keep": true,
       "reason": "non-EV car news",
@@ -168,208 +365,6 @@
         "routine_product": [
           "nieuwe "
         ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Nieuwe KGM Rexton heeft echt niets meer met SsangYong te maken",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/nieuwe-kgm-rexton-heeft-echt-niets-meer-met-ssangyong-te-maken/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "nieuwe "
-        ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Hemi-V8 meer dan terug: 'nieuwe generatie in de maak'",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/hemi-v8-meer-dan-terug-nieuwe-generatie-in-de-maak/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "nieuwe "
-        ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "EV article kept because no routine-consumer trigger matched",
-      "title": "BYD Whale: de grootste BYD spoelt aan als gigantische MPV!",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/byd-whale-de-grootste-byd-spoelt-aan-als-gigantische-mpv/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "byd"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "De Volvo PV544 was altijd al een originele keuze - In het wild",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/de-volvo-pv544-was-altijd-al-een-originele-keuze-in-het-wild/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Djoko (65) reed al 500.000 km in zijn Renault Mégane Coupé: 'Ik rij ieder jaar naar Griekenland'",
-      "link": "https://www.autoweek.nl/autotests/artikel/djoko-65-reed-al-500-000-km-in-zijn-renault-megane-coupe-ik-rij-ieder-jaar-naar-griekenland/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Nieuwe blauwe flitspalen op Franse wegen: moet je hier gas terugnemen?",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/nieuwe-blauwe-flitspalen-op-franse-wegen-moet-je-hier-gas-terugnemen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "nieuwe "
-        ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Hyundai Custo is ruime gezinsauto en een verboden vrucht",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/hyundai-custo-is-ruime-gezinsauto-en-een-verboden-vrucht/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [
-          "verbod"
-        ],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "EV article kept because no routine-consumer trigger matched",
-      "title": "Zelfrijdende Tesla's leveren geen verrassingen op bij RDW",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/zelfrijdende-teslas-leveren-geen-verrassingen-op-bij-rdw/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "tesla"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Vernieuwde Lexus NX: van bijna alles meer, maar wel voor minder geld!",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/vernieuwde-lexus-nx-van-bijna-meer-maar-wel-voor-minder-geld/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [
-          "goedkoper"
-        ],
-        "routine_product": [
-          "vernieuwde "
-        ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "McLaren niet blij met terugkeer van iconische McLaren",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/mclaren-niet-blij-met-terugkeer-van-iconische-mclaren/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Dit zijn de goedkoopste plug-in hybrides die je kunt kopen",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/dit-zijn-de-goedkoopste-plug-in-hybrides-die-je-kunt-kopen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [
-          "actieradius"
-        ],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Novitec geeft Ferrari 296 Speciale een gouden randje",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/novitec-geeft-ferrari-296-speciale-een-gouden-randje/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "EV article kept because no routine-consumer trigger matched",
-      "title": "Grote verkoopgroei verwacht in Duitsland, vooral bij elektrische auto's",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/grote-verkoopgroei-verwacht-in-duitsland-vooral-bij-elektrische-autos/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "elektrisch"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "EU stelt verandering uitstootregels voor hybride auto's uit",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/eu-stelt-verandering-uitstootregels-voor-hybride-autos-uit/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
       }
     }
   ]

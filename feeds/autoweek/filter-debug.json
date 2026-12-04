@@ -1,10 +1,81 @@
 {
-  "generated_at": "2026-12-03T13:18:05.691503+00:00",
+  "generated_at": "2026-12-04T08:22:23.962430+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
-  "kept_items": 21,
-  "dropped_items": 4,
+  "kept_items": 23,
+  "dropped_items": 2,
   "decisions": [
+    {
+      "keep": true,
+      "reason": "EV article kept because no routine-consumer trigger matched",
+      "title": "BYD start volgend jaar met productie in Hongaarse fabriek",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/byd-start-volgend-jaar-met-productie-in-hongaarse-fabriek/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "byd"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "De Dacia Striker rijdt goed, maar lijkt ook een beetje overbodig",
+      "link": "https://www.autoweek.nl/autotests/artikel/de-dacia-striker-rijdt-goed-maar-lijkt-ook-een-beetje-overbodig/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [
+          "verbod"
+        ],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Van deze Citroën CX spat de liefde af - In het wild",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/van-deze-citroen-cx-spat-de-liefde-af-in-het-wild/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Ford Fiesta Mk6: 'Goedkoop rijden hoeft zeker niet saai te zijn'",
+      "link": "https://www.autoweek.nl/autotests/artikel/ford-fiesta-mk6-goedkoop-rijden-hoeft-zeker-niet-saai-te-zijn/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "'Bij veel Range Rover PHEV's blijft de laadkabel in de verpakking zitten' - podcast",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/bij-veel-range-rover-phev-blijft-de-laadkabel-in-de-verpakking-zitten-podcast/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [
+          "range"
+        ],
+        "routine_product": []
+      }
+    },
     {
       "keep": true,
       "reason": "non-EV car news",
@@ -25,7 +96,7 @@
     {
       "keep": true,
       "reason": "non-EV car news",
-      "title": "Kia viert Europese productiejubileum",
+      "title": "Kia viert Europees productiejubileum",
       "link": "https://www.autoweek.nl/autonieuws/artikel/kia-viert-europese-productiejubileum/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
       "matches": {
         "ev": [],
@@ -164,7 +235,7 @@
     {
       "keep": true,
       "reason": "non-EV car news",
-      "title": "Met deze 'jonge' Mini kan de lente niet snel genoeg komen - Liefhebber Gezocht",
+      "title": "Met deze 'jonge' Mini kan de lente niet snel genoeg komen - Liefhebber gezocht",
       "link": "https://www.autoweek.nl/autonieuws/artikel/met-deze-jonge-mini-kan-de-lente-niet-snel-genoeg-komen-liefhebber-gezocht/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
       "matches": {
         "ev": [],
@@ -286,85 +357,6 @@
         "exceptional": [],
         "boring": [],
         "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Deze Volvo 850 is níet geschikt voor de Carbage Run - Liefhebber gezocht",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/deze-volvo-850-is-niet-geschikt-voor-de-carbage-run-liefhebber-gezocht/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": false,
-      "reason": "routine EV consumer/review/charging/range content",
-      "title": "Leapmotor B03: groter dan een Volkswagen ID Polo maar duizenden euro's goedkoper",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/leapmotor-b03-groter-dan-een-volkswagen-id-polo-maar-duizenden-euros-goedkoper/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "leapmotor"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [
-          "goedkoper"
-        ],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Ford stopt Duitse productie na zwakke vraag naar Explorer en Capri",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/ford-stopt-duitse-productie-na-zwakke-vraag-naar-explorer-en-capri/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [
-          "stopzet"
-        ],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "exceptional enthusiast/performance EV story",
-      "title": "Loodzware elektrische SUV breekt record en rijdt ruim 1.000 kilometer zonder bijladen",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/loodzware-elektrische-suv-breekt-record-en-rijdt-ruim-1-000-kilometer-zonder-bijladen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "elektrisch"
-        ],
-        "major": [],
-        "exceptional": [
-          "record"
-        ],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": false,
-      "reason": "routine EV product/update coverage",
-      "title": "EV's domineren bij verkoop nieuwe auto's in november",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/evs-domineren-bij-verkoop-nieuwe-autos-in-november/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "ev"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "nieuwe "
-        ]
       }
     }
   ]

@@ -1,10 +1,139 @@
 {
-  "generated_at": "2026-12-04T08:22:23.962430+00:00",
+  "generated_at": "2026-12-04T17:24:00.768636+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
-  "kept_items": 23,
-  "dropped_items": 2,
+  "kept_items": 24,
+  "dropped_items": 1,
   "decisions": [
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Deze bijna vergeten SUV's koop je voor nog geen €6.000",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/deze-bijna-vergeten-suvs-koop-je-voor-nog-geen-e6-000/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Nieuwe apk-regels: meer tests, keuren in buitenland en digitaal bewijs",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/nieuwe-apk-regels-meer-tests-keuren-in-buitenland-en-digitaal-bewijs/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [
+          "europese unie"
+        ],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": [
+          "nieuwe "
+        ]
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Topman Renault: 'Europa organiseert de neergang van zijn auto-industrie'",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/topman-renault-europa-organiseert-de-neergang-van-zijn-auto-industrie/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Zo bespaar je €1.500 bij aanschaf van een nieuwe Renault Megane E-Tech",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/zo-bespaar-je-e1-500-bij-aanschaf-van-een-nieuwe-renault-megane-e-tech/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": [
+          "nieuwe "
+        ]
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Weekoverzicht: van 925 nieuwe flitspalen tot een nieuwe RS6 en Suzuki Ignis",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/weekoverzicht-van-925-nieuwe-flitspalen-tot-een-nieuwe-rs6-en-suzuki-ignis/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": [
+          "nieuwe "
+        ]
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Klassieke Porsche 911 krijgt bijzondere 'Flower Power'-behandeling",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/klassieke-porsche-911-krijgt-bijzondere-flower-power-behandeling/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Europese auto-industrie waarschuwt EU: 'Help met leveranciers, dwing ons niet'",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/europese-auto-industrie-waarschuwt-eu-help-met-leveranciers-dwing-ons-niet/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "EV article kept because no routine-consumer trigger matched",
+      "title": "'Tesla fuseert binnenkort met SpaceX'",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/tesla-fuseert-binnenkort-met-spacex/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "tesla"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Enorme terugroepactie Ford in VS na zeer triest incident",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/enorme-terugroepactie-ford-in-vs-na-zeer-triest-incident/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [
+          "terugroep"
+        ],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
     {
       "keep": true,
       "reason": "EV article kept because no routine-consumer trigger matched",
@@ -230,133 +359,6 @@
         "routine_product": [
           "nieuwe "
         ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Met deze 'jonge' Mini kan de lente niet snel genoeg komen - Liefhebber gezocht",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/met-deze-jonge-mini-kan-de-lente-niet-snel-genoeg-komen-liefhebber-gezocht/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "EV article kept because no routine-consumer trigger matched",
-      "title": "Het is nu helemaal klaar voor de Polestar 2: succesnummer wordt volgend jaar vernieuwd",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/het-is-nu-helemaal-klaar-voor-de-polestar-2-succesnummer-wordt-volgend-jaar-vernieuwd/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "polestar"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Einde van productie Explorer en Capri kost Ford miljarden",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/einde-van-productie-explorer-en-capri-kost-ford-miljarden/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "BMW's X7 en 7-serie krijgen de 'nieuwe' Alpina-behandeling",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/bmws-x7-en-7-serie-krijgen-de-nieuwe-alpina-behandeling/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Niet alles is grijs: bij sommige populaire auto’s krijg je gratis een échte kleur",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/niet-alles-is-grijs-bij-sommige-populaire-autos-krijg-je-gratis-een-echte-kleur/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Honda Alpha: kleiner dan je denkt en met 500 kilometer bereik",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/honda-alpha-nieuwe-elektrische-suv-met-500-kilometer-bereik/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": false,
-      "reason": "routine EV product/update coverage",
-      "title": "Nieuwe Peugeot 208: een beetje 205 in nieuwe compacte EV",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/nieuwe-peugeot-208-een-beetje-205-in-nieuwe-compacte-ev/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "ev"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "nieuwe "
-        ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Nieuwe Suzuki Ignis in detail: tot 220 kilometer actieradius",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/nieuwe-suzuki-ignis-in-detail-tot-220-kilometer-rijbereik/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [
-          "actieradius"
-        ],
-        "routine_product": [
-          "nieuwe "
-        ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Omstreden Meta-bril nu ook in de auto: Mercedes heeft de primeur",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/omstreden-meta-bril-nu-ook-in-de-auto-mercedes-heeft-de-primeur/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
       }
     }
   ]

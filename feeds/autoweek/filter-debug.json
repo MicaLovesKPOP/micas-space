@@ -1,10 +1,25 @@
 {
-  "generated_at": "2026-12-04T17:24:00.768636+00:00",
+  "generated_at": "2026-12-05T00:09:58.669143+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
   "kept_items": 24,
   "dropped_items": 1,
   "decisions": [
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Problemen met 911-serie en Panamera nopen Porsche tot massale terugroepactie",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/problemen-met-911-serie-en-panamera-nopen-porsche-tot-massale-terugroepactie-ineens-klapte-airbag-van-bestuurder-uit/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [
+          "terugroep"
+        ],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
     {
       "keep": true,
       "reason": "non-EV car news",
@@ -344,21 +359,6 @@
           "bestellen"
         ],
         "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Jornt rijdt deze exclusieve Saab 9-5 Hirsch Troll R: 'Ik heb altijd een nieuwe turbo bij me'",
-      "link": "https://www.autoweek.nl/autotests/artikel/jornt-rijdt-deze-exclusieve-saab-9-5-hirsch-troll-r-ik-heb-altijd-een-nieuwe-turbo-bij-me/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "nieuwe "
-        ]
       }
     }
   ]

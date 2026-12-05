@@ -1,14 +1,29 @@
 {
-  "generated_at": "2026-12-05T00:09:58.669143+00:00",
+  "generated_at": "2026-12-05T07:36:08.894436+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
-  "kept_items": 24,
-  "dropped_items": 1,
+  "kept_items": 25,
+  "dropped_items": 0,
   "decisions": [
     {
       "keep": true,
       "reason": "non-EV car news",
-      "title": "Problemen met 911-serie en Panamera nopen Porsche tot massale terugroepactie",
+      "title": "'Mijn Volkswagen ID4 kan nog maar tot 80% laden, hoe moet ik hiermee omgaan?'",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/ik-mag-mijn-volkswagen-id4-op-aanraden-van-vw-nog-maar-tot-80-laden-hoe-moet-ik-hiermee-omgaan/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [
+          "brandgevaar"
+        ],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Problemen met 911 en Panamera nopen Porsche tot massale terugroepactie",
       "link": "https://www.autoweek.nl/autonieuws/artikel/problemen-met-911-serie-en-panamera-nopen-porsche-tot-massale-terugroepactie-ineens-klapte-airbag-van-bestuurder-uit/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
       "matches": {
         "ev": [],
@@ -340,24 +355,6 @@
         "major": [],
         "exceptional": [],
         "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": false,
-      "reason": "routine EV consumer/review/charging/range content",
-      "title": "Hybride Mercedes-Benz GLA is duizenden euro's duurder dan de elektrische",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/mild-hybride-mercedes-benz-gla-is-duurder-dan-de-sterkere-elektrische-gla/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "elektrisch"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [
-          "duurder",
-          "bestellen"
-        ],
         "routine_product": []
       }
     }

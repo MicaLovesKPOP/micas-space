@@ -1,10 +1,137 @@
 {
-  "generated_at": "2026-12-07T02:52:13.742621+00:00",
+  "generated_at": "2026-12-07T13:07:21.484531+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
-  "kept_items": 25,
-  "dropped_items": 0,
+  "kept_items": 24,
+  "dropped_items": 1,
   "decisions": [
+    {
+      "keep": true,
+      "reason": "EV article kept because no routine-consumer trigger matched",
+      "title": "Bewezen: elektrische BMW M3 komt er ook als Touring!",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/bewezen-elektrische-bmw-m3-komt-er-ook-als-touring/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "elektrisch"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Stokoude Nissan Navara mag na flinke vernieuwingsronde blijven",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/stokoude-nissan-navara-mag-na-flinke-vernieuwingsronde-blijven/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "EV article kept because no routine-consumer trigger matched",
+      "title": "Musk: 'Auto’s in de toekomst nog maar 5 procent van Tesla’s omzet'",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/musk-autos-in-de-toekomst-nog-maar-5-procent-van-teslas-omzet/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "tesla"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": false,
+      "reason": "routine EV consumer/review/charging/range content",
+      "title": "Elektrische Mercedes-Benz CLA tot bijna €2.000 goedkoper",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/elektrische-mercedes-benz-cla-tot-bijna-e2-000-goedkoper/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "elektrisch"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [
+          "goedkoper"
+        ],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Plug-in hybride Skoda Kodiaq is nu nog sterker",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/plug-in-hybride-skoda-kodiaq-en-superb-zijn-nu-nog-sterker/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Litouwen verhoogt snelheidslimiet op snelwegen",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/litouwen-verhoogt-snelheidslimiet-op-snelwegen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Je auto kan straks zomaar weigeren te starten: Brussel voert opmerkelijke maatregel in",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/je-auto-kan-straks-zomaar-weigeren-te-starten-brussel-voert-opmerkelijke-maatregel-in/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Skoda Octavia Hybrid: eerste hybride Skoda ooit zonder stekker",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/skoda-octavia-hybrid-eerste-hybride-skoda-ooit-zonder-stekker/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "EV article kept because no routine-consumer trigger matched",
+      "title": "De elektrische Ignis koppelt keicarkwaliteiten aan lekker veel elektrokracht",
+      "link": "https://www.autoweek.nl/autotests/artikel/de-elektrische-ignis-koppelt-keicarkwaliteiten-aan-lekker-veel-elektrokracht/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "elektrisch"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
     {
       "keep": true,
       "reason": "non-EV car news",
@@ -216,135 +343,6 @@
         "major": [
           "brandgevaar"
         ],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Problemen met 911 en Panamera nopen Porsche tot massale terugroepactie",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/problemen-met-911-serie-en-panamera-nopen-porsche-tot-massale-terugroepactie-ineens-klapte-airbag-van-bestuurder-uit/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [
-          "terugroep"
-        ],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Deze bijna vergeten SUV's koop je voor nog geen €6.000",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/deze-bijna-vergeten-suvs-koop-je-voor-nog-geen-e6-000/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Nieuwe apk-regels: meer tests, keuren in buitenland en digitaal bewijs",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/nieuwe-apk-regels-meer-tests-keuren-in-buitenland-en-digitaal-bewijs/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [
-          "europese unie"
-        ],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "nieuwe "
-        ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Topman Renault: 'Europa organiseert de neergang van zijn auto-industrie'",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/topman-renault-europa-organiseert-de-neergang-van-zijn-auto-industrie/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Zo bespaar je €1.500 bij aanschaf van een nieuwe Renault Megane E-Tech",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/zo-bespaar-je-e1-500-bij-aanschaf-van-een-nieuwe-renault-megane-e-tech/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "nieuwe "
-        ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Weekoverzicht: van 925 nieuwe flitspalen tot een nieuwe RS6 en Suzuki Ignis",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/weekoverzicht-van-925-nieuwe-flitspalen-tot-een-nieuwe-rs6-en-suzuki-ignis/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "nieuwe "
-        ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Klassieke Porsche 911 krijgt bijzondere 'Flower Power'-behandeling",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/klassieke-porsche-911-krijgt-bijzondere-flower-power-behandeling/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Europese auto-industrie waarschuwt EU: 'Help met leveranciers, dwing ons niet'",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/europese-auto-industrie-waarschuwt-eu-help-met-leveranciers-dwing-ons-niet/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "EV article kept because no routine-consumer trigger matched",
-      "title": "'Tesla fuseert binnenkort met SpaceX'",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/tesla-fuseert-binnenkort-met-spacex/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "tesla"
-        ],
-        "major": [],
         "exceptional": [],
         "boring": [],
         "routine_product": []

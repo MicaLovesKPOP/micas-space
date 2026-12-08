@@ -1,10 +1,142 @@
 {
-  "generated_at": "2026-12-08T02:55:54.212182+00:00",
+  "generated_at": "2026-12-08T14:13:29.956944+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
   "kept_items": 24,
   "dropped_items": 1,
   "decisions": [
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Audi schrapt nog eens 12.500 Duitse banen, 20.000 in totaal",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/audi-schrapt-nog-eens-12-500-duitse-banen-20-000-in-totaal/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [
+          "schrapt"
+        ],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "De Microlino krijgt een grote broer: stoere SUV-achtige op komst",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/de-microlino-krijgt-een-grote-broer-stoere-suv-achtige-op-komst/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "EV article kept because no routine-consumer trigger matched",
+      "title": "Voor de BMW iX zit het avontuur erop: eerste alleen elektrische SUV van BMW uit productie",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/voor-de-bmw-ix-zit-het-avontuur-erop-eerste-alleen-elektrische-suv-van-bmw-uit-productie/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "bmw ix",
+          "elektrisch"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "exceptional enthusiast/performance EV story",
+      "title": "Nieuwe elektrische supercar van excentrieke entrepreneur én zanger",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/nieuwe-elektrische-supercar-van-excentrieke-entrepreneur-en-zanger/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "elektrisch"
+        ],
+        "major": [],
+        "exceptional": [
+          "supercar"
+        ],
+        "boring": [],
+        "routine_product": [
+          "nieuwe "
+        ]
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Adviesprijs diesel verder gedaald naar 2,35 euro, benzine weer duurder",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/adviesprijs-diesel-verder-gedaald-naar-235-euro-benzine-weer-duurder/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [
+          "duurder"
+        ],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Auto's groeien het parkeervak uit: steden verliezen parkeerplekken door grotere auto's",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/autos-groeien-het-parkeervak-uit-steden-verliezen-parkeerplekken-door-grotere-autos/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Nieuwe Hyundai i20: gewoon weer met benzinemotoren en klaar voor Nederland",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/nieuwe-hyundai-i20-gewoon-weer-met-benzinemotoren-en-klaar-voor-nederland/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": [
+          "nieuwe "
+        ]
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "In deze Bentley is de Sagrada Familia al wel af",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/in-deze-bentley-is-de-sagrada-familia-al-wel-af/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Levertijd Volvo EX60 meer dan een jaar, CEO belooft verbetering",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/levertijd-volvo-ex60-meer-dan-een-jaar-ceo-belooft-verbetering/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
     {
       "keep": true,
       "reason": "non-EV car news",
@@ -219,127 +351,6 @@
       "reason": "non-EV car news",
       "title": "Zo zuinig is de Skoda Octavia in de praktijk: 1 op 19 op benzine makkelijk haalbaar",
       "link": "https://www.autoweek.nl/autotests/artikel/zo-zuinig-is-de-skoda-octavia-in-de-praktijk-1-op-19-op-benzine-makkelijk-haalbaar/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Werknemers Mercedes-Benz gaan langer werken zonder loonsverhoging",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/werknemers-mercedes-benz-gaan-langer-werken-zonder-loonsverhoging/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "EV article kept because no routine-consumer trigger matched",
-      "title": "De Nio Firefly is zeker niet foutloos, maar heeft het in zich om geen eendagsvlieg te zijn",
-      "link": "https://www.autoweek.nl/autotests/artikel/de-nio-firefly-is-zeker-niet-foutloos-maar-heeft-het-in-zich-om-geen-eendagsvlieg-te-zijn/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "nio "
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "De kou hakt flink in op de actieradius van onze duurtest Toyota RAV4",
-      "link": "https://www.autoweek.nl/autotests/artikel/de-kou-hakt-flink-in-op-de-actieradius-van-onze-duurtest-toyota-rav4/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [
-          "actieradius"
-        ],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "18 jaar, en dan al een Volvo 940 in bezit, Gideon: 'Van de kilometerstand schrok ik niet'",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/18-jaar-en-dan-al-een-volvo-940-in-bezit-gideonvan-de-kilometerstand-schrok-ik-niet/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Met zijn mechanische karakter staat de eerste BMW M3 nog altijd op 1",
-      "link": "https://www.autoweek.nl/autotests/artikel/met-zijn-mechanische-karakter-staat-de-eerste-m3-nog-altijd-op-1-eerste-3-generaties-bmw-m3-vergeleken/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Deze Datsun 280 ZX combineert veel sportwagengevoel met prettige Japanse degelijkheid",
-      "link": "https://www.autoweek.nl/autotests/artikel/deze-datsun-280-zx-biedt-alles-wat-je-van-een-klassieke-sportwagen-verwacht-en-is-ook-nog-eens-super-degelijk/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Skoda Peaq voelt wat te groot voor het platform, maar verslaat Opel Grandland",
-      "link": "https://www.autoweek.nl/autotests/artikel/skoda-peaq-voelt-wat-te-groot-voor-het-platform-maar-verslaat-opel-grandland/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Vrieskou hakt er in: krap 30 procent hoger verbruik in duurtest-Volvo EX60",
-      "link": "https://www.autoweek.nl/autotests/artikel/vrieskou-hakt-er-in-krap-30-procent-hoger-verbruik-in-duurtest-volvo-ex60/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Duitse deelstaatpremier wil werkers sluitende Ford-fabriek helpen",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/duitse-deelstaatpremier-wil-werkers-sluitende-ford-fabriek-helpen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
       "matches": {
         "ev": [],
         "major": [],

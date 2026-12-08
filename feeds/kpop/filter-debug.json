@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-08T02:58:09.850745+00:00",
+  "generated_at": "2026-12-08T14:18:34.839465+00:00",
   "sources": [
     {
       "name": "Korea Herald",
       "url": "https://www.koreaherald.com/rss/kh_Kpop",
       "status": "ok",
-      "items": 32
+      "items": 36
     },
     {
       "name": "Music Business Worldwide",
@@ -35,16 +35,24 @@
   "decisions": [
     {
       "source": "Korea Herald",
-      "title": "Twice’s Jihyo surprises fans with single",
-      "link": "https://www.koreaherald.com/article/10962373",
+      "title": "Mariah Carey, Ariana Grande dominate Korea’s winter music charts",
+      "link": "https://www.koreaherald.com/article/10963104",
       "keep": false,
       "category": null,
-      "reason": "no meaningful-change event matched"
+      "reason": "routine PR/fandom noise: music chart"
     },
     {
       "source": "Korea Herald",
-      "title": "Stray Kids plays first solo concert at Hong Kong’s Kai Tak Stadium",
-      "link": "https://www.koreaherald.com/article/10962372",
+      "title": "Does NewJeans' comeback as a duo signal the end?",
+      "link": "https://www.koreaherald.com/article/10963032",
+      "keep": true,
+      "category": "Comeback / release",
+      "reason": "whitelisted event"
+    },
+    {
+      "source": "Korea Herald",
+      "title": "Queen of Bhutan attends BTS' Bangkok concert",
+      "link": "https://www.koreaherald.com/article/10962721",
       "keep": false,
       "category": null,
       "reason": "no meaningful-change event matched"
@@ -53,14 +61,6 @@
       "source": "Korea Herald",
       "title": "Hybe stock under pressure as IPO fraud probe gains pace",
       "link": "https://www.koreaherald.com/article/10962346",
-      "keep": false,
-      "category": null,
-      "reason": "no meaningful-change event matched"
-    },
-    {
-      "source": "Korea Herald",
-      "title": "TXT to speak at UNICEF’s 80th anniversary ceremony",
-      "link": "https://www.koreaherald.com/article/10962263",
       "keep": false,
       "category": null,
       "reason": "no meaningful-change event matched"
@@ -77,6 +77,38 @@
       "source": "Korea Herald",
       "title": "BTS kicks off Southeast Asian tour in Bangkok, draws support from Blackpink’s Lisa",
       "link": "https://www.koreaherald.com/article/10961394",
+      "keep": false,
+      "category": null,
+      "reason": "no meaningful-change event matched"
+    },
+    {
+      "source": "Korea Herald",
+      "title": "Cortis named TikTok's top global artist of 2026",
+      "link": "https://www.koreaherald.com/article/10961339",
+      "keep": false,
+      "category": null,
+      "reason": "no meaningful-change event matched"
+    },
+    {
+      "source": "Korea Herald",
+      "title": "Exo’s Kai, Sehun top iTunes chart in 15 regions",
+      "link": "https://www.koreaherald.com/article/10961276",
+      "keep": false,
+      "category": null,
+      "reason": "routine PR/fandom noise: itunes chart"
+    },
+    {
+      "source": "Korea Herald",
+      "title": "Jungkook + Code Kunst collab garners Spotify record",
+      "link": "https://www.koreaherald.com/article/10961194",
+      "keep": false,
+      "category": null,
+      "reason": "no meaningful-change event matched"
+    },
+    {
+      "source": "Korea Herald",
+      "title": "Blackpink members keep busy with solo projects",
+      "link": "https://www.koreaherald.com/article/10961111",
       "keep": false,
       "category": null,
       "reason": "no meaningful-change event matched"
@@ -291,6 +323,54 @@
     },
     {
       "source": "Music Business Worldwide",
+      "title": "UK’s Ivors songwriter awards bar works containing AI-generated material, replacing 90% human-authorship rule",
+      "link": "https://www.musicbusinessworldwide.com/uks-ivors-songwriter-awards-bar-works-containing-ai-generated-material-replacing-90-human-authorship-rule/",
+      "keep": false,
+      "category": null,
+      "reason": "MBW: no Korean/K-pop context in headline"
+    },
+    {
+      "source": "Music Business Worldwide",
+      "title": "Mariah Carey and co-defendants awarded $596,000 in legal fees after defeating $20M ‘All I Want for Christmas Is You’ lawsuit",
+      "link": "https://www.musicbusinessworldwide.com/mariah-carey-and-co-defendants-awarded-596000-in-legal-fees-after-defeating-20m-all-i-want-for-christmas-is-you-lawsuit/",
+      "keep": false,
+      "category": null,
+      "reason": "MBW: no Korean/K-pop context in headline"
+    },
+    {
+      "source": "Music Business Worldwide",
+      "title": "After ADOR contract battle, just two of NewJeans’ five members to return with new album in 2027. Minji turns to acting, Hanni goes solo and Danielle is out",
+      "link": "https://www.musicbusinessworldwide.com/after-ador-contract-battle-just-two-of-newjeans-five-members-to-return-with-new-album-in-2027-minji-turns-to-acting-hanni-goes-solo-and-danielle-is-out/",
+      "keep": true,
+      "category": "Comeback / release",
+      "reason": "whitelisted event"
+    },
+    {
+      "source": "Music Business Worldwide",
+      "title": "China Mobile’s Migu Music launches AI model for Chinese ‘Guofeng’ music, says it beats Google’s Lyria",
+      "link": "https://www.musicbusinessworldwide.com/china-mobiles-migu-music-launches-ai-model-for-chinese-guofeng-music-says-it-beats-googles-lyria/",
+      "keep": false,
+      "category": null,
+      "reason": "MBW: no Korean/K-pop context in headline"
+    },
+    {
+      "source": "Music Business Worldwide",
+      "title": "Michael Harrison named President of Asia Touring at AEG Presents as it expands in Japan and Korea",
+      "link": "https://www.musicbusinessworldwide.com/michael-harrison-named-president-of-asia-touring-at-aeg-presents-as-it-expands-in-japan-and-korea/",
+      "keep": false,
+      "category": null,
+      "reason": "MBW: no Korean/K-pop context in headline"
+    },
+    {
+      "source": "Music Business Worldwide",
+      "title": "Jackie Hyde MBE to leave Sony Music UK after 47 years; Fred Brett promoted to Senior Director of Artist Relations",
+      "link": "https://www.musicbusinessworldwide.com/jackie-hyde-mbe-to-leave-sony-music-after-47-years-fred-brett-promoted-to-senior-director-of-artist-relations/",
+      "keep": false,
+      "category": null,
+      "reason": "MBW: no Korean/K-pop context in headline"
+    },
+    {
+      "source": "Music Business Worldwide",
       "title": "Plot twist: Suno backs YouTube move to demonetize 100% AI music",
       "link": "https://www.musicbusinessworldwide.com/plot-twist-suno-backs-youtube-move-to-demonetize-100-ai-music/",
       "keep": false,
@@ -322,52 +402,20 @@
       "reason": "no meaningful-change event matched"
     },
     {
-      "source": "Music Business Worldwide",
-      "title": "One year on, Johnny Cash estate and Coca-Cola end ELVIS Act lawsuit over ‘sound-alike’ singer in ad",
-      "link": "https://www.musicbusinessworldwide.com/one-year-on-johnny-cash-estate-and-coca-cola-end-elvis-act-lawsuit-over-sound-alike-singer-in-ad/",
-      "keep": false,
-      "category": null,
-      "reason": "MBW: no Korean/K-pop context in headline"
+      "source": "Soompi Music",
+      "title": "NewJeans Announces Plans For 2-Member Album And Upcoming Solo Activities",
+      "link": "https://www.soompi.com/article/1895059wpp/newjeans-announces-plans-for-2-member-album-and-upcoming-solo-activities",
+      "keep": true,
+      "category": "Comeback / release",
+      "reason": "whitelisted event"
     },
     {
-      "source": "Music Business Worldwide",
-      "title": "Drake’s Fortnite concert drew more than 19 million concurrent players. The game’s previous concert record was 14.3 million.",
-      "link": "https://www.musicbusinessworldwide.com/drakes-fortnite-concert-drew-more-than-19-million-concurrent-players-says-epic-games-the-games-previous-concert-record-was-14-3-million/",
+      "source": "Soompi Music",
+      "title": "BIGBANG’s “WE LIKE 2 PARTY” Becomes Their 16th Group MV To Hit 100 Million Views",
+      "link": "https://www.soompi.com/article/1894965wpp/bigbangs-we-like-2-party-becomes-their-16th-group-mv-to-hit-100-million-views",
       "keep": false,
       "category": null,
-      "reason": "MBW: no Korean/K-pop context in headline"
-    },
-    {
-      "source": "Music Business Worldwide",
-      "title": "YouTube is cutting fully AI-generated tracks out of its subscription payouts – and launching a tool to detect AI clones of artists’ singing voices",
-      "link": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/",
-      "keep": false,
-      "category": null,
-      "reason": "MBW: no Korean/K-pop context in headline"
-    },
-    {
-      "source": "Music Business Worldwide",
-      "title": "DistroKid asks court to throw out UMG’s ‘AI slop’ lawsuit, claiming Universal filed it to ‘hobble’ a rival",
-      "link": "https://www.musicbusinessworldwide.com/distrokid-asks-court-to-throw-out-umgs-ai-slop-lawsuit-claiming-universal-filed-it-to-hobble-a-rival/",
-      "keep": false,
-      "category": null,
-      "reason": "legal story unrelated to contracts/agency business/artist rights"
-    },
-    {
-      "source": "Music Business Worldwide",
-      "title": "Vevo dscvr artists to watch 2027: Mollie Elizabeth, F3miii, Dexter and the Moonrocks, Asha Banks",
-      "link": "https://www.musicbusinessworldwide.com/vevo-dscvr-artists-to-watch-2027-mollie-elizabeth-f3miii-dexter-and-the-moonrocks-asha-banks/",
-      "keep": false,
-      "category": null,
-      "reason": "MBW: no Korean/K-pop context in headline"
-    },
-    {
-      "source": "Music Business Worldwide",
-      "title": "From Spotify’s $230m DistroKid windfall to Suno’s Danish courtroom battle… it’s MBW’s Weekly Round-Up",
-      "link": "https://www.musicbusinessworldwide.com/from-spotifys-230m-distrokid-windfall-to-sunos-danish-courtroom-battle-its-mbws-weekly-round-up/",
-      "keep": false,
-      "category": null,
-      "reason": "MBW: no Korean/K-pop context in headline"
+      "reason": "routine PR/fandom noise: million views"
     },
     {
       "source": "Soompi Music",
@@ -739,7 +787,7 @@
     },
     {
       "source": "Soompi Music",
-      "title": "Update: JYP’s New Boy Group oftheblue Reveals Trailer Of Kang Ian For Debut EP “out of the blue”",
+      "title": "Update: JYP’s New Boy Group oftheblue Unveils Cha Minjoon’s Trailer For Debut EP “out of the blue”",
       "link": "https://www.soompi.com/article/1890757wpp/new-jyp-boy-group-oftheblue-stars-in-first-concept-photos-for-out-of-the-blue-debut",
       "keep": true,
       "category": "Debut / new group",
@@ -834,20 +882,12 @@
       "reason": "whitelisted event"
     },
     {
-      "source": "Soompi Music",
-      "title": "ATEEZ Scores Fourth No. 1 On Billboard 200 + Breaks Record For Most Top 10s Of Any Group This Decade",
-      "link": "https://www.soompi.com/article/1889578wpp/ateez-scores-fourth-no-1-on-billboard-200-breaks-record-for-most-top-10s-of-any-group-this-decade",
+      "source": "Soompi Celeb",
+      "title": "SM Entertainment Warns Of Legal Action Against Those Who Threaten RIIZE’s Safety",
+      "link": "https://www.soompi.com/article/1895292wpp/sm-entertainment-warns-of-legal-action-against-those-who-threaten-riizes-safety",
       "keep": false,
       "category": null,
-      "reason": "routine PR/fandom noise: billboard"
-    },
-    {
-      "source": "Soompi Music",
-      "title": "Stray Kids Earns 3rd RIAJ Platinum Certification For Streaming In Japan",
-      "link": "https://www.soompi.com/article/1889569wpp/stray-kids-earns-3rd-riaj-platinum-certification-for-streaming-in-japan",
-      "keep": false,
-      "category": null,
-      "reason": "no meaningful-change event matched"
+      "reason": "legal story unrelated to contracts/agency business/artist rights"
     },
     {
       "source": "Soompi Celeb",
@@ -1322,12 +1362,20 @@
       "reason": "no meaningful-change event matched"
     },
     {
-      "source": "Soompi Celeb",
-      "title": "November Girl Group Member Brand Reputation Rankings Announced",
-      "link": "https://www.soompi.com/article/1887004wpp/november-girl-group-member-brand-reputation-rankings-announced-8",
+      "source": "Yonhap K-pop",
+      "title": "(LEAD) NewJeans to return in first half of 2027 with Haerin, Hyein",
+      "link": "https://en.yna.co.kr/view/AEN20261208005651315?section=culture/k-pop",
       "keep": false,
       "category": null,
-      "reason": "routine PR/fandom noise: brand reputation"
+      "reason": "no meaningful-change event matched"
+    },
+    {
+      "source": "Yonhap K-pop",
+      "title": "NewJeans to return in first half of 2027 with Haerin, Hyein",
+      "link": "https://en.yna.co.kr/view/AEN20261208005600315?section=culture/k-pop",
+      "keep": false,
+      "category": null,
+      "reason": "no meaningful-change event matched"
     },
     {
       "source": "Yonhap K-pop",
@@ -1472,22 +1520,6 @@
       "keep": false,
       "category": null,
       "reason": "no meaningful-change event matched"
-    },
-    {
-      "source": "Yonhap K-pop",
-      "title": "Mark to release new studio album next month",
-      "link": "https://en.yna.co.kr/view/AEN20261123001200315?section=culture/k-pop",
-      "keep": true,
-      "category": "Comeback / release",
-      "reason": "whitelisted event"
-    },
-    {
-      "source": "Yonhap K-pop",
-      "title": "(LEAD) Ateez scores 4th No. 1 on Billboard 200 with 'Golden Hour: Part. 6'",
-      "link": "https://en.yna.co.kr/view/AEN20261123000951315?section=culture/k-pop",
-      "keep": false,
-      "category": null,
-      "reason": "routine PR/fandom noise: billboard"
     }
   ],
   "duplicates": [
@@ -1506,11 +1538,25 @@
       "category": "Comeback / release"
     },
     {
+      "dropped": "Does NewJeans' comeback as a duo signal the end?",
+      "dropped_source": "Korea Herald",
+      "kept": "NewJeans Announces Plans For 2-Member Album And Upcoming Solo Activities",
+      "kept_source": "Soompi Music",
+      "category": "Comeback / release"
+    },
+    {
       "dropped": "SM Entertainment to acquire High Up Entertainment for W10b",
       "dropped_source": "Korea Herald",
       "kept": "SM to acquire 74.6 pct stake in High Up Entertainment",
       "kept_source": "Yonhap K-pop",
       "category": "Industry / label"
+    },
+    {
+      "dropped": "After ADOR contract battle, just two of NewJeans’ five members to return with new album in 2027. Minji turns to acting, Hanni goes solo and Danielle is out",
+      "dropped_source": "Music Business Worldwide",
+      "kept": "NewJeans Announces Plans For 2-Member Album And Upcoming Solo Activities",
+      "kept_source": "Soompi Music",
+      "category": "Comeback / release"
     },
     {
       "dropped": "SM Entertainment Acquires STAYC And UNCHILD’s Agency High Up Entertainment",
@@ -1520,6 +1566,6 @@
       "category": "Industry / label"
     }
   ],
-  "candidate_items": 15,
+  "candidate_items": 17,
   "final_items": 11
 }

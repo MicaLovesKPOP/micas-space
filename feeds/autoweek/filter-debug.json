@@ -1,10 +1,66 @@
 {
-  "generated_at": "2026-12-07T13:07:21.484531+00:00",
+  "generated_at": "2026-12-08T02:55:54.212182+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
   "kept_items": 24,
   "dropped_items": 1,
   "decisions": [
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Audi's door Trump aangekondigde fabriek gaat er komen",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/audis-door-trump-aangekondigde-fabriek-gaat-er-komen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Lexus LBX Unicity Edition: de zesde uitvoering voor de compacte hybride Lexus",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/lexus-lbx-unicity-edition-de-zesde-uitvoering-voor-de-compacte-hybride-lexus/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": [
+          "uitvoering"
+        ]
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Adviesprijs diesel onder 2,40 euro per liter",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/adviesprijs-diesel-onder-240-euro-per-liter/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "EV article kept because no routine-consumer trigger matched",
+      "title": "Tesla en SpaceX fuseren niet en worden niet één bedrijf",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/tesla-en-spacex-fuseren-niet-en-worden-niet-een-bedrijf/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "tesla"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
     {
       "keep": true,
       "reason": "EV article kept because no routine-consumer trigger matched",
@@ -287,62 +343,6 @@
       "matches": {
         "ev": [],
         "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Deze gebruikte camper is goedkoop en biedt bed & breakfast tegen een bodemprijs",
-      "link": "https://www.autoweek.nl/autotests/artikel/deze-gebruikte-camper-is-goedkoop-en-biedt-bad-breakfast-tegen-een-bodemprijs/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "We kijken bij onze duurtest-Audi Q3 eens goed naar de kosten van rijden op benzine of op stroom",
-      "link": "https://www.autoweek.nl/autotests/artikel/wat-is-voordeliger-rijden-op-stroom-of-op-benzine/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "EV article kept because no routine-consumer trigger matched",
-      "title": "Niet alles is standaard bij de Xpeng G9L – Back to basics",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/niet-alles-is-standard-bij-de-xpeng-g9l-back-to-basics/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "xpeng"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "'Mijn Volkswagen ID4 kan nog maar tot 80% laden, hoe moet ik hiermee omgaan?'",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/ik-mag-mijn-volkswagen-id4-op-aanraden-van-vw-nog-maar-tot-80-laden-hoe-moet-ik-hiermee-omgaan/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [
-          "brandgevaar"
-        ],
         "exceptional": [],
         "boring": [],
         "routine_product": []

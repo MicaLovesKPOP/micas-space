@@ -1,10 +1,99 @@
 {
-  "generated_at": "2026-12-09T00:56:48.886973+00:00",
+  "generated_at": "2026-12-09T12:40:01.732536+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
-  "kept_items": 22,
-  "dropped_items": 3,
+  "kept_items": 23,
+  "dropped_items": 2,
   "decisions": [
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Ook de Skoda Enyaq wordt duurder",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/ook-de-skoda-enyaq-wordt-duurder/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [
+          "duurder"
+        ],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Vijfsterrenregen: in de Mercedes-Benz VLE is een goede botsproefscore het minst relevant",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/vijfsterrenregen-in-de-mercedes-benz-vle-is-een-goede-botsproefscore-het-minst-relevant/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Eerste Kamer kritisch op pseudo-eindheffing: mogelijk toch uitstel",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/eerste-kamer-kritisch-op-pseudo-eindheffing-mogelijk-toch-uitstel/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "major EV industry/technology news",
+      "title": "Mercedes-Benz EQE, EQE SUV en EQS SUV niet meer te bestellen",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/mercedes-benz-eqe-en-eqe-suv-niet-meer-te-bestellen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "eqe",
+          "eqs"
+        ],
+        "major": [
+          "verbod"
+        ],
+        "exceptional": [],
+        "boring": [
+          "bestellen"
+        ],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Vernieuwde Hyundai Santa Fe: vanbuiten en vanbinnen bijna helemaal nieuw",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/vernieuwde-hyundai-santa-fe-nieuwe-looks-nieuw-interieur-en-invloeden-van-de-tucson/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": [
+          "vernieuwde "
+        ]
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Volkswagen ID Cross toCargo: ID Cross als (tijdelijke) bestelauto",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/volkswagen-id-cross-tocargo-id-cross-als-tijdelijke-bestelauto/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
     {
       "keep": true,
       "reason": "EV article kept because no routine-consumer trigger matched",
@@ -23,7 +112,7 @@
     {
       "keep": true,
       "reason": "non-EV car news",
-      "title": "Volkswagen wil op korte termijn 7500 banen schrappen",
+      "title": "Volkswagen wil op korte termijn 7.500 banen schrappen",
       "link": "https://www.autoweek.nl/autonieuws/artikel/volkswagen-wil-op-korte-termijn-7500-banen-schrappen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
       "matches": {
         "ev": [],
@@ -99,7 +188,7 @@
     {
       "keep": true,
       "reason": "non-EV car news",
-      "title": "Vinfast koopt Mercedes-Benz- en Nissan-fabriek in Mexico",
+      "title": "VinFast koopt Mercedes-Benz- en Nissan-fabriek in Mexico",
       "link": "https://www.autoweek.nl/autonieuws/artikel/vinfast-koopt-mercedes-benz-en-nissan-fabriek-in-mexico/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
       "matches": {
         "ev": [],
@@ -274,94 +363,6 @@
       "reason": "non-EV car news",
       "title": "Adviesprijs diesel onder 2,40 euro per liter",
       "link": "https://www.autoweek.nl/autonieuws/artikel/adviesprijs-diesel-onder-240-euro-per-liter/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "EV article kept because no routine-consumer trigger matched",
-      "title": "Tesla en SpaceX fuseren niet en worden niet één bedrijf",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/tesla-en-spacex-fuseren-niet-en-worden-niet-een-bedrijf/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "tesla"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "EV article kept because no routine-consumer trigger matched",
-      "title": "Bewezen: elektrische BMW M3 komt er ook als Touring!",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/bewezen-elektrische-bmw-m3-komt-er-ook-als-touring/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "elektrisch"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Stokoude Nissan Navara mag na flinke vernieuwingsronde blijven",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/stokoude-nissan-navara-mag-na-flinke-vernieuwingsronde-blijven/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "EV article kept because no routine-consumer trigger matched",
-      "title": "Musk: 'Auto’s in de toekomst nog maar 5 procent van Tesla’s omzet'",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/musk-autos-in-de-toekomst-nog-maar-5-procent-van-teslas-omzet/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "tesla"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": false,
-      "reason": "routine EV consumer/review/charging/range content",
-      "title": "Elektrische Mercedes-Benz CLA tot bijna €2.000 goedkoper",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/elektrische-mercedes-benz-cla-tot-bijna-e2-000-goedkoper/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "elektrisch"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [
-          "goedkoper"
-        ],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Plug-in hybride Skoda Kodiaq is nu nog sterker",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/plug-in-hybride-skoda-kodiaq-en-superb-zijn-nu-nog-sterker/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
       "matches": {
         "ev": [],
         "major": [],

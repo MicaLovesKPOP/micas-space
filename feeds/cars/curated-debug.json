@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-08T14:13:35.415046+00:00",
+  "generated_at": "2026-12-09T00:56:53.642185+00:00",
   "sources": [
     {
       "name": "AutoWeek core",
       "url": "/home/runner/work/micas-space/micas-space/feeds/autoweek/autoweek-filtered.xml",
       "status": "ok",
-      "items": 24
+      "items": 22
     },
     {
       "name": "Autoblog",
@@ -82,7 +82,7 @@
       "name": "Hagerty Automotive History",
       "url": "https://www.hagerty.com/media/category/automotive-history/",
       "status": "ok",
-      "items": 3
+      "items": 4
     },
     {
       "name": "Hagerty Maintenance & Tech",
@@ -104,6 +104,90 @@
     }
   ],
   "decisions": [
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Legendarische AMG gaat een comeback maken (en niet als restomod)",
+      "link": "https://www.autoblog.nl/nieuws/legendarische-amg-gaat-een-comeback-maken",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Lewis Hamilton reageert op beschuldiging Elon Musk",
+      "link": "https://www.autoblog.nl/nieuws/lewis-hamilton-reageert-op-beschuldiging-elon-musk",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Belg verkoopt prachtige Mercedes-collectie!",
+      "link": "https://www.autoblog.nl/nieuws/belg-verkoopt-prachtige-mercedes-collectie",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Toch geen pseudo-eindheffing per 1 januari?!",
+      "link": "https://www.autoblog.nl/nieuws/toch-geen-pseudo-eindheffing-per-1-januari",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Niemand kocht deze M3-killer met V8",
+      "link": "https://www.autoblog.nl/video/niemand-kocht-deze-m3-killer-met-v8",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "EV-extra",
+      "title": "Ferrari heeft spijt hoe ze de Luce gelanceerd hebben",
+      "link": "https://www.autoblog.nl/nieuws/ferrari-geeft-toe-verkeerde-kleur-gekozen-voor-luce",
+      "details": {
+        "ev": [
+          "ev"
+        ]
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "BMW onthult geheime E39 M5 Touring",
+      "link": "https://www.autoblog.nl/nieuws/bmw-onthult-geheime-e39-m5-touring",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
     {
       "source": "Autoblog",
       "keep": false,
@@ -310,91 +394,6 @@
         "feature": [],
         "tags": [],
         "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Waarom kost deze 12 jaar oude G-Klasse 180.000 euro?",
-      "link": "https://www.autoblog.nl/nieuws/hierom-kost-deze-12-jaar-oude-g-klasse-180-000-euro",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "EV-extra",
-      "title": "Het doek valt voor het lelijkste model van BMW",
-      "link": "https://www.autoblog.nl/nieuws/bmw-gooit-de-ix-uit-het-gamma-eerder-dan-verwacht",
-      "details": {
-        "ev": [
-          "bmw ix"
-        ]
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "EV-extra",
-      "title": "Nederlandse EV-rijders met zonnepanelen worden dubbel genaaid door nieuwe regel",
-      "link": "https://www.autoblog.nl/nieuws/nederlandse-ev-rijders-met-zonnepanelen-worden-dubbel-genaaid-door-nieuwe-regel",
-      "details": {
-        "ev": [
-          "elektrisch",
-          "ev"
-        ]
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Ferrari Amalfi vs. Nederlands herfstweer: gaat dat goed? #test",
-      "link": "https://www.autoblog.nl/nieuws/de-ferrari-roma-is-opgevolgd-dit-is-de-amalfi-met-640-pk-test",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Diesel is weer goedkoper dan benzine: loont het al om over te stappen?",
-      "link": "https://www.autoblog.nl/nieuws/diesel-is-weer-goedkoper-dan-benzine-loont-het-al-om-over-te-stappen",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Zo vervoer je jouw kerstboom zonder fikse boete: alle regels op een rij",
-      "link": "https://www.autoblog.nl/nieuws/kerstboom-vervoeren-met-de-auto-dit-mag-wel-en-niet-en-dit-kost-een-boete",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "EV-extra",
-      "title": "Verdwijnt snelladen langs de Nederlandse snelweg? Minister Karremans reageert",
-      "link": "https://www.autoblog.nl/nieuws/verdwijnt-snelladen-langs-de-nederlandse-snelweg-minister-karremans-reageert",
-      "details": {
-        "ev": [
-          "snelladen"
-        ]
       }
     },
     {
@@ -861,6 +860,13 @@
       "source": "PistonHeads Spotted",
       "keep": true,
       "reason": "Spotted / Brave Pill",
+      "title": "Porsche Boxster 2.5 (986) | Spotted",
+      "link": "https://www.pistonheads.com/regulars/ph-spottedykywt/porsche-boxster-2-5-986--spotted/52004"
+    },
+    {
+      "source": "PistonHeads Spotted",
+      "keep": true,
+      "reason": "Spotted / Brave Pill",
       "title": "MG Cyberster GT | Spotted",
       "link": "https://www.pistonheads.com/regulars/ph-spottedykywt/mg-cyberster-gt--spotted/51998"
     },
@@ -963,11 +969,11 @@
       "link": "https://www.pistonheads.com/regulars/ph-spottedykywt/lotus-exige-s2--spotted/51941"
     },
     {
-      "source": "PistonHeads Spotted",
+      "source": "Hagerty Automotive History",
       "keep": true,
-      "reason": "Spotted / Brave Pill",
-      "title": "BMW M3 Competition (F80) | Spotted",
-      "link": "https://www.pistonheads.com/regulars/ph-spottedykywt/bmw-m3-competition-f80--spotted/51881"
+      "reason": "automotive history",
+      "title": "Uncovering the Mysteries of the Porsche 964 RS",
+      "link": "https://www.hagerty.com/media/automotive-history/uncovering-the-mysteries-of-the-porsche-964-rs/"
     },
     {
       "source": "Hagerty Automotive History",
@@ -1132,6 +1138,6 @@
     }
   ],
   "duplicates": [],
-  "input_items": 78,
-  "output_items": 77
+  "input_items": 77,
+  "output_items": 76
 }

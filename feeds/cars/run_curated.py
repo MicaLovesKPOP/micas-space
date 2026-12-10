@@ -18,20 +18,6 @@ for term in ("lijstje:", "lijstje "):
         base.AUTOBLOG_FEATURE_TERMS.append(term)
 
 
-# Autovisie uses singular `sjoerd-weetjes` in the actual URL. Redirect the old
-# spelling transparently so the base source list remains backwards-compatible.
-_original_parse_feed = base.parse_feed
-
-
-def parse_feed(name: str, url: str):
-    if "sjoerds-weetjes" in url:
-        url = url.replace("sjoerds-weetjes", "sjoerd-weetjes")
-    return _original_parse_feed(name, url)
-
-
-base.parse_feed = parse_feed
-
-
 # Scraped section pages sometimes expose navigation links as if they were
 # articles. Remove those and keep the extras deliberately small so the main
 # AutoWeek news feed is not drowned out by historical feature pages.

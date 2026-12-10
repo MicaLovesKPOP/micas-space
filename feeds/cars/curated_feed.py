@@ -15,13 +15,16 @@ import html
 import json
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from email.utils import format_datetime
 from pathlib import Path
 from typing import Callable
-from urllib.parse import urljoin, urlparse
+from urllib.parse import parse_qsl, urljoin, urlparse
+from urllib.robotparser import RobotFileParser
 from xml.etree import ElementTree as ET
 
 import feedparser
@@ -149,18 +152,52 @@ AUTOBLOG_FEATURE_TAGS = {
     "oldtimers",
 }
 
-AUTOVISIE_ALLOWED_TYPES = {
-    "klassiekers",
-    "youngtimers",
-    "occasions",
-    "occasion battle",
-    "uw garage",
-    "reportage",
-    "sjoerds weetjes",
-    "video",
-    "extra",
+ENTHUSIAST_FEEDS = (
+    ("Auto Motor Klassiek", "https://amklassiek.nl/feed/", 8),
+    ("The Autopian", "https://www.theautopian.com/feed/", 5),
+)
+ENTHUSIAST_MAX_AGE = 30 * 24 * 60 * 60
+ENTHUSIAST_MAX_BYTES = 2 * 1024 * 1024
+ENTHUSIAST_AGENT = "MicasCuratedCarFeed"
+ENTHUSIAST_USER_AGENT = f"{ENTHUSIAST_AGENT}/1.1 (+https://github.com/MicaLovesKPOP/micas-space)"
+AMK_FEATURE_TAGS = {
+    "toevallige ontmoetingen": "eigenaarsverhaal",
+    "praktijk en techniek": "klassieke techniek",
+    "aankoopadvies": "koopgids",
 }
-
+AMK_EXCLUDED_TAGS = {
+    "motoren", "bromfietsen", "evenementen", "modelauto's", "column", "advertorial",
+    "persberichten", "oldtimers te koop",
+}
+AMK_FEATURE = re.compile(
+    r"\b(?:aankoopadvies|restaur\w*|restomod|lowrider|modelreeks|modellijn\w*|"
+    r"bijzondere techniek|op kenteken ging|klassieker\w*|youngtimer\w*)\b"
+)
+AMK_MOTORCYCLES = re.compile(r"\b(?:motorfiets\w*|motorkleding|bromfiets\w*|op de motor stap\w*)\b")
+AMK_FOOTER = re.compile(r"\bhet bericht\b(?=.*\bverscheen eerst op\b)", re.IGNORECASE)
+AMK_YEAR_IN_TITLE = re.compile(r"\b(?:19[2-9]\d|200[0-9]|201[0-5])\b")
+AUTOPIAN_FEATURE_TAGS = {
+    "car history": "autohistorie",
+    "cold start": "historie / ontwerp",
+    "buyer’s guide": "koopgids",
+    "buyer's guide": "koopgids",
+    "buying guide": "koopgids",
+    "project cars": "eigenaarsauto / project",
+    "engineering": "autotechniek",
+}
+AUTOPIAN_EXCLUDED_TAGS = {
+    "the morning dump", "tmd", "comment of the day", "cotd", "autopian asks",
+    "motorcycles", "sponsored", "sponsored content", "members only",
+}
+AUTOPIAN_FEATURE = re.compile(
+    r"\b(?:restomod|barn find|project car|buying guide|owner story|"
+    r"restoration|mechanical deep dive)\b"
+)
+AUTOPIAN_NEWS = re.compile(
+    r"\b(?:recall(?:s|ed)?|bankruptcy|tariffs?|sales figures|sales record|"
+    r"auction record|sold for|filed for bankruptcy|ceo|layoffs|factory closure)\b"
+)
+NO_SYNDICATION = {"nosyndication", "no syndication", "no-syndication"}
 
 @dataclass
 class Item:
@@ -260,18 +297,83 @@ def log_decision(source: str, title: str, link: str, keep: bool, reason: str, de
     debug["decisions"].append(row)
 
 
+def log_fetch_error(name: str, url: str, exc: Exception):
+    code = exc.code if isinstance(exc, urllib.error.HTTPError) else None
+    status = "blocked" if code in {401, 403, 451} or isinstance(exc, RobotsRestricted) else "error"
+    log_source(name, url, status, error=str(exc))
+    if code is not None:
+        debug["sources"][-1]["http_status"] = code
+    print(f"{name}: {exc}", file=sys.stderr)
+
+
 def parse_feed(name: str, url: str):
     try:
         raw = fetch_bytes(url)
         parsed = feedparser.parse(raw)
         if parsed.bozo and not parsed.entries:
             raise RuntimeError(str(parsed.bozo_exception))
-        log_source(name, url, "ok", len(parsed.entries))
+        log_source(name, url, "ok" if parsed.entries else "empty", len(parsed.entries))
         return parsed.entries
     except Exception as exc:
-        log_source(name, url, "error", error=str(exc))
-        print(f"{name}: {exc}", file=sys.stderr)
+        log_fetch_error(name, url, exc)
         return []
+
+
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    """A moved feed needs review, not an automatic switch to a different URL."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+
+class RobotsRestricted(ValueError):
+    pass
+
+
+def robots_delay(raw: bytes, url: str) -> float:
+    lines = raw.decode("utf-8-sig").splitlines()
+    rules = RobotFileParser()
+    rules.parse(lines)
+    if not rules.can_fetch(ENTHUSIAST_AGENT, url):
+        raise RobotsRestricted("robots.txt verbiedt de RSS-route")
+    # Python 3.12 does not implement wildcard or end-anchor matching.
+    # Fail closed for a matching disallow it might have missed.
+    for line in lines:
+        directive, _, value = line.split("#", 1)[0].partition(":")
+        value = value.strip()
+        if directive.strip().lower() == "disallow" and ("*" in value or "$" in value):
+            pattern = re.escape(value.removesuffix("$")).replace(r"\*", ".*")
+            if re.match(pattern + ("$" if value.endswith("$") else ""), urlparse(url).path):
+                raise RobotsRestricted("robots.txt beperkt de RSS-route via patroon")
+    rate = rules.request_rate(ENTHUSIAST_AGENT)
+    delay = max(rules.crawl_delay(ENTHUSIAST_AGENT) or 0,
+                rate.seconds / rate.requests if rate and rate.requests else 0)
+    if delay > 15:
+        raise RobotsRestricted("robots.txt vraagt langer uitstel dan deze run ondersteunt")
+    return delay
+
+
+def fetch_enthusiast_rss(url: str) -> bytes:
+    opener = urllib.request.build_opener(NoRedirect())
+
+    def read(target, accept, limit):
+        req = urllib.request.Request(
+            target, headers={"User-Agent": ENTHUSIAST_USER_AGENT, "Accept": accept}
+        )
+        with opener.open(req, timeout=15) as response:
+            raw = response.read(limit + 1)
+        if len(raw) > limit:
+            raise ValueError(f"respons boven limiet: {target}")
+        return raw
+
+    robots = read(urljoin(url, "/robots.txt"), "text/plain", 512 * 1024)
+    if robots.lstrip().startswith(b"<"):
+        raise ValueError("robots.txt is geen tekstbestand")
+    delay = robots_delay(robots, url)
+    if delay:
+        time.sleep(delay)
+    return read(url, "application/rss+xml, application/atom+xml, application/xml, text/xml",
+                ENTHUSIAST_MAX_BYTES)
 
 
 def core_autoweek_items() -> list[Item]:
@@ -390,77 +492,88 @@ def autoblog_items() -> list[Item]:
     return result
 
 
-def autovisie_items() -> list[Item]:
-    feeds = [
-        ("Autovisie Klassiekers", "https://www.autovisie.nl/klassiekers/feed/"),
-        ("Autovisie Youngtimers", "https://www.autovisie.nl/youngtimers/feed/"),
-        ("Autovisie Uw Garage", "https://www.autovisie.nl/video/uw-garage/feed/"),
-        ("Autovisie Sjoerds Weetjes", "https://www.autovisie.nl/video/sjoerds-weetjes/feed/"),
-        ("Autovisie Occasion Battle", "https://www.autovisie.nl/video/occasion-battle/feed/"),
-    ]
+def enthusiast_reason(name: str, title: str, summary: str, tags: set[str]):
+    if name == "Auto Motor Klassiek":
+        summary = AMK_FOOTER.split(summary, maxsplit=1)[0]
+    text = lower(f"{title} {summary[:450]}")
+    ev, hits = has_ev_signal(f"{text} {' '.join(sorted(tags))}")
+    if tags & NO_SYNDICATION:
+        return None, "geen syndicatie", None
+    if ev:
+        return None, "EV-extra", {"ev": hits}
+    if name == "Auto Motor Klassiek":
+        if tags & AMK_EXCLUDED_TAGS or AMK_MOTORCYCLES.search(text):
+            return None, "geen autofeature", None
+        if any(term in text for term in NEWSISH_TERMS):
+            return None, "dagelijks/politiek/veilingnieuws", None
+        for tag, reason in AMK_FEATURE_TAGS.items():
+            if tag in tags:
+                return reason, None, None
+        if "artikelen" in tags and (
+            AMK_FEATURE.search(text) or AMK_YEAR_IN_TITLE.search(title)
+        ):
+            return "klassieker / youngtimer", None, None
+    else:
+        if tags & AUTOPIAN_EXCLUDED_TAGS or AUTOPIAN_NEWS.search(lower(title)):
+            return None, "dagelijks nieuws / geen autofeature", None
+        for tag, reason in AUTOPIAN_FEATURE_TAGS.items():
+            if tag in tags:
+                return reason, None, None
+        if AUTOPIAN_FEATURE.search(lower(title)):
+            return "autotechniek / project", None, None
+    return None, "geen unieke liefhebbersfeature", None
+
+
+def enthusiast_items() -> list[Item]:
     result = []
+    now = datetime.now(timezone.utc).timestamp()
+    for name, url, limit in ENTHUSIAST_FEEDS:
+        try:
+            parsed = feedparser.parse(fetch_enthusiast_rss(url))
+            if parsed.bozo or not parsed.version:
+                raise ValueError("ongeldige RSS/Atom")
+        except Exception as exc:
+            log_fetch_error(name, url, exc)
+            continue
 
-    for name, url in feeds:
-        for entry in parse_feed(name, url):
+        log_source(name, url, "ok" if parsed.entries else "empty", len(parsed.entries))
+        hostname = urlparse(url).hostname
+        candidates = sorted(
+            ((published_info(entry), entry) for entry in parsed.entries),
+            key=lambda row: row[0][1], reverse=True,
+        )
+        accepted_links = set()
+        for (published, ts), entry in candidates:
+            if not now - ENTHUSIAST_MAX_AGE <= ts <= now:
+                continue
             title = normalize(entry.get("title", ""))
-            summary = short_summary(entry)
-            text = f"{title} {summary}"
-            tags = entry_tags(entry)
-            ev, ev_hits = has_ev_signal(text)
-
-            if ev:
-                log_decision(name, title, entry.get("link", ""), False, "EV-extra", {"ev": ev_hits})
+            link = entry.get("link", "")
+            try:
+                target = urlparse(link)
+                valid = (target.scheme == "https" and target.netloc == hostname
+                         and target.path not in {"", "/", "/feed/"})
+            except ValueError:
+                valid = False
+            if not title or not valid:
+                log_decision(name, title, link, False, "geen geldige uitgeverslink")
                 continue
-
-            if "nieuws" in tags or "news" in tags:
-                log_decision(name, title, entry.get("link", ""), False, "Autovisie-nieuws", {"tags": sorted(tags)})
-                continue
-
-            news_hits = [term for term in NEWSISH_TERMS if term in lower(text)]
-            if news_hits:
-                log_decision(
-                    name,
-                    title,
-                    entry.get("link", ""),
-                    False,
-                    "dagelijks/politiek/veilingnieuws",
-                    {"news": news_hits},
-                )
-                continue
-
-            type_hits = sorted(tags & AUTOVISIE_ALLOWED_TYPES)
-            # The dedicated Uw Garage / Sjoerds / Occasion Battle feeds are
-            # already feature-only even if WordPress omits the category tag.
-            dedicated = any(
-                marker in name
-                for marker in ("Uw Garage", "Sjoerds Weetjes", "Occasion Battle")
+            reason, rejection, details = enthusiast_reason(
+                name, title, normalize(entry.get("summary", "")), entry_tags(entry)
             )
-            if not type_hits and not dedicated:
-                log_decision(
-                    name,
-                    title,
-                    entry.get("link", ""),
-                    False,
-                    "onduidelijk contenttype",
-                    {"tags": sorted(tags)},
-                )
+            if not reason:
+                log_decision(name, "" if rejection == "geen syndicatie" else title,
+                             "" if rejection == "geen syndicatie" else link, False, rejection, details)
                 continue
-
-            reason = type_hits[0] if type_hits else name.replace("Autovisie ", "")
-            published, ts = published_info(entry)
-            item = Item(
-                title=title,
-                link=entry.get("link", ""),
-                guid=entry.get("id") or entry.get("link", "") or title,
-                summary=summary,
-                source="Autovisie",
-                reason=reason,
-                published=published,
-                sort_ts=ts,
-            )
-            result.append(item)
-            log_decision(name, title, item.link, True, reason)
-
+            if link_key(link) in accepted_links:
+                log_decision(name, title, link, False, "dubbele uitgeverslink")
+                continue
+            if len(accepted_links) >= limit:
+                log_decision(name, title, link, False, "bronlimiet")
+                continue
+            accepted_links.add(link_key(link))
+            # Link index only. The publisher's teaser is a filter input, not output.
+            result.append(Item(title, link, entry.get("id") or link, "", name, reason, published, ts))
+            log_decision(name, title, link, True, reason)
     return result
 
 
@@ -487,8 +600,7 @@ def scrape_listing(
         raw = fetch_bytes(url)
         soup = BeautifulSoup(raw, "html.parser")
     except Exception as exc:
-        log_source(name, url, "error", error=str(exc))
-        print(f"{name}: {exc}", file=sys.stderr)
+        log_fetch_error(name, url, exc)
         return []
 
     seen = set()
@@ -530,7 +642,7 @@ def scrape_listing(
         if len(result) >= max_items:
             break
 
-    log_source(name, url, "ok", len(result))
+    log_source(name, url, "ok" if result else "empty", len(result))
     return result
 
 
@@ -579,40 +691,18 @@ def pistonheads_items() -> list[Item]:
     return result
 
 
-def hagerty_items() -> list[Item]:
-    # Hagerty occasionally blocks automated requests. Every source is soft-fail:
-    # if it refuses a run, the rest of the combined feed is still generated.
-    sources = [
-        (
-            "Hagerty Automotive History",
-            "https://www.hagerty.com/media/category/automotive-history/",
-            lambda t, u: "/media/automotive-history/" in u,
-            "automotive history",
-        ),
-        (
-            "Hagerty Maintenance & Tech",
-            "https://www.hagerty.com/media/category/maintenance-and-tech/",
-            lambda t, u: "/media/" in u and "/category/" not in u,
-            "maintenance & tech",
-        ),
-        (
-            "Hagerty Buyer's Guides",
-            "https://www.hagerty.com/media/tags/buyers-guide/",
-            lambda t, u: "buyer" in lower(t) and "guide" in lower(t),
-            "classic buyer's guide",
-        ),
-        (
-            "Hagerty Market Trends",
-            "https://www.hagerty.com/media/tags/market-trends/",
-            lambda t, u: "/media/market-trends/" in u,
-            "collector-car market",
-        ),
-    ]
-
-    result = []
-    for name, url, accept, reason in sources:
-        result.extend(scrape_listing(name, url, "hagerty.com", accept, reason, max_items=12))
-    return result
+def link_key(link: str):
+    try:
+        parsed = urlparse(link)
+        if not parsed.hostname:
+            return None
+        query = tuple(sorted(
+            (key, value) for key, value in parse_qsl(parsed.query, keep_blank_values=True)
+            if not key.lower().startswith("utm_")
+        ))
+        return parsed.hostname, parsed.path.rstrip("/"), query
+    except ValueError:
+        return None
 
 
 def title_tokens(title: str) -> set[str]:
@@ -644,7 +734,7 @@ def dedupe(items: list[Item]) -> list[Item]:
     source_rank = {
         "AutoWeek": 0,
         "Autoblog": 1,
-        "Autovisie": 2,
+        **{name: 4 for name, _, _ in ENTHUSIAST_FEEDS},
     }
     ordered = sorted(
         items,
@@ -656,11 +746,13 @@ def dedupe(items: list[Item]) -> list[Item]:
     )
 
     kept: list[Item] = []
-    seen_guids = set()
+    seen_guids = {}
+    seen_links = {}
     for item in ordered:
-        if item.guid in seen_guids:
-            continue
-        duplicate_of = next((other for other in kept if similar_titles(item.title, other.title)), None)
+        key = link_key(item.link)
+        duplicate_of = seen_guids.get(item.guid) or (seen_links.get(key) if key else None)
+        if duplicate_of is None:
+            duplicate_of = next((other for other in kept if similar_titles(item.title, other.title)), None)
         if duplicate_of:
             debug["duplicates"].append(
                 {
@@ -671,7 +763,9 @@ def dedupe(items: list[Item]) -> list[Item]:
                 }
             )
             continue
-        seen_guids.add(item.guid)
+        seen_guids[item.guid] = item
+        if key:
+            seen_links[key] = item
         kept.append(item)
 
     return sorted(kept, key=lambda item: item.sort_ts, reverse=True)
@@ -721,9 +815,12 @@ def main() -> int:
     all_items: list[Item] = []
     all_items.extend(core_autoweek_items())
     all_items.extend(autoblog_items())
-    all_items.extend(autovisie_items())
+    log_source("Autovisie", "https://www.autovisie.nl/", "disabled",
+               error="Vijf categoriefeeds structureel HTTP 403; geen automatische toegangspoging")
+    log_source("Hagerty", "https://www.hagerty.com/legal", "disabled",
+               error="Geen geautomatiseerde toegang tot HTML-rubrieken volgens gebruiksvoorwaarden")
     all_items.extend(pistonheads_items())
-    all_items.extend(hagerty_items())
+    all_items.extend(enthusiast_items())
 
     curated = dedupe(all_items)
     OUTPUT.write_bytes(build_feed(curated))

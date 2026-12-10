@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:53:40.051300+00:00",
+  "generated_at": "2026-12-10T20:01:28.495694+00:00",
   "sources": [
     {
       "name": "AutoWeek core",
@@ -14,39 +14,18 @@
       "items": 24
     },
     {
-      "name": "Autovisie Klassiekers",
-      "url": "https://www.autovisie.nl/klassiekers/feed/",
-      "status": "error",
+      "name": "Autovisie",
+      "url": "https://www.autovisie.nl/",
+      "status": "disabled",
       "items": 0,
-      "error": "HTTP Error 403: Forbidden"
+      "error": "Vijf categoriefeeds structureel HTTP 403; geen automatische toegangspoging"
     },
     {
-      "name": "Autovisie Youngtimers",
-      "url": "https://www.autovisie.nl/youngtimers/feed/",
-      "status": "error",
+      "name": "Hagerty",
+      "url": "https://www.hagerty.com/legal",
+      "status": "disabled",
       "items": 0,
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "name": "Autovisie Uw Garage",
-      "url": "https://www.autovisie.nl/video/uw-garage/feed/",
-      "status": "error",
-      "items": 0,
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "name": "Autovisie Sjoerds Weetjes",
-      "url": "https://www.autovisie.nl/video/sjoerd-weetjes/feed/",
-      "status": "error",
-      "items": 0,
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "name": "Autovisie Occasion Battle",
-      "url": "https://www.autovisie.nl/video/occasion-battle/feed/",
-      "status": "error",
-      "items": 0,
-      "error": "HTTP Error 403: Forbidden"
+      "error": "Geen geautomatiseerde toegang tot HTML-rubrieken volgens gebruiksvoorwaarden"
     },
     {
       "name": "PistonHeads PH Heroes",
@@ -79,36 +58,36 @@
       "items": 16
     },
     {
-      "name": "Hagerty Automotive History",
-      "url": "https://www.hagerty.com/media/category/automotive-history/",
+      "name": "Auto Motor Klassiek",
+      "url": "https://amklassiek.nl/feed/",
       "status": "ok",
-      "items": 4
+      "items": 500
     },
     {
-      "name": "Hagerty Maintenance & Tech",
-      "url": "https://www.hagerty.com/media/category/maintenance-and-tech/",
+      "name": "The Autopian",
+      "url": "https://www.theautopian.com/feed/",
       "status": "ok",
-      "items": 12
-    },
-    {
-      "name": "Hagerty Buyer's Guides",
-      "url": "https://www.hagerty.com/media/tags/buyers-guide/",
-      "status": "ok",
-      "items": 5
-    },
-    {
-      "name": "Hagerty Market Trends",
-      "url": "https://www.hagerty.com/media/tags/market-trends/",
-      "status": "ok",
-      "items": 3
+      "items": 10
     }
   ],
   "decisions": [
     {
       "source": "Autoblog",
       "keep": false,
+      "reason": "EV-extra",
+      "title": "Verboden Defender-kloon van BYD gaat toch de verkoop in",
+      "link": "https://www.autoblog.nl/nieuws/verboden-defender-kloon-van-byd-gaat-toch-de-verkoop-in",
+      "details": {
+        "ev": [
+          "byd"
+        ]
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
       "reason": "geen unieke Autoblog-feature",
-      "title": "Wat klopt er niet aan deze Maybach bij Domeinen?",
+      "title": "Deze 'Maybach' bij Domeinen heeft maar vier cilinders",
       "link": "https://www.autoblog.nl/nieuws/wat-klopt-er-niet-aan-deze-maybach-bij-domeinen",
       "details": {
         "feature": [],
@@ -377,18 +356,6 @@
       "reason": "geen unieke Autoblog-feature",
       "title": "Deze Bekende Nederlander raakt in één nacht twee BMW's kwijt",
       "link": "https://www.autoblog.nl/nieuws/deze-bekende-nederlander-raakt-in-een-nacht-twee-bmw-s-kwijt",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "APK-scores Europa: dit zijn de betrouwbaarste en minst betrouwbare auto's",
-      "link": "https://www.autoblog.nl/nieuws/apk-scores-europa-dit-zijn-de-betrouwbaarste-en-minst-betrouwbare-auto-s",
       "details": {
         "feature": [],
         "tags": [],
@@ -968,175 +935,322 @@
       "link": "https://www.pistonheads.com/regulars/ph-spottedykywt/alfa-romeo-164-v6--ph-private-area/51952"
     },
     {
-      "source": "Hagerty Automotive History",
+      "source": "Auto Motor Klassiek",
       "keep": true,
-      "reason": "automotive history",
-      "title": "Uncovering the Mysteries of the Porsche 964 RS",
-      "link": "https://www.hagerty.com/media/automotive-history/uncovering-the-mysteries-of-the-porsche-964-rs/"
+      "reason": "klassieker / youngtimer",
+      "title": "Liefhebbers staan in de rij voor Ford Escort RS Cosworth van Walter van de Ven",
+      "link": "https://amklassiek.nl/ford-escort-rs-cosworth/2026/12/10/"
     },
     {
-      "source": "Hagerty Automotive History",
+      "source": "Auto Motor Klassiek",
       "keep": true,
-      "reason": "automotive history",
-      "title": "Up Close and Personal with the Only E39 M5 Touring BMW Ever Made",
-      "link": "https://www.hagerty.com/media/automotive-history/up-close-and-personal-with-the-only-e39-m5-touring-bmw-ever-made/"
+      "reason": "klassieker / youngtimer",
+      "title": "Nissan Sunny (1986-1990). Meerdere modellijnen, één naam voor Europa",
+      "link": "https://amklassiek.nl/nissan-sunny-1986-1990-meerdere-modellijnen-een-naam-voor-europa/2026/12/09/"
     },
     {
-      "source": "Hagerty Automotive History",
-      "keep": true,
-      "reason": "automotive history",
-      "title": "What Do Affordable EVs and Cyclecars Have in Common?",
-      "link": "https://www.hagerty.com/media/automotive-history/what-do-affordable-evs-and-cyclecars-have-in-common/"
-    },
-    {
-      "source": "Hagerty Automotive History",
-      "keep": true,
-      "reason": "automotive history",
-      "title": "4 Wild BMWs That Never Saw the Light of Day",
-      "link": "https://www.hagerty.com/media/automotive-history/4-wild-bmws-that-never-saw-the-light-of-day/"
-    },
-    {
-      "source": "Hagerty Maintenance & Tech",
+      "source": "Auto Motor Klassiek",
       "keep": false,
-      "reason": "navigatie/sectielink, geen artikel",
-      "title": "All Articles",
-      "link": "https://www.hagerty.com/media/all-articles/"
+      "reason": "geen autofeature",
+      "title": "Suzuki T500 en Stinger: twee heel verschillende tweetakttwins",
+      "link": "https://amklassiek.nl/suzuki-t500-en-stinger/2026/12/08/"
     },
     {
-      "source": "Hagerty Maintenance & Tech",
+      "source": "Auto Motor Klassiek",
       "keep": false,
-      "reason": "navigatie/sectielink, geen artikel",
-      "title": "Newsletters",
-      "link": "https://www.hagerty.com/media/newsletter/"
+      "reason": "geen autofeature",
+      "title": "Eerbetoon of oplichting: replica’s",
+      "link": "https://amklassiek.nl/eerbetoon-of-oplichting-replicas/2026/12/08/"
     },
     {
-      "source": "Hagerty Maintenance & Tech",
+      "source": "Auto Motor Klassiek",
       "keep": true,
-      "reason": "maintenance & tech",
-      "title": "6 Winter Project Ideas for Every Level of DIY",
-      "link": "https://www.hagerty.com/media/maintenance-and-tech/6-winter-project-ideas-for-every-level-of-diy/"
+      "reason": "eigenaarsverhaal",
+      "title": "Jaguar Mk2 (1967): ‘Getaway car’ voor Jan",
+      "link": "https://amklassiek.nl/jaguar-mark-ii/2026/12/07/"
     },
     {
-      "source": "Hagerty Maintenance & Tech",
+      "source": "Auto Motor Klassiek",
+      "keep": true,
+      "reason": "eigenaarsverhaal",
+      "title": "Volvo PV544 Sport (1965): authentiek rijgevoel voor Sieds",
+      "link": "https://amklassiek.nl/volvo-pv544-sport/2026/12/06/"
+    },
+    {
+      "source": "Auto Motor Klassiek",
       "keep": false,
-      "reason": "navigatie/sectielink, geen artikel",
-      "title": "Kyle Smith",
-      "link": "https://www.hagerty.com/media/author/kyle-smith/"
+      "reason": "geen autofeature",
+      "title": "Leve de winter!",
+      "link": "https://amklassiek.nl/leve-de-winter/2026/12/05/"
     },
     {
-      "source": "Hagerty Maintenance & Tech",
+      "source": "Auto Motor Klassiek",
       "keep": false,
-      "reason": "navigatie/sectielink, geen artikel",
-      "title": "Maintenance and Tech",
-      "link": "https://www.hagerty.com/media/tags/maintenance-and-tech/"
+      "reason": "geen autofeature",
+      "title": "Toyota Corolla Levin TE27. Wereldreis van een schaalmodel",
+      "link": "https://amklassiek.nl/toyota-corolla-levin-te27-wereldreis-van-een-schaalmodel/2026/12/04/"
     },
     {
-      "source": "Hagerty Maintenance & Tech",
+      "source": "Auto Motor Klassiek",
+      "keep": true,
+      "reason": "klassieker / youngtimer",
+      "title": "Chevrolet Impala 1964: Alexanders zelfgebouwde lowrider",
+      "link": "https://amklassiek.nl/chevrolet-impala-1964/2026/12/03/"
+    },
+    {
+      "source": "Auto Motor Klassiek",
       "keep": false,
-      "reason": "navigatie/sectielink, geen artikel",
-      "title": "Turbochargers",
-      "link": "https://www.hagerty.com/media/tags/turbochargers/"
+      "reason": "geen autofeature",
+      "title": "BMW R67 uit 1951: een boxer in Engelse caféracertraditie",
+      "link": "https://amklassiek.nl/bmw-r67/2026/12/02/"
     },
     {
-      "source": "Hagerty Maintenance & Tech",
+      "source": "Auto Motor Klassiek",
       "keep": false,
-      "reason": "navigatie/sectielink, geen artikel",
-      "title": "Piston Slap",
-      "link": "https://www.hagerty.com/media/tags/piston-slap/"
+      "reason": "geen autofeature",
+      "title": "Olie en infarcten",
+      "link": "https://amklassiek.nl/olie-en-infarcten/2026/12/02/"
     },
     {
-      "source": "Hagerty Maintenance & Tech",
+      "source": "Auto Motor Klassiek",
       "keep": false,
-      "reason": "navigatie/sectielink, geen artikel",
-      "title": "Motorcycles",
-      "link": "https://www.hagerty.com/media/tags/motorcycles/"
+      "reason": "geen autofeature",
+      "title": "TOCA 2. Het PlayStationgeluk van toen.",
+      "link": "https://amklassiek.nl/toca-2-het-playstationgeluk-van-toen/2026/12/01/"
     },
     {
-      "source": "Hagerty Maintenance & Tech",
+      "source": "Auto Motor Klassiek",
       "keep": true,
-      "reason": "maintenance & tech",
-      "title": "Could the SuperTurbo Solve Turbo Lag for Good?",
-      "link": "https://www.hagerty.com/media/maintenance-and-tech/could-the-superturbo-solve-turbo-lag-for-good/"
+      "reason": "eigenaarsverhaal",
+      "title": "Peugeot 305 GL Break (1980): zin in een kennismakingsdate?",
+      "link": "https://amklassiek.nl/peugeot-305-gl/2026/11/30/"
     },
     {
-      "source": "Hagerty Maintenance & Tech",
+      "source": "Auto Motor Klassiek",
       "keep": true,
-      "reason": "maintenance & tech",
-      "title": "Piston Slap: Why Don’t Manufacturers Share More Part Numbers?",
-      "link": "https://www.hagerty.com/media/advice/piston-slap/piston-slap-why-dont-manufacturers-share-more-part-numbers/"
+      "reason": "eigenaarsverhaal",
+      "title": "Fiat 128 1100 CL. ‘Blij dat ik klassiek rij’ voor Werner",
+      "link": "https://amklassiek.nl/fiat-128-1100-cl/2026/11/29/"
     },
     {
-      "source": "Hagerty Maintenance & Tech",
+      "source": "Auto Motor Klassiek",
       "keep": false,
-      "reason": "navigatie/sectielink, geen artikel",
-      "title": "Sajeev Mehta",
-      "link": "https://www.hagerty.com/media/author/sajeev-mehta/"
+      "reason": "geen autofeature",
+      "title": "Rij klassiek! (argumenten voor je partner)",
+      "link": "https://amklassiek.nl/rij-klassiek-argumenten-voor-je-partner/2026/11/28/"
     },
     {
-      "source": "Hagerty Maintenance & Tech",
-      "keep": true,
-      "reason": "maintenance & tech",
-      "title": "What Do Affordable EVs and Cyclecars Have in Common?",
-      "link": "https://www.hagerty.com/media/automotive-history/what-do-affordable-evs-and-cyclecars-have-in-common/"
+      "source": "Auto Motor Klassiek",
+      "keep": false,
+      "reason": "geen unieke liefhebbersfeature",
+      "title": "Renault 5 GTL. Nienke’s droomklassieker in AMK 12-2026",
+      "link": "https://amklassiek.nl/renault-5-gtl-nienkes-droomklassieker-in-amk-12-2026/2026/11/27/"
     },
     {
-      "source": "Hagerty Buyer's Guides",
-      "keep": true,
-      "reason": "classic buyer's guide",
-      "title": "Your Handy 1989–93 Porsche 911 (964) Buyer’s Guide",
-      "link": "https://www.hagerty.com/media/market-trends/hagerty-insider/market-spotlight/your-handy-1989-93-porsche-964-buyers-guide/"
+      "source": "Auto Motor Klassiek",
+      "keep": false,
+      "reason": "geen unieke liefhebbersfeature",
+      "title": "Austin Maestro kan best ’n schouderklopje gebruiken",
+      "link": "https://amklassiek.nl/austin-maestro-1-3-special/2026/11/26/"
     },
     {
-      "source": "Hagerty Buyer's Guides",
-      "keep": true,
-      "reason": "classic buyer's guide",
-      "title": "Your Handy 1999–2002 R34 Nissan Skyline GT-R Buyer’s Guide",
-      "link": "https://www.hagerty.com/media/market-trends/hagerty-insider/market-spotlight/your-handy-1999-2002-r34-nissan-skyline-gt-r-buyers-guide/"
+      "source": "Auto Motor Klassiek",
+      "keep": false,
+      "reason": "geen autofeature",
+      "title": "Mobiliteitsgarantie",
+      "link": "https://amklassiek.nl/mobiliteitsgarantie/2026/11/25/"
     },
     {
-      "source": "Hagerty Buyer's Guides",
-      "keep": true,
-      "reason": "classic buyer's guide",
-      "title": "Your Handy 1936–55 MG T-Type Midget Buyer’s Guide",
-      "link": "https://www.hagerty.com/media/market-trends/your-handy-1936-55-mg-t-type-midget-buyers-guide/"
+      "source": "Auto Motor Klassiek",
+      "keep": false,
+      "reason": "geen unieke liefhebbersfeature",
+      "title": "InterClassics Brussels 2026. Rallylegendes, veel aanbod, én 26.660 bezoekers",
+      "link": "https://amklassiek.nl/interclassics-brussels-2026-rallylegendes-veel-aanbod-en-26-660-bezoekers/2026/11/24/"
     },
     {
-      "source": "Hagerty Buyer's Guides",
+      "source": "Auto Motor Klassiek",
       "keep": true,
-      "reason": "classic buyer's guide",
-      "title": "Your Handy 1996–2000 Mercedes-Benz C36 and C43 AMG Buyer’s Guide",
-      "link": "https://www.hagerty.com/media/market-trends/hagerty-insider/your-handy-1996-2000-mercedes-benz-c36-and-c43-amg-buyers-guide/"
+      "reason": "eigenaarsverhaal",
+      "title": "Volkswagen T1 Kombi 11-raams (1964): VW in de hoofdrol voor Sander en Femme",
+      "link": "https://amklassiek.nl/volkswagen-t-1-mobiele-verkeerstoren/2026/11/23/"
     },
     {
-      "source": "Hagerty Buyer's Guides",
-      "keep": true,
-      "reason": "classic buyer's guide",
-      "title": "From T-Type to Grand National and GNX: Your Handy Buick Turbo Buyer’s Guide",
-      "link": "https://www.hagerty.com/media/market-trends/hagerty-insider/from-t-type-to-grand-national-and-gnx-your-handy-buick-turbo-buyers-guide/"
+      "source": "Auto Motor Klassiek",
+      "keep": false,
+      "reason": "geen unieke liefhebbersfeature",
+      "title": "James Bond koos voor een Eend: de bijzondere Citroën 2CV 007",
+      "link": "https://amklassiek.nl/james-bond-koos-voor-een-eend-de-bijzondere-citroen-2cv-007/2026/11/22/"
     },
     {
-      "source": "Hagerty Market Trends",
-      "keep": true,
-      "reason": "collector-car market",
-      "title": "183-MPH Land Speed Lincoln Mark VIII Is A Sub-$20K Dream Come True",
-      "link": "https://www.hagerty.com/media/market-trends/hagerty-insider/sale-of-the-week/183-mph-land-speed-lincoln-mark-viii-is-a-sub-20k-dream-come-true/"
+      "source": "Auto Motor Klassiek",
+      "keep": false,
+      "reason": "geen autofeature",
+      "title": "Morrens’ nalatenschap",
+      "link": "https://amklassiek.nl/morrens-nalatenschap/2026/11/21/"
     },
     {
-      "source": "Hagerty Market Trends",
-      "keep": true,
-      "reason": "collector-car market",
-      "title": "The Collector Car Market Continues to Cool as Summer Heats up",
-      "link": "https://www.hagerty.com/media/market-trends/the-collector-car-market-continues-to-cool-as-summer-heats-up/"
+      "source": "Auto Motor Klassiek",
+      "keep": false,
+      "reason": "geen autofeature",
+      "title": "Bremen Classic Motorshow 2027. De hoofdthema’s voor de jubileumeditie. Deel 2: de motoren",
+      "link": "https://amklassiek.nl/bremen-classic-motorshow-2027-de-hoofdthemas-voor-de-jubileumeditie-deel-2-de-motoren/2026/11/20/"
     },
     {
-      "source": "Hagerty Market Trends",
+      "source": "Auto Motor Klassiek",
+      "keep": false,
+      "reason": "geen autofeature",
+      "title": "Essen Motor Show 2026: twee hallen voor klassiekers en youngtimers",
+      "link": "https://amklassiek.nl/essen-motor-show-2026/2026/11/19/"
+    },
+    {
+      "source": "Auto Motor Klassiek",
+      "keep": false,
+      "reason": "geen autofeature",
+      "title": "Bremen Classic Motorshow 2027. De hoofdthema’s voor de jubileumeditie. Deel 1: ‘Europas V8-Supercars mit US-Herz’",
+      "link": "https://amklassiek.nl/bremen-classic-motorshow-2027-de-hoofdthemas-voor-de-jubileumeditie-deel-1-europas-v8-supercars-mit-us-herz/2026/11/18/"
+    },
+    {
+      "source": "Auto Motor Klassiek",
+      "keep": false,
+      "reason": "geen autofeature",
+      "title": "Aan de inlaatkant",
+      "link": "https://amklassiek.nl/aan-de-inlaatkant/2026/11/17/"
+    },
+    {
+      "source": "Auto Motor Klassiek",
+      "keep": false,
+      "reason": "bronlimiet",
+      "title": "Ford Escort Sedan: raspaard uit de stal van Ford voor Tom",
+      "link": "https://amklassiek.nl/ford-escort-mk2-rs-2000/2026/11/16/"
+    },
+    {
+      "source": "Auto Motor Klassiek",
+      "keep": false,
+      "reason": "bronlimiet",
+      "title": "Neckar Weinsberg Limousette (1962): ‘Belle Machina’ voor Marijke",
+      "link": "https://amklassiek.nl/neckar-weinsberg-limousette/2026/11/15/"
+    },
+    {
+      "source": "Auto Motor Klassiek",
+      "keep": false,
+      "reason": "geen autofeature",
+      "title": "Cadzand revisited",
+      "link": "https://amklassiek.nl/cadzand-revisited/2026/11/14/"
+    },
+    {
+      "source": "Auto Motor Klassiek",
+      "keep": false,
+      "reason": "EV-extra",
+      "title": "Mazda MX-3. De compacte 2 + 2 coupé met bijzondere techniek",
+      "link": "https://amklassiek.nl/mazda-mx-3-de-compacte-2-2-coupe-met-bijzondere-techniek/2026/11/13/",
+      "details": {
+        "ev": [
+          "bev"
+        ]
+      }
+    },
+    {
+      "source": "Auto Motor Klassiek",
+      "keep": false,
+      "reason": "bronlimiet",
+      "title": "Bertus restaureerde zijn Fiat 2300 Berlina in tien jaar",
+      "link": "https://amklassiek.nl/fiat-2300/2026/11/12/"
+    },
+    {
+      "source": "Auto Motor Klassiek",
+      "keep": false,
+      "reason": "geen unieke liefhebbersfeature",
+      "title": "Dertig jaar Porsche Boxster (986). Nieuw tijdperk, terug naar oude waarden",
+      "link": "https://amklassiek.nl/dertig-jaar-porsche-boxster-nieuw-tijdperk-terug-naar-oude-waarden/2026/11/11/"
+    },
+    {
+      "source": "The Autopian",
       "keep": true,
-      "reason": "collector-car market",
-      "title": "Making Sense of the Exotic Collector Car Craziness in 2026",
-      "link": "https://www.hagerty.com/media/market-trends/making-sense-of-the-exotic-collector-car-craziness-in-2026/"
+      "reason": "autotechniek / project",
+      "title": "Here’s How I’d Make An EcoBoost-Powered Zagato-Style-Cabrio Restomod Out Of A 1980 Ford Fairmont Futura",
+      "link": "https://www.theautopian.com/heres-how-id-make-an-ecoboost-powered-zagato-style-cabrio-restomod-out-of-a-1980-ford-fairmont-futura/"
+    },
+    {
+      "source": "The Autopian",
+      "keep": false,
+      "reason": "EV-extra",
+      "title": "Harley-Davidson’s Electric Motorcycle Brand Just Filed For Bankruptcy, And Things Are Looking Bleak",
+      "link": "https://www.theautopian.com/harley-davidsons-electric-motorcycle-brand-just-filed-for-bankruptcy-and-things-are-looking-bleak/",
+      "details": {
+        "ev": [
+          "electric"
+        ]
+      }
+    },
+    {
+      "source": "The Autopian",
+      "keep": false,
+      "reason": "geen unieke liefhebbersfeature",
+      "title": "The Gorgeous Genesis G90 Gets Less Screen And Looks All The Better For It",
+      "link": "https://www.theautopian.com/the-gorgeous-genesis-g90-gets-less-screen-and-looks-all-the-better-for-it/"
+    },
+    {
+      "source": "The Autopian",
+      "keep": true,
+      "reason": "historie / ontwerp",
+      "title": "This Seems To Be One Of The Earliest Types Of What We Now Think Of As Hazard Lights",
+      "link": "https://www.theautopian.com/this-seems-to-be-one-of-the-earliest-types-of-what-we-now-think-of-as-hazard-lights/"
+    },
+    {
+      "source": "The Autopian",
+      "keep": false,
+      "reason": "dagelijks nieuws / geen autofeature",
+      "title": "Honda’s Youngish New CEO Wants To Make The Company More ‘Youthful’ And ‘Agile’",
+      "link": "https://www.theautopian.com/hondas-youngish-new-ceo-wants-to-make-the-company-more-youthful-and-agile/"
+    },
+    {
+      "source": "The Autopian",
+      "keep": false,
+      "reason": "EV-extra",
+      "title": "What’s Your Favorite Car With An Engine From A Different Manufacturer?",
+      "link": "https://www.theautopian.com/whats-your-favorite-car-with-an-engine-from-a-different-manufacturer/",
+      "details": {
+        "ev": [
+          "electric"
+        ]
+      }
+    },
+    {
+      "source": "The Autopian",
+      "keep": false,
+      "reason": "geen syndicatie",
+      "title": "",
+      "link": ""
+    },
+    {
+      "source": "The Autopian",
+      "keep": false,
+      "reason": "dagelijks nieuws / geen autofeature",
+      "title": "When You Spend Too Much Time On OnlyV10s: COTD",
+      "link": "https://www.theautopian.com/when-you-spend-too-much-time-on-onlyv10s-cotd/"
+    },
+    {
+      "source": "The Autopian",
+      "keep": true,
+      "reason": "autohistorie",
+      "title": "BMW Built The Manual E39 M5 Wagon Of Your Dreams, And Why It Was Never Sold Is Depressingly Simple",
+      "link": "https://www.theautopian.com/bmw-built-the-manual-e39-m5-wagon-of-your-dreams-and-why-it-was-never-sold-is-depressingly-simple/"
+    },
+    {
+      "source": "The Autopian",
+      "keep": false,
+      "reason": "EV-extra",
+      "title": "The 671-Horsepower Mercedes-AMG C 53 Electric Is Slower Than Its Little Brother",
+      "link": "https://www.theautopian.com/the-671-horsepower-mercedes-amg-c-53-electric-is-slower-than-its-little-brother/",
+      "details": {
+        "ev": [
+          "electric",
+          "ioniq 6"
+        ]
+      }
     }
   ],
   "duplicates": [],
-  "input_items": 79,
-  "output_items": 78
+  "input_items": 74,
+  "output_items": 74
 }

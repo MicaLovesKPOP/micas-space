@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-10T20:01:28.495694+00:00",
+  "generated_at": "2026-12-11T09:41:44.153084+00:00",
   "sources": [
     {
       "name": "AutoWeek core",
       "url": "/home/runner/work/micas-space/micas-space/feeds/autoweek/autoweek-filtered.xml",
       "status": "ok",
-      "items": 23
+      "items": 24
     },
     {
       "name": "Autoblog",
@@ -71,6 +71,68 @@
     }
   ],
   "decisions": [
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "EV-extra",
+      "title": "Deze SUV lacht iedere EV uit: 1.500 kilometer elektrisch en tanken in 5 minuten",
+      "link": "https://www.autoblog.nl/nieuws/hyundai-nexo-rijdt-bijna-1-500-kilometer-aan-een-stuk-op-waterstof",
+      "details": {
+        "ev": [
+          "elektrisch",
+          "ev"
+        ]
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "EV-extra",
+      "title": "Dieselbeuker of RS5: Bayern München-spelers mogen weer wat diks rijden",
+      "link": "https://www.autoblog.nl/nieuws/bayern-spelers-kiezen-weer-dikke-audi-s-rs5-en-diesels",
+      "details": {
+        "ev": [
+          "elektrisch"
+        ]
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "EV-extra",
+      "title": "Dit doet -7 graden met de actieradius van je elektrische auto",
+      "link": "https://www.autoblog.nl/nieuws/actieradius-elektrische-auto-bij-7-graden-wat-blijft-er-over",
+      "details": {
+        "ev": [
+          "actieradius",
+          "elektrisch"
+        ]
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "GTA 6 is game van het jaar en valt in prijzenregen",
+      "link": "https://www.autoblog.nl/nieuws/gta-6-wint-game-of-the-year-en-breekt-record-bij-the-game-awards",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Zo is het Nederlandse tankstation door de jaren veranderd",
+      "link": "https://www.autoblog.nl/nieuws/nederlandse-tankstations-veranderen-minder-pompen-grotere-shops",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
     {
       "source": "Autoblog",
       "keep": false,
@@ -300,66 +362,6 @@
         "ev": [
           "elektrisch"
         ]
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "EV-extra",
-      "title": "Instap ID. Polo is ‘minder veilig’, tenzij je deze optie aanvinkt",
-      "link": "https://www.autoblog.nl/nieuws/deze-optie-maakt-de-instap-id-polo-veiliger",
-      "details": {
-        "ev": [
-          "elektrisch"
-        ]
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Voor dit parkeerplekje betaal je meer dan 5,8 miljoen",
-      "link": "https://www.autoblog.nl/nieuws/voor-deze-parkeerplaats-betaal-je-5-8-miljoen",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Zo belachelijk veel duurder zijn verkeersboetes geworden",
-      "link": "https://www.autoblog.nl/nieuws/zo-absurd-veel-duurder-zijn-verkeersboetes-geworden",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Alleen om deze reden zou je deze 911 Turbo S niet moeten kopen",
-      "link": "https://www.autoblog.nl/nieuws/deze-occasion-moet-je-niet-kopen",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Deze Bekende Nederlander raakt in één nacht twee BMW's kwijt",
-      "link": "https://www.autoblog.nl/nieuws/deze-bekende-nederlander-raakt-in-een-nacht-twee-bmw-s-kwijt",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
       }
     },
     {
@@ -721,6 +723,13 @@
       "source": "PistonHeads Shed of the Week",
       "keep": true,
       "reason": "Shed of the Week",
+      "title": "Subaru Impreza RX | Shed of the Week",
+      "link": "https://www.pistonheads.com/regulars/ph-features-sheds/subaru-impreza-rx--shed-of-the-week/52014"
+    },
+    {
+      "source": "PistonHeads Shed of the Week",
+      "keep": true,
+      "reason": "Shed of the Week",
       "title": "Mercedes-Benz R320 | Shed of the Week",
       "link": "https://www.pistonheads.com/regulars/ph-features-sheds/mercedes-benz-r320--shed-of-the-week/51985"
     },
@@ -814,13 +823,6 @@
       "reason": "Shed of the Week",
       "title": "MG F | Shed of the Week",
       "link": "https://www.pistonheads.com/regulars/ph-features-sheds/mg-f--shed-of-the-week/51638"
-    },
-    {
-      "source": "PistonHeads Shed of the Week",
-      "keep": true,
-      "reason": "Shed of the Week",
-      "title": "Mercedes CLS320 CDI | Shed of the Week",
-      "link": "https://www.pistonheads.com/regulars/ph-features-sheds/mercedes-cls320-cdi--shed-of-the-week/51615"
     },
     {
       "source": "PistonHeads Spotted",
@@ -1165,6 +1167,40 @@
     },
     {
       "source": "The Autopian",
+      "keep": false,
+      "reason": "EV-extra",
+      "title": "This Might Be The First Affordable Chinese EV Sold In Canada",
+      "link": "https://www.theautopian.com/this-might-be-the-first-affordable-chinese-ev-sold-in-canada/",
+      "details": {
+        "ev": [
+          "electric",
+          "ev"
+        ]
+      }
+    },
+    {
+      "source": "The Autopian",
+      "keep": false,
+      "reason": "dagelijks nieuws / geen autofeature",
+      "title": "The Craziest Motorcycle You Can Buy Today Has A 420 HP Helicopter Gas Turbine Engine, And It Melts Car Bumpers",
+      "link": "https://www.theautopian.com/the-craziest-motorcycle-you-can-buy-today-has-a-420-hp-helicopter-gas-turbine-engine-and-it-melts-car-bumpers/"
+    },
+    {
+      "source": "The Autopian",
+      "keep": false,
+      "reason": "geen unieke liefhebbersfeature",
+      "title": "We’ve Got A Really Fun Way To Give The Gift Of Autopian Membership!",
+      "link": "https://www.theautopian.com/weve-got-a-really-fun-way-to-give-the-gift-of-autopian-membership/"
+    },
+    {
+      "source": "The Autopian",
+      "keep": false,
+      "reason": "geen unieke liefhebbersfeature",
+      "title": "The New Maserati Levante Actually Looks Pretty Good But Where’s The V8?",
+      "link": "https://www.theautopian.com/the-new-maserati-levante-actually-looks-pretty-good-but-wheres-the-v8/"
+    },
+    {
+      "source": "The Autopian",
       "keep": true,
       "reason": "autotechniek / project",
       "title": "Here’s How I’d Make An EcoBoost-Powered Zagato-Style-Cabrio Restomod Out Of A 1980 Ford Fairmont Futura",
@@ -1212,40 +1248,6 @@
       "details": {
         "ev": [
           "electric"
-        ]
-      }
-    },
-    {
-      "source": "The Autopian",
-      "keep": false,
-      "reason": "geen syndicatie",
-      "title": "",
-      "link": ""
-    },
-    {
-      "source": "The Autopian",
-      "keep": false,
-      "reason": "dagelijks nieuws / geen autofeature",
-      "title": "When You Spend Too Much Time On OnlyV10s: COTD",
-      "link": "https://www.theautopian.com/when-you-spend-too-much-time-on-onlyv10s-cotd/"
-    },
-    {
-      "source": "The Autopian",
-      "keep": true,
-      "reason": "autohistorie",
-      "title": "BMW Built The Manual E39 M5 Wagon Of Your Dreams, And Why It Was Never Sold Is Depressingly Simple",
-      "link": "https://www.theautopian.com/bmw-built-the-manual-e39-m5-wagon-of-your-dreams-and-why-it-was-never-sold-is-depressingly-simple/"
-    },
-    {
-      "source": "The Autopian",
-      "keep": false,
-      "reason": "EV-extra",
-      "title": "The 671-Horsepower Mercedes-AMG C 53 Electric Is Slower Than Its Little Brother",
-      "link": "https://www.theautopian.com/the-671-horsepower-mercedes-amg-c-53-electric-is-slower-than-its-little-brother/",
-      "details": {
-        "ev": [
-          "electric",
-          "ioniq 6"
         ]
       }
     }

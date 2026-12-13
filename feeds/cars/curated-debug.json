@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T17:59:30.151630+00:00",
+  "generated_at": "2026-12-13T07:30:27.059133+00:00",
   "sources": [
     {
       "name": "AutoWeek core",
@@ -71,6 +71,13 @@
     }
   ],
   "decisions": [
+    {
+      "source": "Autoblog",
+      "keep": true,
+      "reason": "Autoblog #mijnauto",
+      "title": "Is de VW van Storm een gewone Passat? Wacht maar tot je de motor hoort! #MijnAuto",
+      "link": "https://www.autoblog.nl/video/storm-bouwde-zijn-passat-om-met-porsche-remmen-mijnauto"
+    },
     {
       "source": "Autoblog",
       "keep": false,
@@ -340,20 +347,6 @@
       }
     },
     {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Belastingdienst wijst BPM-taxaties massaal af bij importeren auto",
-      "link": "https://www.autoblog.nl/nieuws/bpm-taxaties-afgewezen-autobedrijven-willen-duidelijkheid-van-fiscus",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": [
-          "belasting"
-        ]
-      }
-    },
-    {
       "source": "PistonHeads PH Heroes",
       "keep": true,
       "reason": "PH Heroes / terugblik",
@@ -600,6 +593,13 @@
       "source": "PistonHeads Six of the Best",
       "keep": true,
       "reason": "Six of the Best",
+      "title": "Panzer-grade prowess for less | Six of the Best",
+      "link": "https://www.pistonheads.com/features/ph-six-of-the-best/panzer-grade-prowess-for-less--six-of-the-best/52017"
+    },
+    {
+      "source": "PistonHeads Six of the Best",
+      "keep": true,
+      "reason": "Six of the Best",
       "title": "Big-cube cabs for winter blues | Six of the Best",
       "link": "https://www.pistonheads.com/features/ph-six-of-the-best/big-cube-cabs-for-winter-blues--six-of-the-best/51991"
     },
@@ -693,13 +693,6 @@
       "reason": "Six of the Best",
       "title": "Unmissable JDM all-stars | Six of the Best",
       "link": "https://www.pistonheads.com/features/ph-six-of-the-best/unmissable-jdm-all-stars--six-of-the-best/51644"
-    },
-    {
-      "source": "PistonHeads Six of the Best",
-      "keep": true,
-      "reason": "Six of the Best",
-      "title": "Small but surprisingly mighty | Six of the Best",
-      "link": "https://www.pistonheads.com/features/ph-six-of-the-best/small-but-surprisingly-mighty--six-of-the-best/51623"
     },
     {
       "source": "PistonHeads Shed of the Week",
@@ -1236,6 +1229,6 @@
     }
   ],
   "duplicates": [],
-  "input_items": 76,
-  "output_items": 76
+  "input_items": 77,
+  "output_items": 77
 }

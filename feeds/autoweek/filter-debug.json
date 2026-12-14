@@ -1,10 +1,114 @@
 {
-  "generated_at": "2026-12-13T23:05:42.155653+00:00",
+  "generated_at": "2026-12-14T10:39:56.825763+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
   "kept_items": 25,
   "dropped_items": 0,
   "decisions": [
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Benzineprijs op laagste niveau in negen maanden",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/benzineprijs-op-laagste-niveau-in-negen-maanden/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [
+          "prijs van",
+          "goedkoper"
+        ],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "EV article kept because no routine-consumer trigger matched",
+      "title": "Ook Rolls-Royce ontkomt niet aan de elektrische SUV, maar het maakt hem toch een beetje klassiek",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/ook-rolls-royce-ontkomt-niet-aan-de-elektrische-suv-maar-het-maakt-hem-toch-een-beetje-klassiek/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "elektrisch"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Ford Frontline doet wat Ford momenteel het beste kan",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/ford-frontline-doet-wat-ford-momenteel-het-beste-kan/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "De nieuwe Nissan Skyline is retro, heeft achterwielaandrijving, een beul van een V6 en een handbak!",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/de-nieuwe-nissan-skyline-is-met-ai-ontworpen-en-heeft-dus-weer-vier-ronde-achterlichten/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": [
+          "nieuwe "
+        ]
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "VS stevenen af op verkoopverbod Chinese auto’s tot minstens 2042",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/vs-stevenen-af-op-verkoopverbod-chinese-autos-tot-minstens-2042/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [
+          "verbod",
+          "wetgeving"
+        ],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Voormalig Volkswagen-topman vreest dat sommige Chinese auto's straks niets meer waard zijn",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/voormalig-volkswagen-topman-vreest-dat-sommige-chinese-autos-straks-niets-meer-waard-zijn/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "EV article kept because no routine-consumer trigger matched",
+      "title": "Elektrische Mercedes-Benz E-klasse: een stuk traditioneler en klaar om de EQE te vervangen",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/elektrische-mercedes-benz-e-klasse-traditioneler-en-klaar-om-de-eqe-te-vervangen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "elektrisch",
+          "eqe"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
     {
       "keep": true,
       "reason": "EV article kept because no routine-consumer trigger matched",
@@ -250,103 +354,6 @@
         "exceptional": [],
         "boring": [],
         "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Audi’s door Trump aangekondigde fabriek gaat er misschien toch niet komen",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/audis-door-trump-aangekondigde-fabriek-gaat-er-misschien-toch-niet-komen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Nissan pompt 1,3 miljard euro in nieuwe modellen en nieuwe banen",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/nissan-pompt-13-miljard-euro-in-de-verenigde-staten-voor-nieuwe-modellen-en-nieuwe-banen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "nieuwe "
-        ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Adviesprijs diesel voor het eerst sinds juli onder €2,30",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/adviesprijs-diesel-voor-het-eerst-sinds-juli-onder-230-euro/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Geely 'Project KO11' voor Europa: meer beeld en specs",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/geely-project-ko11-voor-europa-meer-beeld-en-specs/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Renault Kangoo: nieuwe generatie van populaire bestelauto",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/renault-kangoo-nieuwe-generatie-van-populaire-bestelauto/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "nieuwe "
-        ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Freelander 8 wordt eerste auto met nieuw Europees assistentiesysteem",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/freelander-8-wordt-eerste-auto-met-nieuw-europees-assistentiesysteem/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Nieuwe topman mag Maserati uit het slop trekken",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/nieuwe-topman-mag-maserati-uit-het-slop-trekken/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "nieuwe "
-        ]
       }
     }
   ]

@@ -1,14 +1,141 @@
 {
-  "generated_at": "2026-12-14T10:39:56.825763+00:00",
+  "generated_at": "2026-12-15T07:56:25.098425+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
-  "kept_items": 25,
-  "dropped_items": 0,
+  "kept_items": 24,
+  "dropped_items": 1,
   "decisions": [
     {
       "keep": true,
       "reason": "non-EV car news",
-      "title": "Benzineprijs op laagste niveau in negen maanden",
+      "title": "Autoconcern Stellantis gaat productie in VS tijdelijk stilleggen",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/autoconcern-stellantis-gaat-productie-in-vs-tijdelijk-stilleggen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": false,
+      "reason": "routine EV product/update coverage",
+      "title": "Jeep Recon: nieuwe flinke en elektrische Jeep eindelijk klaar voor Nederland",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/jeep-recon-nieuwe-flinke-en-elektrische-jeep-eindelijk-klaar-voor-nederland/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "elektrisch"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": [
+          "nieuwe "
+        ]
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "De Mazda 6e blijkt ook nog een beetje Duits te zijn",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/de-mazda-6e-blijkt-ook-nog-een-beetje-duits-te-zijn/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Volkswagen-medewerkers krijgen tot €50.000 als ze snel vertrekken",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/volkswagen-medewerkers-krijgen-tot-e50-000-als-ze-snel-vertrekken/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Jan (60) rijdt al 400.000 km in zijn BMW X1: 'Ik bespaar niet op onderhoud, dat verdien je terug'",
+      "link": "https://www.autoweek.nl/autotests/artikel/jan-60-rijdt-al-400-00-km-in-zijn-bmw-x1-ik-bespaar-niet-op-onderhoud-dat-verdien-je-terug/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Deze Ford Excursion is de mrb-koning van Nederland",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/tot-550-euro-per-maand-voor-deze-ford-excursion-betaal-je-recordveel-wegenbelasting/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "EV article kept because no routine-consumer trigger matched",
+      "title": "De Nio ET5 is compleet vernieuwd, maar of hij nog naar Nederland komt ...",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/de-nio-et5-is-compleet-vernieuwd-maar-of-hij-nog-naar-nederland-komt/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "nio "
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Volkswagen gaat eigen chips ontwikkelen in Duitsland",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/volkswagen-gaat-eigen-chips-ontwikkelen-in-duitsland/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [
+          "ontslag"
+        ],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "EV article kept because no routine-consumer trigger matched",
+      "title": "Canada staat Geely E5 toe als eerste Chinese EV",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/canada-staat-geely-e5-toe-als-eerste-chinese-ev/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "ev"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "De afgelopen negen maanden was benzine niet zo goedkoop als nu",
       "link": "https://www.autoweek.nl/autonieuws/artikel/benzineprijs-op-laagste-niveau-in-negen-maanden/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
       "matches": {
         "ev": [],
@@ -224,130 +351,6 @@
       "reason": "non-EV car news",
       "title": "De Kia Picanto is klein en fijn, maar de Suzuki Swift is groter en beter",
       "link": "https://www.autoweek.nl/autotests/artikel/de-kia-picanto-is-klein-en-fijn-maar-de-suzuki-swift-is-groter-en-beter/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Bij deze auto's kon je de motor onder de kap op twee manieren aantreffen",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/bij-deze-autos-kon-je-de-motor-onder-de-kap-op-twee-manieren-aantreffen-overdwars-of-in-lengterichting/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Op deze camper met V6 is bijna €90.000 afgeschreven: Amerikaanse Ducato-neef met dikke 3.6",
-      "link": "https://www.autoweek.nl/autotests/artikel/op-deze-camper-met-v6-is-bijna-e90-000-afgeschreven-amerikaanse-ducato-neef-met-dikke-3-6-pentastar/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [
-          "prijs van"
-        ],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Deze sportieve topversies van jaren 80 middenklassers stijgen het meest in waarde",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/deze-sportieve-topversies-van-jaren-80-middenklassers-stijgen-het-meest-in-waarde/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "De vernieuwde Kia Niro is onopvallend best aantrekkelijk – Back to basics",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/de-vernieuwde-kia-niro-is-onopvallend-best-aantrekkelijk-back-to-basics/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "vernieuwde "
-        ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "'Ik laad mijn Audi Q5 e-Hybrid op bij rijden op snelweg en ik wil hem chippen: verstandig?'",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/ik-laad-mijn-audi-q5-e-hybrid-op-bij-rijden-op-snelweg-en-ik-wil-hem-chippen-graag-jullie-visie-hierop/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Volvo in de problemen: directie roept personeel bijeen vanwege ‘kritieke situatie’",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/volvo-in-de-problemen-directie-roept-personeel-bijeen-vanwege-kritieke-situatie/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Zelfs een stokoude Fiat 500 koop je voor slechts €9.000: kies je originele kerstboomtransportertje",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/zelfs-een-stokoude-fiat-500-koop-je-voor-slechts-e9-000-kies-je-originele-kerstboomtransportertje/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "EV article kept because no routine-consumer trigger matched",
-      "title": "Eerst kennismaking Xpeng L05: groter dan G6, maar minder EV-techniek",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/eerst-kennismaking-xpeng-l05-groter-dan-g6-maar-minder-ev-techniek/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "ev",
-          "xpeng"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Auto's van Omoda en Jaecoo zijn nu toch bij Univé te verzekeren",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/autos-van-omoda-en-jaecoo-zijn-nu-toch-bij-unive-te-verzekeren/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
       "matches": {
         "ev": [],
         "major": [],

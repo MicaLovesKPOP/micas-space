@@ -1,10 +1,55 @@
 {
-  "generated_at": "2026-12-16T14:51:37.820790+00:00",
+  "generated_at": "2026-12-16T22:36:27.342075+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
-  "kept_items": 24,
-  "dropped_items": 1,
+  "kept_items": 23,
+  "dropped_items": 2,
   "decisions": [
+    {
+      "keep": true,
+      "reason": "EV article kept because no routine-consumer trigger matched",
+      "title": "Bijna 160 miljoen euro extra voor subsidie aanschaf gebruikte EV (sloopregeling!)",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/bijna-160-miljoen-euro-extra-subsidie-voor-aanschaf-elektrische-auto/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "ev"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Deze keurige BMW X6 is klaar voor youngtimerjaar 2027",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/deze-keurige-bmw-x6-is-klaar-voor-youngtimerjaar-2027/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": false,
+      "reason": "routine EV product/update coverage",
+      "title": "De vernieuwde Volvo XC40 rijdt nog altijd uitstekend en blijft als EX40 een goede deal",
+      "link": "https://www.autoweek.nl/autotests/artikel/de-vernieuwde-volvo-xc40-rijdt-nog-altijd-uitstekend-en-blijft-als-ex40-een-goede-deal/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "ex40"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": [
+          "vernieuwde "
+        ]
+      }
+    },
     {
       "keep": true,
       "reason": "non-EV car news",
@@ -317,49 +362,6 @@
         "ev": [
           "tesla"
         ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "De nieuwe ‘Autobianchi’ is de duurste Fiat Pandina van Nederland",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/de-nieuwe-autobianchi-is-de-duurste-fiat-pandina-van-nederland/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "nieuwe "
-        ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Van de populairste Renault in Nederland zijn wereldwijd 17 miljoen exemplaren verkocht",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/van-de-populairste-renault-in-nederland-zijn-wereldwijd-17-miljoen-exemplaren-verkocht/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "in nederland"
-        ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Wie lichtmetaal wil, hoeft de goedkoopste Renault Twingo niet te laten staan",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/ook-op-de-goedkoopste-renault-twingo-kun-je-nu-lichtmetalen-wielen-krijgen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
         "major": [],
         "exceptional": [],
         "boring": [],

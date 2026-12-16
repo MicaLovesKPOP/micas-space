@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:40:58.476551+00:00",
+  "generated_at": "2026-12-16T14:51:45.288073+00:00",
   "sources": [
     {
       "name": "AutoWeek core",
@@ -60,8 +60,9 @@
     {
       "name": "Auto Motor Klassiek",
       "url": "https://amklassiek.nl/feed/",
-      "status": "ok",
-      "items": 500
+      "status": "error",
+      "items": 0,
+      "error": "robots.txt is geen tekstbestand"
     },
     {
       "name": "The Autopian",
@@ -71,6 +72,163 @@
     }
   ],
   "decisions": [
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Tanktoerisme draait om: Duitsers rijden straks naar Nederland",
+      "link": "https://www.autoblog.nl/nieuws/tanktoerisme-draait-om-duitsers-rijden-straks-naar-nederland",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "EV-extra",
+      "title": "Flash Charger van BYD heeft zijn eerste rokende slachtoffer te pakken",
+      "link": "https://www.autoblog.nl/nieuws/byd-laadt-zo-snel-dat-de-accu-spontaan-begint-te-roken",
+      "details": {
+        "ev": [
+          "byd"
+        ]
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Oei: Stellantis legt fabriek bijna twee maanden stil",
+      "link": "https://www.autoblog.nl/nieuws/deze-stellantis-fabriek-krijgt-een-kerstvakantie-van-zeven-weken",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "ID. Cross R-Line prijzen: GTI-motor voor een mille meer dan de ID. Polo GTI",
+      "link": "https://www.autoblog.nl/nieuws/volkswagen-id-cross-r-line-alle-nederlandse-prijzen",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Deze Skyline R34 GT-R op Marktplaats heeft iets waar Nissan kippenvel van krijgt",
+      "link": "https://www.autoblog.nl/nieuws/deze-skyline-op-marktplaats-heeft-iets-waar-nissan-kippenvel-van-krijgt",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "EV-extra",
+      "title": "Nieuwe Renault Twingo is leuk om te zien, maar minder leuk om mee te botsen",
+      "link": "https://www.autoblog.nl/nieuws/nieuwe-renault-twingo-stelt-zwaar-teleur-bij-euro-ncap-crashtest-dit-gaat-er-mis",
+      "details": {
+        "ev": [
+          "elektrisch"
+        ]
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Lege auto glijdt de snelweg op",
+      "link": "https://www.autoblog.nl/video/lege-auto-glijdt-de-snelweg-op",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Bekendste Fiat krijgt 10e (!) productiepauze in minder dan drie jaar tijd",
+      "link": "https://www.autoblog.nl/nieuws/stellantis-pauzeert-al-voor-de-10-keer-de-productie-van-de-fiat-500",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "EV-extra",
+      "title": "BMW viert 100.000ste iX3, maar iets klopt niet helemaal",
+      "link": "https://www.autoblog.nl/nieuws/bmw-viert-100-000ste-ix3-maar-iets-klopt-niet-helemaal",
+      "details": {
+        "ev": [
+          "elektrisch",
+          "ix3"
+        ]
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Max Verstappen en Lambiase geven prachtig inkijkje in samenwerking",
+      "link": "https://www.autoblog.nl/nieuws/verstappen-en-lambiase-lachen-om-uitbrander-ik-heb-hem-op-zijn-kop-gegeven",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Verraadt deze Porsche-reclame een nieuwe 911 Turbo S met handbak?",
+      "link": "https://www.autoblog.nl/nieuws/porsche-hint-in-kerstreclame-naar-bijzondere-911-turbo-s-met-handbak",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Zelf driften in een BMW M: boek de Autoblog M Drift Training!",
+      "link": "https://www.autoblog.nl/nieuws/zelf-driften-in-een-bmw-m-boek-de-autoblog-m-drift-training",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Zo wil het Europees Parlement de verbrandingsmotor een toekomst geven",
+      "link": "https://www.autoblog.nl/nieuws/de-toekomst-van-de-verbrandingsmotor-in-europa-krijgt-een-nieuwe-wending",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
     {
       "source": "Autoblog",
       "keep": false,
@@ -200,178 +358,6 @@
       "details": {
         "ev": [
           "elektrisch"
-        ]
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "De man die BMW's weer mooi moet maken heeft een interessante CV",
-      "link": "https://www.autoblog.nl/nieuws/dit-is-nieuwe-bmw-hoofdontwerper-die-bmw-s-weer-mooi-moet-maken",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Terugroepactie negeren? Dan krijg je hier een dikke boete of zelfs een rijverbod!",
-      "link": "https://www.autoblog.nl/nieuws/terugroepactie-negeren-dan-krijg-je-hier-een-dikke-boete-of-zelfs-een-rijverbod",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": [
-          "verbod",
-          "terugroep"
-        ]
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "EV-extra",
-      "title": "Bloedmooie EV-sportcoupé kan toch nog een V6 of V8 krijgen!",
-      "link": "https://www.autoblog.nl/nieuws/nieuwe-lexus-lfa-wordt-niet-elektrisch-maar-krijgt-een-v6-of-v8",
-      "details": {
-        "ev": [
-          "elektrisch",
-          "ev"
-        ]
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Met een veel te hoge snelheid door een bocht rijden",
-      "link": "https://www.autoblog.nl/video/met-een-veel-te-hoge-snelheid-door-een-bocht-rijden",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Plottwist: dit herboren automerk is toch niet failliet",
-      "link": "https://www.autoblog.nl/nieuws/plottwist-dit-herboren-automerk-is-toch-niet-failliet",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": [
-          "failliet"
-        ]
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Deze Lelijke Eend kost een ton, maar heeft wel een heel bijzondere truc",
-      "link": "https://www.autoblog.nl/nieuws/deze-lelijke-eend-kost-een-ton-maar-heeft-wel-een-heel-bijzondere-truc",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Pseudo-eindheffing: werkgever kan niet blind vertrouwen op RDW",
-      "link": "https://www.autoblog.nl/nieuws/pseudo-eindheffing-werkgever-kan-niet-blind-vertrouwen-op-rdw",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": [
-          "kabinet",
-          "tweede kamer"
-        ]
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Wie koopt er nog een Maserati?",
-      "link": "https://www.autoblog.nl/video/wie-koopt-er-nog-een-maserati",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "EV-extra",
-      "title": "Dit ruige alternatief op de BMW iX3 staat in Brussel",
-      "link": "https://www.autoblog.nl/nieuws/elektrische-jeep-recon-debuteert-in-brussel-als-ruig-alternatief",
-      "details": {
-        "ev": [
-          "bmw ix",
-          "elektrisch",
-          "ix3"
-        ]
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "EV-extra",
-      "title": "BMW M3 EV komt eraan: zo laat moet je klaar zitten in Nederland",
-      "link": "https://www.autoblog.nl/nieuws/de-elektrische-bmw-m3-wordt-mogelijk-eerder-onthuld-dan-je-denkt",
-      "details": {
-        "ev": [
-          "elektrisch",
-          "ev"
-        ]
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Nederlandse leaserijders zijn eigenlijk hele saaie mensen",
-      "link": "https://www.autoblog.nl/nieuws/nederlandse-leaserijders-kiezen-massaal-voor-saaiheid",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": [
-          "verbod"
-        ]
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Moderne Ferrari F40 is hier en lijkt zo uit GTA 6 te komen",
-      "link": "https://www.autoblog.nl/nieuws/ferrari-sf90-vormt-basis-voor-moderne-f40-met-1-100-pk",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Vergeet de Giulia, deze Alfa Romeo-hit komt terug",
-      "link": "https://www.autoblog.nl/nieuws/nieuwe-alfa-romeo-giulietta-dit-weten-we-nu",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": [
-          "verkoopcijfers"
         ]
       }
     },
@@ -839,6 +825,13 @@
       "source": "PistonHeads Spotted",
       "keep": true,
       "reason": "Spotted / Brave Pill",
+      "title": "Does almost £100k off save the BMW XM?",
+      "link": "https://www.pistonheads.com/regulars/ph-spottedykywt/does-almost-100k-off-save-the-bmw-xm/52034"
+    },
+    {
+      "source": "PistonHeads Spotted",
+      "keep": true,
+      "reason": "Spotted / Brave Pill",
       "title": "470hp Audi RS3 (8V) | Spotted",
       "link": "https://www.pistonheads.com/regulars/ph-spottedykywt/470hp-audi-rs3-8v--spotted/52025"
     },
@@ -941,242 +934,18 @@
       "link": "https://www.pistonheads.com/regulars/ph-spottedykywt/caterham-seven-miami-special-edition--spotted/51965"
     },
     {
-      "source": "PistonHeads Spotted",
-      "keep": true,
-      "reason": "Spotted / Brave Pill",
-      "title": "The last bonafide AMG V8 at less than £10k?",
-      "link": "https://www.pistonheads.com/regulars/ph-spottedykywt/the-last-bonafide-amg-v8-at-less-than-10k/51964"
-    },
-    {
-      "source": "Auto Motor Klassiek",
+      "source": "The Autopian",
       "keep": false,
-      "reason": "geen unieke liefhebbersfeature",
-      "title": "Audi 80 B3. Een tijdloos model bestaat veertig jaar",
-      "link": "https://amklassiek.nl/audi-80-b3-een-tijdloos-model-bestaat-veertig-jaar/2026/12/15/"
+      "reason": "geen syndicatie",
+      "title": "",
+      "link": ""
     },
     {
-      "source": "Auto Motor Klassiek",
-      "keep": true,
-      "reason": "eigenaarsverhaal",
-      "title": "Opel Ascona A SR 1,9 (1972): vriendschap bij elke kilometer",
-      "link": "https://amklassiek.nl/opel-ascona-a-sr/2026/12/14/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
+      "source": "The Autopian",
       "keep": false,
-      "reason": "geen autofeature",
-      "title": "De TR1 in het kort(ST)",
-      "link": "https://amklassiek.nl/de-tr1-in-het-kortst/2026/12/14/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
-      "keep": true,
-      "reason": "eigenaarsverhaal",
-      "title": "Renault 4 GTL (1986) en Simca 1000 S (1966): de kunst van de herinnering voor Jippe",
-      "link": "https://amklassiek.nl/renault-4-gtl/2026/12/13/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
-      "keep": false,
-      "reason": "geen autofeature",
-      "title": "Blauwtje, een ex-BMW R45. Nu met sBp!",
-      "link": "https://amklassiek.nl/blauwtje-een-ex-bmw-r45-nu-met-sbp/2026/12/12/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
-      "keep": false,
-      "reason": "geen unieke liefhebbersfeature",
-      "title": "Peugeot 406 Coupé. Al dertig jaar één van de mooiste coupés ooit",
-      "link": "https://amklassiek.nl/peugeot-406-coupe-al-dertig-jaar-een-van-de-mooiste-coupes-ooit/2026/12/11/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
-      "keep": true,
-      "reason": "klassieker / youngtimer",
-      "title": "Liefhebbers staan in de rij voor Ford Escort RS Cosworth van Walter van de Ven",
-      "link": "https://amklassiek.nl/ford-escort-rs-cosworth/2026/12/10/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
-      "keep": true,
-      "reason": "klassieker / youngtimer",
-      "title": "Nissan Sunny (1986-1990). Meerdere modellijnen, één naam voor Europa",
-      "link": "https://amklassiek.nl/nissan-sunny-1986-1990-meerdere-modellijnen-een-naam-voor-europa/2026/12/09/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
-      "keep": false,
-      "reason": "geen autofeature",
-      "title": "Suzuki T500 en Stinger: twee heel verschillende tweetakttwins",
-      "link": "https://amklassiek.nl/suzuki-t500-en-stinger/2026/12/08/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
-      "keep": false,
-      "reason": "geen autofeature",
-      "title": "Eerbetoon of oplichting: replica’s",
-      "link": "https://amklassiek.nl/eerbetoon-of-oplichting-replicas/2026/12/08/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
-      "keep": true,
-      "reason": "eigenaarsverhaal",
-      "title": "Jaguar Mk2 (1967): ‘Getaway car’ voor Jan",
-      "link": "https://amklassiek.nl/jaguar-mark-ii/2026/12/07/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
-      "keep": true,
-      "reason": "eigenaarsverhaal",
-      "title": "Volvo PV544 Sport (1965): authentiek rijgevoel voor Sieds",
-      "link": "https://amklassiek.nl/volvo-pv544-sport/2026/12/06/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
-      "keep": false,
-      "reason": "geen autofeature",
-      "title": "Leve de winter!",
-      "link": "https://amklassiek.nl/leve-de-winter/2026/12/05/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
-      "keep": false,
-      "reason": "geen autofeature",
-      "title": "Toyota Corolla Levin TE27. Wereldreis van een schaalmodel",
-      "link": "https://amklassiek.nl/toyota-corolla-levin-te27-wereldreis-van-een-schaalmodel/2026/12/04/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
-      "keep": true,
-      "reason": "klassieker / youngtimer",
-      "title": "Chevrolet Impala 1964: Alexanders zelfgebouwde lowrider",
-      "link": "https://amklassiek.nl/chevrolet-impala-1964/2026/12/03/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
-      "keep": false,
-      "reason": "geen autofeature",
-      "title": "BMW R67 uit 1951: een boxer in Engelse caféracertraditie",
-      "link": "https://amklassiek.nl/bmw-r67/2026/12/02/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
-      "keep": false,
-      "reason": "geen autofeature",
-      "title": "Olie en infarcten",
-      "link": "https://amklassiek.nl/olie-en-infarcten/2026/12/02/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
-      "keep": false,
-      "reason": "geen autofeature",
-      "title": "TOCA 2. Het PlayStationgeluk van toen.",
-      "link": "https://amklassiek.nl/toca-2-het-playstationgeluk-van-toen/2026/12/01/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
-      "keep": true,
-      "reason": "eigenaarsverhaal",
-      "title": "Peugeot 305 GL Break (1980): zin in een kennismakingsdate?",
-      "link": "https://amklassiek.nl/peugeot-305-gl/2026/11/30/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
-      "keep": false,
-      "reason": "bronlimiet",
-      "title": "Fiat 128 1100 CL. ‘Blij dat ik klassiek rij’ voor Werner",
-      "link": "https://amklassiek.nl/fiat-128-1100-cl/2026/11/29/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
-      "keep": false,
-      "reason": "geen autofeature",
-      "title": "Rij klassiek! (argumenten voor je partner)",
-      "link": "https://amklassiek.nl/rij-klassiek-argumenten-voor-je-partner/2026/11/28/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
-      "keep": false,
-      "reason": "geen unieke liefhebbersfeature",
-      "title": "Renault 5 GTL. Nienke’s droomklassieker in AMK 12-2026",
-      "link": "https://amklassiek.nl/renault-5-gtl-nienkes-droomklassieker-in-amk-12-2026/2026/11/27/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
-      "keep": false,
-      "reason": "geen unieke liefhebbersfeature",
-      "title": "Austin Maestro kan best ’n schouderklopje gebruiken",
-      "link": "https://amklassiek.nl/austin-maestro-1-3-special/2026/11/26/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
-      "keep": false,
-      "reason": "geen autofeature",
-      "title": "Mobiliteitsgarantie",
-      "link": "https://amklassiek.nl/mobiliteitsgarantie/2026/11/25/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
-      "keep": false,
-      "reason": "geen unieke liefhebbersfeature",
-      "title": "InterClassics Brussels 2026. Rallylegendes, veel aanbod, én 26.660 bezoekers",
-      "link": "https://amklassiek.nl/interclassics-brussels-2026-rallylegendes-veel-aanbod-en-26-660-bezoekers/2026/11/24/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
-      "keep": false,
-      "reason": "bronlimiet",
-      "title": "Volkswagen T1 Kombi 11-raams (1964): VW in de hoofdrol voor Sander en Femme",
-      "link": "https://amklassiek.nl/volkswagen-t-1-mobiele-verkeerstoren/2026/11/23/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
-      "keep": false,
-      "reason": "geen unieke liefhebbersfeature",
-      "title": "James Bond koos voor een Eend: de bijzondere Citroën 2CV 007",
-      "link": "https://amklassiek.nl/james-bond-koos-voor-een-eend-de-bijzondere-citroen-2cv-007/2026/11/22/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
-      "keep": false,
-      "reason": "geen autofeature",
-      "title": "Morrens’ nalatenschap",
-      "link": "https://amklassiek.nl/morrens-nalatenschap/2026/11/21/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
-      "keep": false,
-      "reason": "geen autofeature",
-      "title": "Bremen Classic Motorshow 2027. De hoofdthema’s voor de jubileumeditie. Deel 2: de motoren",
-      "link": "https://amklassiek.nl/bremen-classic-motorshow-2027-de-hoofdthemas-voor-de-jubileumeditie-deel-2-de-motoren/2026/11/20/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
-      "keep": false,
-      "reason": "geen autofeature",
-      "title": "Essen Motor Show 2026: twee hallen voor klassiekers en youngtimers",
-      "link": "https://amklassiek.nl/essen-motor-show-2026/2026/11/19/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
-      "keep": false,
-      "reason": "geen autofeature",
-      "title": "Bremen Classic Motorshow 2027. De hoofdthema’s voor de jubileumeditie. Deel 1: ‘Europas V8-Supercars mit US-Herz’",
-      "link": "https://amklassiek.nl/bremen-classic-motorshow-2027-de-hoofdthemas-voor-de-jubileumeditie-deel-1-europas-v8-supercars-mit-us-herz/2026/11/18/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
-      "keep": false,
-      "reason": "geen autofeature",
-      "title": "Aan de inlaatkant",
-      "link": "https://amklassiek.nl/aan-de-inlaatkant/2026/11/17/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
-      "keep": false,
-      "reason": "bronlimiet",
-      "title": "Ford Escort Sedan: raspaard uit de stal van Ford voor Tom",
-      "link": "https://amklassiek.nl/ford-escort-mk2-rs-2000/2026/11/16/"
+      "reason": "dagelijks nieuws / geen autofeature",
+      "title": "These Aren’t The Droids You’re Looking For: COTD",
+      "link": "https://www.theautopian.com/these-arent-the-droids-youre-looking-for-cotd/"
     },
     {
       "source": "The Autopian",
@@ -1238,28 +1007,9 @@
       "reason": "historie / ontwerp",
       "title": "Some Of My Favorite Cars Being Pulled Out Of Water",
       "link": "https://www.theautopian.com/some-of-my-favorite-cars-being-pulled-out-of-water/"
-    },
-    {
-      "source": "The Autopian",
-      "keep": false,
-      "reason": "EV-extra",
-      "title": "The Case For Breaking Up Stellantis",
-      "link": "https://www.theautopian.com/the-case-for-breaking-up-stellantis/",
-      "details": {
-        "ev": [
-          "byd"
-        ]
-      }
-    },
-    {
-      "source": "The Autopian",
-      "keep": false,
-      "reason": "geen syndicatie",
-      "title": "",
-      "link": ""
     }
   ],
   "duplicates": [],
-  "input_items": 74,
-  "output_items": 74
+  "input_items": 66,
+  "output_items": 66
 }

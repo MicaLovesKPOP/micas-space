@@ -1,10 +1,227 @@
 {
-  "generated_at": "2026-12-15T07:56:25.098425+00:00",
+  "generated_at": "2026-12-16T03:40:46.950700+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
   "kept_items": 24,
   "dropped_items": 1,
   "decisions": [
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Dit is de nieuwe BMW M3 met beresterke benzinemotor",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/dit-is-de-nieuwe-bmw-m3-met-beresterke-benzinemotor/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": [
+          "nieuwe "
+        ]
+      }
+    },
+    {
+      "keep": true,
+      "reason": "EV article kept because no routine-consumer trigger matched",
+      "title": "Zo wordt de elektrische BMW i3 Touring!",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/zo-wordt-de-bmw-i3-touring/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "elektrisch"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Na Microlino komt Microverdi: stads-SUV'tje van minder dan €15.000!",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/na-microlino-komt-microverdi-stads-suvtje-van-minder-dan-e15-000/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Deze groene Range Rover Evoque is de beste manier om 15 jaar Evoque te vieren",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/deze-groene-range-rover-evoque-is-de-beste-manier-om-15-jaar-evoque-te-vieren/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [
+          "range"
+        ],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "EU-parlement stemt voor: toch benzine- en dieselauto’s na 2035",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/eu-parlement-stemt-voor-toch-benzine-en-dieselautos-na-2035/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [
+          "verbod"
+        ],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Faraday Future stopt met auto's, maar het heeft ze eigenlijk ook nooit echt verkocht",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/faraday-future-stopt-met-autos-maar-het-heeft-ze-eigenlijk-ook-nooit-echt-verkocht/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [
+          "stopt met"
+        ],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Mercedes-AMG GLC 53 is voor veel minder geld fors sneller dan AMG GT SUV",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/mercedes-amg-glc-53-is-voor-veel-minder-geld-fors-sneller-dan-amg-gt-suv/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "In Nederland voelen we ons steeds onveiliger in het verkeer",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/in-nederland-voelen-we-ons-steeds-onveiliger-in-het-verkeer/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": [
+          "in nederland"
+        ]
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Geen uitstel: pseudo-eindheffing gaat er komen per 2027",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/uitstelmotie-pseudo-eindheffing-verworpen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [
+          "bestellen"
+        ],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "EV article kept because no routine-consumer trigger matched",
+      "title": "Tesla Assisted Driving goedgekeurd voor hele EU",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/tesla-assisted-driving-goedgekeurd-voor-hele-eu/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "tesla"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "De nieuwe ‘Autobianchi’ is de duurste Fiat Pandina van Nederland",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/de-nieuwe-autobianchi-is-de-duurste-fiat-pandina-van-nederland/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": [
+          "nieuwe "
+        ]
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Van de populairste Renault in Nederland zijn wereldwijd 17 miljoen exemplaren verkocht",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/van-de-populairste-renault-in-nederland-zijn-wereldwijd-17-miljoen-exemplaren-verkocht/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": [
+          "in nederland"
+        ]
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Wie lichtmetaal wil, hoeft de goedkoopste Renault Twingo niet te laten staan",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/ook-op-de-goedkoopste-renault-twingo-kun-je-nu-lichtmetalen-wielen-krijgen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "'Made in EU'-eisen ook voor het VK en onderdelen uit Japan en Korea",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/made-in-eu-eisen-ook-voor-het-vk-en-onderdelen-uit-japan-en-korea/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "80 procent van de leaseauto's in Nederland heeft geen kleur",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/80-procent-van-de-leaseautos-in-nederland-heeft-geen-kleur/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": [
+          "in nederland"
+        ]
+      }
+    },
     {
       "keep": true,
       "reason": "non-EV car news",
@@ -145,217 +362,6 @@
           "prijs van",
           "goedkoper"
         ],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "EV article kept because no routine-consumer trigger matched",
-      "title": "Ook Rolls-Royce ontkomt niet aan de elektrische SUV, maar het maakt hem toch een beetje klassiek",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/ook-rolls-royce-ontkomt-niet-aan-de-elektrische-suv-maar-het-maakt-hem-toch-een-beetje-klassiek/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "elektrisch"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Ford Frontline doet wat Ford momenteel het beste kan",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/ford-frontline-doet-wat-ford-momenteel-het-beste-kan/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "De nieuwe Nissan Skyline is retro, heeft achterwielaandrijving, een beul van een V6 en een handbak!",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/de-nieuwe-nissan-skyline-is-met-ai-ontworpen-en-heeft-dus-weer-vier-ronde-achterlichten/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "nieuwe "
-        ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "VS stevenen af op verkoopverbod Chinese auto’s tot minstens 2042",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/vs-stevenen-af-op-verkoopverbod-chinese-autos-tot-minstens-2042/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [
-          "verbod",
-          "wetgeving"
-        ],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Voormalig Volkswagen-topman vreest dat sommige Chinese auto's straks niets meer waard zijn",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/voormalig-volkswagen-topman-vreest-dat-sommige-chinese-autos-straks-niets-meer-waard-zijn/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "EV article kept because no routine-consumer trigger matched",
-      "title": "Elektrische Mercedes-Benz E-klasse: een stuk traditioneler en klaar om de EQE te vervangen",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/elektrische-mercedes-benz-e-klasse-traditioneler-en-klaar-om-de-eqe-te-vervangen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "elektrisch",
-          "eqe"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "EV article kept because no routine-consumer trigger matched",
-      "title": "De CX-6e van Mazda is beter dan de 6e, toch is de Kia EV5 de winnaar",
-      "link": "https://www.autoweek.nl/autotests/artikel/de-cx-6e-van-mazda-is-beter-dan-de-6e-toch-is-de-kia-ev5-de-winnaar/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "ev5"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Dankzij 100 cc extra groeide de Toyota Corolla in 60 jaar uit tot 's werelds populairste auto",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/dankzij-100-cc-extra-groeide-de-toyota-corolla-in-60-jaar-uit-tot-s-werelds-populairste-auto/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Renault 4-rijders reviewen: vlot en ruim, rijhulpsystemen niet perfect, maar goed uitschakelbaar",
-      "link": "https://www.autoweek.nl/autotests/artikel/renault-4-electric-rijders-aan-het-woord-auto-is-vlot-en-ruim-rijhulpsystemen-zijn-niet-perfect-maar-gemakkelijk-uit-te-schakelen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [
-          "review"
-        ],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Knaloranje, kneitergeel, vuurrood of appeltjesgroen: zo kleurrijk waren auto's in de jaren 70",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/knaloranje-kneitergeel-vuurrood-of-appeltjesgroen-zo-kleurrijk-waren-autos-in-de-jaren-zeventig/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "'Mijn Peugeot 406 Coupé is superkaal, velen willen een 3.0 V6, maar voor mij is hij speciaal'",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/mijn-peugeot-406-coupe-is-superkaal-velen-willen-een-3-0-v6-maar-voor-mij-is-hij-speciaal/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Nieuwe Renault Espace: de MPV mag weer bij Renault - Vooruitblik",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/nieuwe-renault-espace-de-mpv-mag-weer-bij-renault-vooruitblik/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "nieuwe "
-        ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "De Austin Maestro rijdt fijner dan een Volkswagen Golf uit dezelfde periode",
-      "link": "https://www.autoweek.nl/autotests/artikel/de-austin-maestro-rijdt-fijner-dan-een-volkswagen-golf-uit-dezelfde-periode/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "De grote Opel die zelfs klanten van Audi, BMW, Mercedes wist weg te snoepen: we vieren 40 jaar Omega",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/met-deze-geweldige-omegas-vieren-we-40-jaar-opel-omega/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "De Kia Picanto is klein en fijn, maar de Suzuki Swift is groter en beter",
-      "link": "https://www.autoweek.nl/autotests/artikel/de-kia-picanto-is-klein-en-fijn-maar-de-suzuki-swift-is-groter-en-beter/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
         "routine_product": []
       }
     }

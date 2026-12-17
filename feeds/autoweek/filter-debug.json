@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:46:22.364814+00:00",
+  "generated_at": "2026-12-17T09:39:35.752289+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
   "kept_items": 23,
@@ -7,8 +7,34 @@
   "decisions": [
     {
       "keep": true,
+      "reason": "non-EV car news",
+      "title": "Volgend jaar wordt je klassieker al eerder belastingvrij",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/volgend-jaar-wordt-je-klassieker-al-eerder-belastingvrij/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Renault Twingo zakt door het ijs bij botsproeven: 'Teleurstellend'",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/renault-twingo-haalt-bij-botsproeven-slechts-twee-ncap-sterren-teleurstellend/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
       "reason": "EV article kept because no routine-consumer trigger matched",
-      "title": "Ruim 150 miljoen euro extra voor subsidie aanschaf gebruikte EV (sloopregeling!)",
+      "title": "Dankzij giga-subsidiepot kunnen vanaf volgend jaar 41.000 gebruikte EV's goedkoop worden gekocht",
       "link": "https://www.autoweek.nl/autonieuws/artikel/bijna-160-miljoen-euro-extra-subsidie-voor-aanschaf-elektrische-auto/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
       "matches": {
         "ev": [
@@ -336,36 +362,6 @@
         "routine_product": [
           "in nederland"
         ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Geen uitstel: pseudo-eindheffing gaat er komen per 2027",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/uitstelmotie-pseudo-eindheffing-verworpen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [
-          "bestellen"
-        ],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "EV article kept because no routine-consumer trigger matched",
-      "title": "Tesla Assisted Driving goedgekeurd voor hele EU",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/tesla-assisted-driving-goedgekeurd-voor-hele-eu/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "tesla"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
       }
     }
   ]

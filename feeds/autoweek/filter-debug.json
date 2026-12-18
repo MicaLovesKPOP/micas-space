@@ -1,10 +1,108 @@
 {
-  "generated_at": "2026-12-18T05:08:48.043881+00:00",
+  "generated_at": "2026-12-18T11:13:31.965782+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
   "kept_items": 22,
   "dropped_items": 3,
   "decisions": [
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Aandeel gebruikte auto’s in Nederland veel hoger dan in andere landen",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/aandeel-gebruikte-autos-in-nederland-veel-hoger-dan-in-andere-landen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": [
+          "in nederland"
+        ]
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Audi krijgt body-on-frame-SUV op Scout-basis",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/audi-krijgt-body-on-frame-suv-op-scout-basis/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "EV article kept because no routine-consumer trigger matched",
+      "title": "Jaguar Land Rover wil ook in Australië BYD Ti7 blokkeren om gelijkenissen",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/jaguar-wil-ook-in-australie-byd-ti7-blokkeren-om-gelijkenissen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "byd",
+          "i7"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Italiaanse regering wil uitleg van Stellantis over financiën",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/italiaanse-regering-wil-uitleg-van-stellantis-over-financien/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Ook Senaat stemt in met verbod op Chinese auto's in VS",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/ook-senaat-stemt-in-met-verbod-op-chinese-autos-in-vs/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [
+          "verbod"
+        ],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Meer verkeersovertreders naar CBR voor verplichte cursus",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/meer-verkeersovertreders-naar-cbr-voor-verplichte-cursus/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Bedrijf uit Dubai maakt graag een ‘F40’ van je SF90",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/bedrijf-uit-dubai-maakt-graag-een-f40-van-je-sf90/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
     {
       "keep": false,
       "reason": "routine EV consumer/review/charging/range content",
@@ -259,107 +357,6 @@
         "major": [
           "tarief"
         ],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "EV article kept because no routine-consumer trigger matched",
-      "title": "BYD vecht terug tegen JLR: ‘maak ontwerprechten ongeldig’",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/byd-vecht-terug-tegen-jlr-maak-ontwerprechten-ongeldig/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "byd"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "EV article kept because no routine-consumer trigger matched",
-      "title": "Volvo bevestigt ‘gesprekken’ over Gent en Chengdu, nog geen grote reorganisatie aangekondigd",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/volvo-bevestigt-gesprekken-over-gent-en-chengdu-nog-geen-grote-reorganisatie-aangekondigd/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "bev"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Nog nooit zoveel automobilisten betrapt op rijden onder invloed: deze gemeenten vallen op",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/nog-nooit-zoveel-automobilisten-betrapt-op-rijden-onder-invloed-deze-gemeenten-vallen-op/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [
-          "record"
-        ],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Volkswagen en vakbond komen er in niet uit: kans op stakingen",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/volkswagen-en-vakbond-komen-er-in-niet-uit-kans-op-stakingen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Met deze gestoorde pick-up van 7.700 kilo ben je voorbereid op het einde van de wereld",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/met-deze-pick-up-ben-je-voorbereid-op-het-einde-van-de-wereld/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Dit is de nieuwe BMW M3 met beresterke benzinemotor",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/dit-is-de-nieuwe-bmw-m3-met-beresterke-benzinemotor/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "nieuwe "
-        ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "EV article kept because no routine-consumer trigger matched",
-      "title": "Zo wordt de elektrische BMW i3 Touring!",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/zo-wordt-de-bmw-i3-touring/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "elektrisch"
-        ],
-        "major": [],
         "exceptional": [],
         "boring": [],
         "routine_product": []

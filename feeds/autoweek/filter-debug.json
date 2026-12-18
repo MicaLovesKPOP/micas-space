@@ -1,10 +1,81 @@
 {
-  "generated_at": "2026-12-18T11:13:31.965782+00:00",
+  "generated_at": "2026-12-18T16:54:36.083828+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
-  "kept_items": 22,
-  "dropped_items": 3,
+  "kept_items": 23,
+  "dropped_items": 2,
   "decisions": [
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Volvo verkoopt fabrieken in Gent en Chengdu aan Geely, Gent via JV",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/volvo-verkoopt-fabrieken-in-gent-en-chengdu-aan-geely-gent-via-jv/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "EV article kept because no routine-consumer trigger matched",
+      "title": "De elektrische BMW i3 en Mercedes C-klasse geven elkaar heel weinig toe",
+      "link": "https://www.autoweek.nl/autotests/artikel/electrische-bmw-i3-en-mercedes-c-klasse-geven-elkaar-heel-weinig-toe/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "elektrisch"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "MG verkoopt meer dan 400.000 auto’s in één jaar in Europa",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/mg-verkoopt-meer-dan-400-000-autos-in-een-jaar-in-europa/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Turkije dreigt het grote slachtoffer te worden van Europees protectionisme",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/turkije-dreigt-het-grote-slachtoffer-te-worden-van-europees-protectionisme/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [
+          "europese unie"
+        ],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "EV article kept because no routine-consumer trigger matched",
+      "title": "Eerste elektrische Mazda op nieuw, eigen platform voor het eerst onderweg",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/eerste-elektrische-mazda-op-nieuw-eigen-platform-voor-het-eerst-onderweg/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "elektrisch"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
     {
       "keep": true,
       "reason": "non-EV car news",
@@ -284,79 +355,6 @@
       "matches": {
         "ev": [],
         "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "De Volkswagen ID Cross R-Line: sterker, sportiever en scherp geprijsd",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/de-volkswagen-id-cross-r-line-sterker-sportiever-en-scherp-geprijsd/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "De eerste herboren Jaguar is heel duur en kost minimaal €170.000!",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/jaguar-gaat-het-helemaal-anders-doen-maar-wel-met-een-ev-van-e170-000/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": false,
-      "reason": "routine EV product/update coverage",
-      "title": "Zo ongelofelijk veel nieuwe iX3’s bouwde BMW al in minder dan een jaar",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/zo-ongelofelijk-veel-nieuwe-ix3s-bouwde-bmw-al-in-minder-dan-een-jaar/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "ix3"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "nieuwe "
-        ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Dieselprijs aan de pomp zakt naar laagste niveau sinds juni",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/dieselprijs-aan-de-pomp-zakt-naar-laagste-niveau-sinds-juni/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [
-          "prijs van"
-        ],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Eigenaren van campers, opgelet: Belastingdienst verandert per 2027 regels voor wegenbelasting",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/camperbezitters-opgelet-belastingdienst-verandert-regels-voor-wegenbelasting-in-2027/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [
-          "tarief"
-        ],
         "exceptional": [],
         "boring": [],
         "routine_product": []

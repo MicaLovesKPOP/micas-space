@@ -1,10 +1,55 @@
 {
-  "generated_at": "2026-12-19T05:42:06.064600+00:00",
+  "generated_at": "2026-12-19T10:59:51.520612+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
   "kept_items": 23,
   "dropped_items": 2,
   "decisions": [
+    {
+      "keep": false,
+      "reason": "routine EV product/update coverage",
+      "title": "Nieuwe Alfa Romeo Giulia: dromen van Giulia met V6 én elektrische aandrijflijnen",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/nieuwe-alfa-romeo-giulia-dromen-van-opvolger-met-v6-en-elektrische-aandrijflijnen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "elektrisch"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": [
+          "nieuwe "
+        ]
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "De Nissan Pixo is €1.000 goedkoper dan een Twingo – Back to basics",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/de-nissan-pixo-is-e1-000-goedkoper-dan-een-twingo-back-to-basics/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [
+          "goedkoper"
+        ],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "'Mijn Audi Q6 staat al 6 weken bij de dealer wegens mislukte software-update'",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/mijn-audi-q6-staat-al-6-weken-bij-de-dealer-wegens-mislukte-software-update/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
     {
       "keep": true,
       "reason": "EV article kept because no routine-consumer trigger matched",
@@ -315,51 +360,6 @@
         "exceptional": [],
         "boring": [],
         "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Deze keurige BMW X6 is klaar voor youngtimerjaar 2027",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/deze-keurige-bmw-x6-is-klaar-voor-youngtimerjaar-2027/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": false,
-      "reason": "routine EV product/update coverage",
-      "title": "De vernieuwde Volvo XC40 rijdt nog altijd uitstekend en blijft als EX40 een goede deal",
-      "link": "https://www.autoweek.nl/autotests/artikel/de-vernieuwde-volvo-xc40-rijdt-nog-altijd-uitstekend-en-blijft-als-ex40-een-goede-deal/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "ex40"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "vernieuwde "
-        ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Adrian van Hooydonk met pensioen: nieuwe designchef voor BMW",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/adrian-van-hooydonk-met-pensioen-nieuwe-designchef-voor-bmw/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "nieuwe "
-        ]
       }
     }
   ]

@@ -1,10 +1,70 @@
 {
-  "generated_at": "2026-12-19T10:59:51.520612+00:00",
+  "generated_at": "2026-12-19T15:51:27.572467+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
   "kept_items": 23,
   "dropped_items": 2,
   "decisions": [
+    {
+      "keep": true,
+      "reason": "EV article kept because no routine-consumer trigger matched",
+      "title": "Slimme Skoda Epiq overtroeft Kia EV2 en geeft Toyota Urban Cruiser het nakijken",
+      "link": "https://www.autoweek.nl/autotests/artikel/slimme-skoda-epiq-overtroeft-kia-ev2-en-geeft-toyota-urban-cruiser-het-nakijken/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "ev2"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "EV article kept because no routine-consumer trigger matched",
+      "title": "Laden moet op een tankbeurt gaan lijken met flitsladen bij BYD's Flash Charger",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/flitsladen-bij-byd/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "byd"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Heimwee naar Saab? Lees hier al onze vergelijkende tests met het legendarische Zweedse merk",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/heimwee-naar-saab-lees-hier-al-onze-vergelijkende-tests-met-het-legendarische-zweedse-merk/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [
+          "faillissement"
+        ],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "EV article kept because no routine-consumer trigger matched",
+      "title": "Zonder V8 heeft de Dodge Charger nog steeds karakter, zelfs als elektrische Daytona",
+      "link": "https://www.autoweek.nl/autotests/artikel/zonder-v8-heeft-de-dodge-charger-nog-steeds-karakter-dat-geldt-voor-de-elektrische-nog-meer-dan-de-v6/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "elektrisch"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
     {
       "keep": false,
       "reason": "routine EV product/update coverage",
@@ -303,60 +363,6 @@
           "europese unie",
           "invoerheffing"
         ],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Stellantis pauzeert productie in Europa én de VS: nu minder waard dan Renault",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/stellantis-pauzeert-productie-in-europa-en-de-vs-nu-minder-waard-dan-renault/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Volgend jaar wordt je klassieker al eerder belastingvrij",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/volgend-jaar-wordt-je-klassieker-al-eerder-belastingvrij/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Renault Twingo zakt door het ijs bij botsproeven: 'Teleurstellend'",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/renault-twingo-haalt-bij-botsproeven-slechts-twee-ncap-sterren-teleurstellend/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "EV article kept because no routine-consumer trigger matched",
-      "title": "Dankzij giga-subsidiepot kunnen vanaf volgend jaar 41.000 gebruikte EV's goedkoop worden gekocht",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/bijna-160-miljoen-euro-extra-subsidie-voor-aanschaf-elektrische-auto/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "ev"
-        ],
-        "major": [],
         "exceptional": [],
         "boring": [],
         "routine_product": []

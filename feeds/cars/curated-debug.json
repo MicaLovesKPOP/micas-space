@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:51:21.622497+00:00",
+  "generated_at": "2026-12-20T07:58:41.773424+00:00",
   "sources": [
     {
       "name": "AutoWeek core",
@@ -71,6 +71,40 @@
     }
   ],
   "decisions": [
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "EV-extra",
+      "title": "Renault verklaart dramatische Euro NCAP-veiligheidsscore van de Twingo",
+      "link": "https://www.autoblog.nl/nieuws/renault-verklaart-dramatische-euro-ncap-veiligheidsscore-van-de-twingo",
+      "details": {
+        "ev": [
+          "elektrisch",
+          "ev"
+        ]
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": true,
+      "reason": "Autoblog mijn auto",
+      "title": "Een Panamera voor dagelijks gebruik, en Martin heeft een GT3 voor de lol! #MijnAut",
+      "link": "https://www.autoblog.nl/video/beruchte-motor-geweldige-rijbeleving-porsche-991-gt3-van-martin-mijnauto"
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "EV-extra",
+      "title": "Fight: Mercedes C200 vs BMW i3 vs Tesla Model 3",
+      "link": "https://www.autoblog.nl/nieuws/fight-mercedes-c200-vs-bmw-i3-vs-tesla-model-3",
+      "details": {
+        "ev": [
+          "elektrisch",
+          "ev",
+          "tesla"
+        ]
+      }
+    },
     {
       "source": "Autoblog",
       "keep": false,
@@ -306,42 +340,6 @@
       "reason": "geen unieke Autoblog-feature",
       "title": "Ruzie over naam schattigste SUV ooit!",
       "link": "https://www.autoblog.nl/nieuws/ruzie-over-naam-schattigste-suv-ooit",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Stellantis in zwaar weer? Leveranciers voorlopig niet betaald",
-      "link": "https://www.autoblog.nl/nieuws/stellantis-stopt-met-betalen-van-zijn-leveranciers",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Deze Marktplaats occasion heeft meer grip dan je wintersportbudget",
-      "link": "https://www.autoblog.nl/nieuws/deze-marktplaats-occasion-heeft-meer-grip-dan-je-wintersportbudget",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Extreem zeldzame M3 met V8 maakt een comeback!",
-      "link": "https://www.autoblog.nl/nieuws/extreem-zeldzame-m3-met-v8-maakt-een-comeback",
       "details": {
         "feature": [],
         "tags": [],
@@ -1247,6 +1245,6 @@
     }
   ],
   "duplicates": [],
-  "input_items": 75,
-  "output_items": 75
+  "input_items": 76,
+  "output_items": 76
 }

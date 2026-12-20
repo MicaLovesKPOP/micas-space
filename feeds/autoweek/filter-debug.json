@@ -1,10 +1,23 @@
 {
-  "generated_at": "2026-12-20T01:51:11.175650+00:00",
+  "generated_at": "2026-12-20T07:58:30.875650+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
   "kept_items": 23,
   "dropped_items": 2,
   "decisions": [
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Deze dikke Subaru is een hightech jaren 90 GT, wil je knallen neem dan een Impreza GT Turbo",
+      "link": "https://www.autoweek.nl/autotests/artikel/deze-dikke-subaru-moet-je-zien-als-hightech-jaren-90-gt-wil-je-knallen-neem-dan-een-impreza-gt-turbo/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
     {
       "keep": true,
       "reason": "EV article kept because no routine-consumer trigger matched",
@@ -345,24 +358,6 @@
       "matches": {
         "ev": [],
         "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "major EV industry/technology news",
-      "title": "VK overweegt hogere invoerheffing voor Chinese EV’s",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/vk-overweegt-hogere-invoerheffing-voor-chinese-evs/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "ev"
-        ],
-        "major": [
-          "europese unie",
-          "invoerheffing"
-        ],
         "exceptional": [],
         "boring": [],
         "routine_product": []

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:25:24.265963+00:00",
+  "generated_at": "2026-12-20T18:48:21.182236+00:00",
   "sources": [
     {
       "name": "AutoWeek core",
@@ -71,6 +71,30 @@
     }
   ],
   "decisions": [
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "EV-extra",
+      "title": "Welke AMG met 680 pk kies jij: de elektrische C53 of de viercilinder C63?",
+      "link": "https://www.autoblog.nl/nieuws/welke-amg-met-680-pk-kies-jij-de-elektrische-c53-of-de-viercilinder-c63",
+      "details": {
+        "ev": [
+          "elektrisch"
+        ]
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Deze Frankenstein-BMW is gebouwd door BMW zelf",
+      "link": "https://www.autoblog.nl/nieuws/deze-frankenstein-bmw-is-gebouwd-door-bmw-zelf",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
     {
       "source": "Autoblog",
       "keep": false,
@@ -318,30 +342,6 @@
         "tags": [],
         "news": [
           "terugroep"
-        ]
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "EV-extra",
-      "title": "Nieuwe BMW M3 is zelfs sneller op het circuit dan een BMW M4 GT4-raceauto",
-      "link": "https://www.autoblog.nl/nieuws/nieuwe-bmw-m3-is-zelfs-sneller-op-het-circuit-dan-een-bmw-m4-gt4-raceauto",
-      "details": {
-        "ev": [
-          "elektrisch"
-        ]
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "EV-extra",
-      "title": "Historische Volvo-fabriek in België wordt verpest met Chinese EV-productie",
-      "link": "https://www.autoblog.nl/nieuws/historische-volvo-fabriek-in-belgie-wordt-verpest-met-chinese-ev-productie",
-      "details": {
-        "ev": [
-          "ev"
         ]
       }
     },

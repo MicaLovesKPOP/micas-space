@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T14:29:13.364724+00:00",
+  "generated_at": "2026-12-20T18:49:33.726715+00:00",
   "sources": [
     {
       "name": "Korea Herald",
       "url": "https://www.koreaherald.com/rss/kh_Kpop",
       "status": "ok",
-      "items": 33
+      "items": 28
     },
     {
       "name": "Music Business Worldwide",
@@ -258,46 +258,6 @@
       "reason": "no meaningful-change event matched"
     },
     {
-      "source": "Korea Herald",
-      "title": "JYP Entertainment founder faces boycott calls in Taiwan as Tzuyu flag controversy resurfaces",
-      "link": "https://www.koreaherald.com/article/10970051",
-      "keep": false,
-      "category": null,
-      "reason": "no meaningful-change event matched"
-    },
-    {
-      "source": "Korea Herald",
-      "title": "Ex-idols, Kim Jonghyeon, Lee Hyunjoo are dating",
-      "link": "https://www.koreaherald.com/article/10969908",
-      "keep": false,
-      "category": null,
-      "reason": "celebrity/lifestyle noise: dating"
-    },
-    {
-      "source": "Korea Herald",
-      "title": "What happened to BTS’ Middle East tour plans?",
-      "link": "https://www.koreaherald.com/article/10969791",
-      "keep": false,
-      "category": null,
-      "reason": "no meaningful-change event matched"
-    },
-    {
-      "source": "Korea Herald",
-      "title": "Babymonster adds date to world tour",
-      "link": "https://www.koreaherald.com/article/10969749",
-      "keep": false,
-      "category": null,
-      "reason": "no meaningful-change event matched"
-    },
-    {
-      "source": "Korea Herald",
-      "title": "Rookie boy group Idid nabs 7 trophies from music awards",
-      "link": "https://www.koreaherald.com/article/10969687",
-      "keep": false,
-      "category": null,
-      "reason": "no meaningful-change event matched"
-    },
-    {
       "source": "Music Business Worldwide",
       "title": "Universal sues mushroom coffee brand Ryze over ‘hundreds’ of unlicensed uses of its music in social media ads",
       "link": "https://www.musicbusinessworldwide.com/universal-music-sues-mushroom-coffee-brand-ryze-over-hundreds-of-unlicensed-uses-of-its-music-in-social-media-ads/",
@@ -376,6 +336,30 @@
       "keep": false,
       "category": null,
       "reason": "MBW: no Korean/K-pop context in headline"
+    },
+    {
+      "source": "Soompi Music",
+      "title": "TXT, Stray Kids, ATEEZ, aespa, ILLIT, CORTIS, ENHYPEN, BTS, P1Harmony, And More Sweep Top Spots On Billboard World Albums Chart",
+      "link": "https://www.soompi.com/article/1898796wpp/txt-stray-kids-ateez-aespa-illit-cortis-enhypen-bts-p1harmony-and-more-sweep-top-spots-on-billboard-world-albums-chart",
+      "keep": false,
+      "category": null,
+      "reason": "routine PR/fandom noise: billboard, world albums chart"
+    },
+    {
+      "source": "Soompi Music",
+      "title": "Watch: ONF Announces Comeback With Intense Trailer For “NOCTURNE”",
+      "link": "https://www.soompi.com/article/1898790wpp/watch-onf-announces-comeback-with-intense-trailer-for-nocturne",
+      "keep": true,
+      "category": "Comeback / release",
+      "reason": "whitelisted event"
+    },
+    {
+      "source": "Soompi Music",
+      "title": "Watch: ZEROBASEONE Unveils Cinematic Comeback Trailer For “Fine Control”",
+      "link": "https://www.soompi.com/article/1898775wpp/watch-zerobaseone-unveils-cinematic-comeback-trailer-for-fine-control",
+      "keep": true,
+      "category": "Comeback / release",
+      "reason": "whitelisted event"
     },
     {
       "source": "Soompi Music",
@@ -563,11 +547,11 @@
     },
     {
       "source": "Soompi Music",
-      "title": "Update: IU Reveals More Teaser Images For “Unknown Person” Comeback",
+      "title": "Update: IU Reveals Track List For “Unknown Person”",
       "link": "https://www.soompi.com/article/1896548wpp/watch-iu-previews-new-music-with-live-broadcast-announces-unknown-person-comeback-date",
       "keep": false,
       "category": null,
-      "reason": "teaser/rollout post"
+      "reason": "no meaningful-change event matched"
     },
     {
       "source": "Soompi Music",
@@ -832,30 +816,6 @@
       "keep": false,
       "category": null,
       "reason": "no meaningful-change event matched"
-    },
-    {
-      "source": "Soompi Music",
-      "title": "BTS Makes Rolling Stone’s List Of “The 100 Best Albums Of 2026”",
-      "link": "https://www.soompi.com/article/1893589wpp/bts-makes-rolling-stones-list-of-the-100-best-albums-of-2026",
-      "keep": false,
-      "category": null,
-      "reason": "no meaningful-change event matched"
-    },
-    {
-      "source": "Soompi Music",
-      "title": "“Inkigayo” To Not Air For 4 Weeks",
-      "link": "https://www.soompi.com/article/1893461wpp/inkigayo-to-not-air-for-4-weeks",
-      "keep": false,
-      "category": null,
-      "reason": "no meaningful-change event matched"
-    },
-    {
-      "source": "Soompi Music",
-      "title": "“Music Bank” To Go On 4-Week Hiatus",
-      "link": "https://www.soompi.com/article/1893402wpp/music-bank-to-go-on-4-week-hiatus",
-      "keep": true,
-      "category": "Group / member status",
-      "reason": "whitelisted event"
     },
     {
       "source": "Soompi Celeb",
@@ -1500,6 +1460,13 @@
   ],
   "duplicates": [
     {
+      "dropped": "Watch: ZEROBASEONE Unveils Cinematic Comeback Trailer For “Fine Control”",
+      "dropped_source": "Soompi Music",
+      "kept": "Watch: ONF Announces Comeback With Intense Trailer For “NOCTURNE”",
+      "kept_source": "Soompi Music",
+      "category": "Comeback / release"
+    },
+    {
       "dropped": "Wanna One’s Bae Jinyoung to return with 1st solo single",
       "dropped_source": "Korea Herald",
       "kept": "Bae Jin Young Announces 1st-Ever Solo Comeback With Teaser For “26”",
@@ -1514,6 +1481,6 @@
       "category": "Comeback / release"
     }
   ],
-  "candidate_items": 18,
+  "candidate_items": 19,
   "final_items": 16
 }

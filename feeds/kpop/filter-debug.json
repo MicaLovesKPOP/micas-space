@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T08:02:42.329925+00:00",
+  "generated_at": "2026-12-20T14:29:13.364724+00:00",
   "sources": [
     {
       "name": "Korea Herald",
       "url": "https://www.koreaherald.com/rss/kh_Kpop",
       "status": "ok",
-      "items": 28
+      "items": 33
     },
     {
       "name": "Music Business Worldwide",
@@ -33,6 +33,46 @@
     }
   ],
   "decisions": [
+    {
+      "source": "Korea Herald",
+      "title": "82Major wraps up second US tour, heads to Asia in January",
+      "link": "https://www.koreaherald.com/article/10975280",
+      "keep": false,
+      "category": null,
+      "reason": "no meaningful-change event matched"
+    },
+    {
+      "source": "Korea Herald",
+      "title": "Hybe Japan, Kakao bet on bands as Korean rock gains ground",
+      "link": "https://www.koreaherald.com/article/10975279",
+      "keep": false,
+      "category": null,
+      "reason": "no meaningful-change event matched"
+    },
+    {
+      "source": "Korea Herald",
+      "title": "Rescene's Woni misses fan signing due to illness",
+      "link": "https://www.koreaherald.com/article/10975274",
+      "keep": false,
+      "category": null,
+      "reason": "no meaningful-change event matched"
+    },
+    {
+      "source": "Korea Herald",
+      "title": "Lee Soo-man showcases A2O's K-pop ambitions at KBS festival",
+      "link": "https://www.koreaherald.com/article/10975273",
+      "keep": false,
+      "category": null,
+      "reason": "no meaningful-change event matched"
+    },
+    {
+      "source": "Korea Herald",
+      "title": "Bestie's 4,900-day wait ends as 'Love Options' finds its moment",
+      "link": "https://www.koreaherald.com/article/10975245",
+      "keep": false,
+      "category": null,
+      "reason": "no meaningful-change event matched"
+    },
     {
       "source": "Korea Herald",
       "title": "When K-pop idols' family businesses become tourist attractions",
@@ -523,7 +563,7 @@
     },
     {
       "source": "Soompi Music",
-      "title": "Update: IU Stars In Teaser Images For “Unknown Person” Comeback",
+      "title": "Update: IU Reveals More Teaser Images For “Unknown Person” Comeback",
       "link": "https://www.soompi.com/article/1896548wpp/watch-iu-previews-new-music-with-live-broadcast-announces-unknown-person-comeback-date",
       "keep": false,
       "category": null,
@@ -815,6 +855,14 @@
       "link": "https://www.soompi.com/article/1893402wpp/music-bank-to-go-on-4-week-hiatus",
       "keep": true,
       "category": "Group / member status",
+      "reason": "whitelisted event"
+    },
+    {
+      "source": "Soompi Celeb",
+      "title": "17 Actors Who Made Their Screen Debut 15 Years Ago",
+      "link": "https://www.soompi.com/article/1896032wpp/17-actors-who-made-their-screen-debut-15-years-ago",
+      "keep": true,
+      "category": "Debut / new group",
       "reason": "whitelisted event"
     },
     {
@@ -1290,14 +1338,6 @@
       "reason": "no meaningful-change event matched"
     },
     {
-      "source": "Soompi Celeb",
-      "title": "JYP Apologizes For NMIXX Concert Delay Caused By Stage Equipment Malfunction",
-      "link": "https://www.soompi.com/article/1891662wpp/jyp-apologizes-for-nmixx-concert-delay-caused-by-stage-equipment-malfunction",
-      "keep": false,
-      "category": null,
-      "reason": "no meaningful-change event matched"
-    },
-    {
       "source": "Yonhap K-pop",
       "title": "K-pop album sales in S. Korea top 100 mln copies in 2026",
       "link": "https://en.yna.co.kr/view/AEN20261218009400315?section=culture/k-pop",
@@ -1474,6 +1514,6 @@
       "category": "Comeback / release"
     }
   ],
-  "candidate_items": 17,
-  "final_items": 15
+  "candidate_items": 18,
+  "final_items": 16
 }

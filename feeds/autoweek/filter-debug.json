@@ -1,10 +1,28 @@
 {
-  "generated_at": "2026-12-21T01:31:55.180053+00:00",
+  "generated_at": "2026-12-21T07:51:27.060134+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
   "kept_items": 23,
   "dropped_items": 2,
   "decisions": [
+    {
+      "keep": true,
+      "reason": "major EV industry/technology news",
+      "title": "Toch nog een Duitse autofabriek die mensen zoekt: Tesla zoekt duizenden werknemers voor Berlijn",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/toch-nog-een-duitse-autofrabriek-die-mensen-zoekt-tesla-zoekt-duizenden-mensen-voor-berlijn/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "tesla"
+        ],
+        "major": [
+          "schrapt",
+          "geschrapt"
+        ],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
     {
       "keep": true,
       "reason": "non-EV car news",
@@ -346,19 +364,6 @@
           "byd",
           "i7"
         ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Italiaanse regering wil uitleg van Stellantis over financiën",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/italiaanse-regering-wil-uitleg-van-stellantis-over-financien/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
         "major": [],
         "exceptional": [],
         "boring": [],

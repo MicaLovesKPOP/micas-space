@@ -1,10 +1,160 @@
 {
-  "generated_at": "2026-12-22T07:00:03.943338+00:00",
+  "generated_at": "2026-12-22T14:56:21.905639+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
-  "kept_items": 24,
-  "dropped_items": 1,
+  "kept_items": 22,
+  "dropped_items": 3,
   "decisions": [
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "BMW vangt bot in rechtszaak tegen eigenaren van 'vrachtschipauto's'",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/bmw-vangt-bot-in-rechtszaak-tegen-eigenaren-van-vrachtschipautos/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Gemeenten verwachten in 2027 flink meer opbrengsten uit parkeergeld",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/gemeenten-verwachten-in-2027-flink-meer-opbrengsten-uit-parkeergeld/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Stellantis breidt productiestops verder uit wegens lage vraag",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/stellantis-breidt-productiestops-verder-uit-wegens-lage-vraag/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [
+          "productiestop"
+        ],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Chevrolet Captiva XL: bekende naam voor mengelmoesje",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/chevrolet-captiva-xl-bekende-naam-voor-mengelmoesje/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "A7 richting Afsluitdijk dicht wegens betonschade aan brug",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/a7-richting-afsluitdijk-dicht-wegens-betonschade-aan-brug/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": false,
+      "reason": "routine EV product/update coverage",
+      "title": "Elektrische Porsche 718 Boxster wordt bijna onthuld",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/elektrische-porsche-718-boxster-wordt-bijna-onthuld/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "elektrisch"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": [
+          "onthuld"
+        ]
+      }
+    },
+    {
+      "keep": true,
+      "reason": "major EV industry/technology news",
+      "title": "Toyota heeft goed nieuws over (solid-state) accu's voor elektrische auto's",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/toyota-heeft-goed-nieuws-over-solid-state-accus-voor-elektrische-autos/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "elektrisch"
+        ],
+        "major": [
+          "solid-state"
+        ],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Stakingen op komst bij Volkswagen in nieuwe jaar",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/stakingen-op-komst-bij-volkswagen-in-nieuwe-jaar/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": [
+          "nieuwe "
+        ]
+      }
+    },
+    {
+      "keep": false,
+      "reason": "routine EV product/update coverage",
+      "title": "Nieuwe elektrische sedan van Geely is nu al in Europa",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/nieuwe-elektrische-sedan-van-geely-is-nu-al-in-europa/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "elektrisch"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": [
+          "nieuwe "
+        ]
+      }
+    },
+    {
+      "keep": false,
+      "reason": "routine EV product/update coverage",
+      "title": "BYD zit Opel op de hielen in Nederland",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/byd-zit-opel-op-de-hielen-in-nederland/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "byd"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": [
+          "in nederland"
+        ]
+      }
+    },
     {
       "keep": true,
       "reason": "non-EV car news",
@@ -214,152 +364,6 @@
       "link": "https://www.autoweek.nl/autotests/artikel/70-jaar-en-niet-vooruit-te-branden-deze-westfalia-dkw-schnellaster-stond-aan-basis-moderne-camper/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
       "matches": {
         "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": false,
-      "reason": "routine EV consumer/review/charging/range content",
-      "title": "Kou, wind en een caravan zijn desastreus voor de actieradius van een EV",
-      "link": "https://www.autoweek.nl/autotests/artikel/kou-wind-en-een-caravan-zijn-dramatisch-voor-de-actieradius-van-een-ev/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "ev"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [
-          "actieradius"
-        ],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Zo zuinig is de Dacia Bigster in de praktijk",
-      "link": "https://www.autoweek.nl/autotests/artikel/zo-zuinig-is-de-dacia-bigster-in-de-praktijk/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [
-          "review"
-        ],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "De man die de BMW X5, de New Mini en de Fiat 500 ontwierp heeft een hekel aan het woord retrodesign",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/de-man-die-de-bmw-x5-de-new-mini-en-de-fiat-500-ontwierp-heeft-een-hekel-aan-het-woord-retrodesign/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Heftige eerste auto: Bram (19) kocht deze Alfa 147 JTDm voor €2.500 en chipte hem naar 170 pk",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/heftige-eerste-auto-bram-29-kocht-deze-alfa-147-jtdm-voor-e2-500-en-liet-hem-chippen-van-120-naar-170-pk/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Zo komt de Skoda Fabia uit de 100.000 kilometertest",
-      "link": "https://www.autoweek.nl/autotests/artikel/zo-komt-de-skoda-fabia-uit-de-100-000-kilometertest/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [
-          "leverbaar"
-        ],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Deze dikke Subaru is een hightech jaren 90 GT, wil je knallen neem dan een Impreza GT Turbo",
-      "link": "https://www.autoweek.nl/autotests/artikel/deze-dikke-subaru-moet-je-zien-als-hightech-jaren-90-gt-wil-je-knallen-neem-dan-een-impreza-gt-turbo/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "EV article kept because no routine-consumer trigger matched",
-      "title": "Slimme Skoda Epiq overtroeft Kia EV2 en geeft Toyota Urban Cruiser het nakijken",
-      "link": "https://www.autoweek.nl/autotests/artikel/slimme-skoda-epiq-overtroeft-kia-ev2-en-geeft-toyota-urban-cruiser-het-nakijken/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "ev2"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "EV article kept because no routine-consumer trigger matched",
-      "title": "Laden moet op een tankbeurt gaan lijken met flitsladen bij BYD's Flash Charger",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/flitsladen-bij-byd/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "byd"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Heimwee naar Saab? Lees hier al onze vergelijkende tests met het legendarische Zweedse merk",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/heimwee-naar-saab-lees-hier-al-onze-vergelijkende-tests-met-het-legendarische-zweedse-merk/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [
-          "faillissement"
-        ],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "EV article kept because no routine-consumer trigger matched",
-      "title": "Zonder V8 heeft de Dodge Charger nog steeds karakter, zelfs als elektrische Daytona",
-      "link": "https://www.autoweek.nl/autotests/artikel/zonder-v8-heeft-de-dodge-charger-nog-steeds-karakter-dat-geldt-voor-de-elektrische-nog-meer-dan-de-v6/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "elektrisch"
-        ],
         "major": [],
         "exceptional": [],
         "boring": [],

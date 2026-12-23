@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23T01:20:52.274063+00:00",
+  "generated_at": "2026-12-23T07:50:18.788196+00:00",
   "sources": [
     {
       "name": "Korea Herald",
       "url": "https://www.koreaherald.com/rss/kh_Kpop",
       "status": "ok",
-      "items": 27
+      "items": 34
     },
     {
       "name": "Music Business Worldwide",
@@ -35,11 +35,59 @@
   "decisions": [
     {
       "source": "Korea Herald",
+      "title": "Kiss of Life to tour Japan in March",
+      "link": "https://www.koreaherald.com/article/10978351",
+      "keep": false,
+      "category": null,
+      "reason": "no meaningful-change event matched"
+    },
+    {
+      "source": "Korea Herald",
+      "title": "Stray Kids' Lee Know to drop solo album before enlistment",
+      "link": "https://www.koreaherald.com/article/10978233",
+      "keep": true,
+      "category": "Comeback / release",
+      "reason": "whitelisted event"
+    },
+    {
+      "source": "Korea Herald",
+      "title": "When a belated hit becomes a new beginning",
+      "link": "https://www.koreaherald.com/article/10977684",
+      "keep": false,
+      "category": null,
+      "reason": "no meaningful-change event matched"
+    },
+    {
+      "source": "Korea Herald",
       "title": "He sings, twerks and films: K-pop cameraman becomes fan favorite",
       "link": "https://www.koreaherald.com/article/10977653",
       "keep": false,
       "category": null,
       "reason": "no meaningful-change event matched"
+    },
+    {
+      "source": "Korea Herald",
+      "title": "Why K-pop agencies are betting on bands",
+      "link": "https://www.koreaherald.com/article/10977621",
+      "keep": false,
+      "category": null,
+      "reason": "no meaningful-change event matched"
+    },
+    {
+      "source": "Korea Herald",
+      "title": "The Boyz’ Sangyeon finds new agency",
+      "link": "https://www.koreaherald.com/article/10977177",
+      "keep": true,
+      "category": "Contract / agency",
+      "reason": "whitelisted event"
+    },
+    {
+      "source": "Korea Herald",
+      "title": "Mamamoo’s Moonbyul to celebrate birthday with single, fan meetup",
+      "link": "https://www.koreaherald.com/article/10977111",
+      "keep": false,
+      "category": null,
+      "reason": "celebrity/lifestyle noise: birthday"
     },
     {
       "source": "Korea Herald",
@@ -53,6 +101,14 @@
       "source": "Korea Herald",
       "title": "Seventeen’s The8 to drop solo music next year: report",
       "link": "https://www.koreaherald.com/article/10976965",
+      "keep": false,
+      "category": null,
+      "reason": "no meaningful-change event matched"
+    },
+    {
+      "source": "Korea Herald",
+      "title": "[K-pop Wrap-up 2026] When K-pop songs found their moment onstage",
+      "link": "https://www.koreaherald.com/article/10976832",
       "keep": false,
       "category": null,
       "reason": "no meaningful-change event matched"
@@ -811,6 +867,14 @@
     },
     {
       "source": "Soompi Celeb",
+      "title": "AtHeart’s Aurora Departs Group Following Health-Related Hiatus",
+      "link": "https://www.soompi.com/article/1899818wpp/athearts-aurora-departs-group-following-health-related-hiatus",
+      "keep": true,
+      "category": "Group / member status",
+      "reason": "whitelisted event"
+    },
+    {
+      "source": "Soompi Celeb",
       "title": "December Actor Brand Reputation Rankings Announced",
       "link": "https://www.soompi.com/article/1899495wpp/december-actor-brand-reputation-rankings-announced-4",
       "keep": false,
@@ -1282,12 +1346,20 @@
       "reason": "routine PR/fandom noise: brand reputation"
     },
     {
-      "source": "Soompi Celeb",
-      "title": "Individual Rookie Idol Brand Reputation Rankings Announced",
-      "link": "https://www.soompi.com/article/1892751wpp/individual-rookie-idol-brand-reputation-rankings-announced",
+      "source": "Yonhap K-pop",
+      "title": "BTS' Jimin earns 1.5 bln Spotify streams with solo track 'Like Crazy'",
+      "link": "https://en.yna.co.kr/view/AEN20261223005300315?section=culture/k-pop",
       "keep": false,
       "category": null,
-      "reason": "routine PR/fandom noise: brand reputation"
+      "reason": "no meaningful-change event matched"
+    },
+    {
+      "source": "Yonhap K-pop",
+      "title": "Stray Kids' Lee Know to drop solo album before enlistment",
+      "link": "https://en.yna.co.kr/view/AEN20261223002900315?section=culture/k-pop",
+      "keep": true,
+      "category": "Comeback / release",
+      "reason": "whitelisted event"
     },
     {
       "source": "Yonhap K-pop",
@@ -1432,25 +1504,17 @@
       "keep": false,
       "category": null,
       "reason": "no meaningful-change event matched"
-    },
-    {
-      "source": "Yonhap K-pop",
-      "title": "BTS tops Billboard's year-end top duo/group chart",
-      "link": "https://en.yna.co.kr/view/AEN20261201001500315?section=culture/k-pop",
-      "keep": false,
-      "category": null,
-      "reason": "routine PR/fandom noise: billboard"
-    },
-    {
-      "source": "Yonhap K-pop",
-      "title": "TXT's 'Perfect Storm' debuts at No. 3 on Billboard 200",
-      "link": "https://en.yna.co.kr/view/AEN20261130003500315?section=culture/k-pop",
-      "keep": false,
-      "category": null,
-      "reason": "routine PR/fandom noise: billboard"
     }
   ],
-  "duplicates": [],
-  "candidate_items": 20,
-  "final_items": 20
+  "duplicates": [
+    {
+      "dropped": "Stray Kids' Lee Know to drop solo album before enlistment",
+      "dropped_source": "Korea Herald",
+      "kept": "Stray Kids' Lee Know to drop solo album before enlistment",
+      "kept_source": "Yonhap K-pop",
+      "category": "Comeback / release"
+    }
+  ],
+  "candidate_items": 24,
+  "final_items": 23
 }

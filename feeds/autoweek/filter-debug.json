@@ -1,10 +1,134 @@
 {
-  "generated_at": "2026-12-23T07:48:59.092508+00:00",
+  "generated_at": "2026-12-23T15:44:33.269760+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
   "kept_items": 22,
   "dropped_items": 3,
   "decisions": [
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Deze Citroën Xantia geeft menig sportauto het nakijken - In het wild",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/deze-citroen-xantia-geeft-menig-sportauto-het-nakijken-in-het-wild/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Toyota krijgt mogelijk vinger in de pap bij Nissan",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/toyota-krijgt-mogelijk-vinger-in-de-pap-bij-nissan/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Brian kocht 'onze' VW ID Buzz, maar heeft hem weer verkocht: 'Liep leeg op het winterverbruik'",
+      "link": "https://www.autoweek.nl/autotests/artikel/brian-kocht-onze-vw-id-buzz-maar-heeft-hem-weer-verkocht-liep-leeg-op-het-winterverbruik/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Dit zijn de goedkoopste nieuwe auto's met vijf sterren bij EuroNCAP",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/dit-zijn-de-goedkoopste-nieuwe-autos-met-vijf-sterren-bij-euroncap/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": [
+          "nieuwe "
+        ]
+      }
+    },
+    {
+      "keep": true,
+      "reason": "EV article kept because no routine-consumer trigger matched",
+      "title": "Tesla's kunnen stroom gaan leveren aan apparaten",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/teslas-kunnen-stroom-gaan-leveren-aan-apparaten/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "tesla"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Deze auto's zijn net te jong om ooit belastingvrij te worden",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/deze-autos-zijn-net-te-jong-om-ooit-belastingvrij-te-worden/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "BMW M2 CS komt mogelijk toch nog met handbak",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/bmw-m2-cs-komt-mogelijk-toch-nog-met-handbak/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Skoda Epiq als '40' nu toch weer wat goedkoper",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/skoda-epiq-als-40-nu-toch-weer-wat-goedkoper/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [
+          "goedkoper",
+          "duurder"
+        ],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Bedrijfsauto's worden veel vaker getroffen door inbraak dan personenauto's",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/bedrijfsautos-worden-veel-vaker-getroffen-door-inbraak-dan-personenautos/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
     {
       "keep": true,
       "reason": "non-EV car news",
@@ -239,134 +363,6 @@
       "matches": {
         "ev": [],
         "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Onderhandelingen EU-regels over CO2-doelen voor auto's klappen",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/onderhandelingen-eu-regels-over-co2-doelen-voor-autos-klappen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [
-          "wetgeving",
-          "europese unie",
-          "eu-regels"
-        ],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Vanafprijs Lancia Gamma flink omlaag met nieuwe accu",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/vanafprijs-lancia-gamma-flink-omlaag-met-nieuwe-accu/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "nieuwe "
-        ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Met dit monster duikt Fernando Alonso het zand in",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/met-dit-monster-duikt-fernando-alonso-het-zand-in/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Mazda CX-5 laat zich van zijn avontuurlijke kant zien",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/mazda-cx-5-laat-zich-van-zijn-avontuurlijke-kant-zien/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Deze leuke klassiekers worden nog nét wegenbelastingvrij",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/deze-leuke-klassiekers-worden-nog-net-wegenbelastingvrij/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Onder deze Audi gaat een belangrijke brandstof-Porsche schuil",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/onder-deze-audi-gaat-een-belangrijke-brandstof-porsche-schuil/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Deelnemers aan kerstlichtjesoptocht krijgen boete van €200 per auto",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/deelnemers-aan-kerstlichtjesoptocht-krijgen-boete-van-e200-per-auto/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Alfa Romeo Tonale voor Italiaanse politie, ondanks eerdere kritiek",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/alfa-romeo-tonale-voor-italiaanse-politie-ondanks-eerdere-kritiek/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "major EV industry/technology news",
-      "title": "Toch nog een Duitse autofabriek die mensen zoekt: Tesla zoekt duizenden werknemers voor Berlijn",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/toch-nog-een-duitse-autofrabriek-die-mensen-zoekt-tesla-zoekt-duizenden-mensen-voor-berlijn/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "tesla"
-        ],
-        "major": [
-          "schrapt",
-          "geschrapt"
-        ],
         "exceptional": [],
         "boring": [],
         "routine_product": []

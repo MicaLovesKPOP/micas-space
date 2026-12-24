@@ -1,10 +1,135 @@
 {
-  "generated_at": "2026-12-24T08:44:43.343068+00:00",
+  "generated_at": "2026-12-24T16:25:07.195097+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
-  "kept_items": 22,
-  "dropped_items": 3,
+  "kept_items": 24,
+  "dropped_items": 1,
   "decisions": [
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Deze Volkswagen Santana is pas net op kenteken gezet - In het Wild",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/deze-volkswagen-santana-is-pas-net-op-kenteken-gezet-in-het-wild/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Wat scoort de Mercedes-AMG SLC 43 van Hennie (63) op de rollenbank?: 'Ik wilde een stapje hogerop'",
+      "link": "https://www.autoweek.nl/autotests/artikel/wat-scoort-de-mercedes-amg-slc-43-van-hennie-63-op-de-rollenbank-ik-wilde-een-stapje-hogerop/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Na de Prelude ook de Celica: beleeft de sportcoupé eindelijk een comeback?",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/na-de-prelude-ook-de-celica-beleeft-de-sportcoupe-eindelijk-een-comeback/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "'De Bende van Nijvel zorgde ervoor dat de politie ook Golf GTI ging rijden'",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/de-bende-van-nijvel-zorgde-ervoor-dat-de-politie-ook-golf-gti-ging-rijden/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Audi mag met volledig zelfrijdende auto's de Autobahn op",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/audi-mag-met-volledig-zelfrijdende-autos-de-autobahn-op/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Toyota Celica keert volgende maand terug na ruim twintig jaar",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/toyota-celica-keert-volgende-maand-terug-na-ruim-twintig-jaar/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [
+          "rally"
+        ],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": false,
+      "reason": "routine EV product/update coverage",
+      "title": "'Nieuwe Nissan GT-R niet elektrisch, maar met bekende V6'",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/nieuwe-nissan-gt-r-niet-elektrisch-maar-met-bekende-v6/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "elektrisch"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": [
+          "nieuwe "
+        ]
+      }
+    },
+    {
+      "keep": true,
+      "reason": "EV article kept because no routine-consumer trigger matched",
+      "title": "Tesla Cybertruck lijkt als occasion wél gewild",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/tesla-cybertruck-lijkt-als-occasion-wel-gewild/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "tesla"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Dit is het verzekeringsrisico als je onder invloed achter het stuur stapt",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/dit-is-het-verzekeringsrisico-als-je-onder-invloed-achter-het-stuur-stapt/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
     {
       "keep": true,
       "reason": "non-EV car news",
@@ -216,150 +341,6 @@
       "reason": "non-EV car news",
       "title": "A7 richting Afsluitdijk dicht wegens betonschade aan brug",
       "link": "https://www.autoweek.nl/autonieuws/artikel/a7-richting-afsluitdijk-dicht-wegens-betonschade-aan-brug/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": false,
-      "reason": "routine EV product/update coverage",
-      "title": "Elektrische Porsche 718 Boxster wordt bijna onthuld",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/elektrische-porsche-718-boxster-wordt-bijna-onthuld/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "elektrisch"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "onthuld"
-        ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "major EV industry/technology news",
-      "title": "Toyota heeft goed nieuws over (solid-state) accu's voor elektrische auto's",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/toyota-heeft-goed-nieuws-over-solid-state-accus-voor-elektrische-autos/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "elektrisch"
-        ],
-        "major": [
-          "solid-state"
-        ],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Stakingen op komst bij Volkswagen in nieuwe jaar",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/stakingen-op-komst-bij-volkswagen-in-nieuwe-jaar/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "nieuwe "
-        ]
-      }
-    },
-    {
-      "keep": false,
-      "reason": "routine EV product/update coverage",
-      "title": "Nieuwe elektrische sedan van Geely is nu al in Europa",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/nieuwe-elektrische-sedan-van-geely-is-nu-al-in-europa/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "elektrisch"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "nieuwe "
-        ]
-      }
-    },
-    {
-      "keep": false,
-      "reason": "routine EV product/update coverage",
-      "title": "BYD zit Opel op de hielen in Nederland",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/byd-zit-opel-op-de-hielen-in-nederland/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "byd"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "in nederland"
-        ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Chinese merken stuwen Europese autoverkopen",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/chinese-merken-stuwen-europese-autoverkopen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [
-          "europese unie"
-        ],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "major EV industry/technology news",
-      "title": "EU en VK stellen regels rond elektrische auto's uit",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/eu-en-vk-stellen-regels-rond-elektrische-autos-uit/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "elektrisch"
-        ],
-        "major": [
-          "europese unie",
-          "importheffing"
-        ],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "EV article kept because no routine-consumer trigger matched",
-      "title": "Geely komt met speciaal voor Europa bedoelde elektrische sedan",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/geely-komt-met-speciaal-voor-europa-bedoelde-elektrische-sedan/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "elektrisch"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Na 456.000 kilometer keuren we de Toyota Yaris van Wietse (28): 'Ik hoop dat hij de apk nog haalt'",
-      "link": "https://www.autoweek.nl/autotests/artikel/na-456-000-kilometer-keuren-we-de-toyota-yaris-van-wietse-28-ik-hoop-dat-hij-de-apk-nog-haalt/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
       "matches": {
         "ev": [],
         "major": [],

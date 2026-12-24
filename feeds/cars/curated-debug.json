@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:17:31.895938+00:00",
+  "generated_at": "2026-12-24T01:52:07.114808+00:00",
   "sources": [
     {
       "name": "AutoWeek core",
@@ -71,6 +71,18 @@
     }
   ],
   "decisions": [
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Word jij de tweede eigenaar van deze 52 jaar oude auto?",
+      "link": "https://www.autoblog.nl/nieuws/deze-occasion-gaat-na-52-jaar-van-eigenaar-verwisselen",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
     {
       "source": "Autoblog",
       "keep": false,
@@ -350,18 +362,6 @@
       }
     },
     {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "BMW-fabriek krijgt een tik, en dit model moet het oplossen",
-      "link": "https://www.autoblog.nl/nieuws/bmw-heeft-een-opvallende-nieuwe-nummer-een-onder-zijn-fabrieken",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
       "source": "PistonHeads PH Heroes",
       "keep": true,
       "reason": "PH Heroes / terugblik",
@@ -608,6 +608,13 @@
       "source": "PistonHeads Six of the Best",
       "keep": true,
       "reason": "Six of the Best",
+      "title": "Bonus Shed Christmas boxset! | Six of the Best",
+      "link": "https://www.pistonheads.com/features/ph-six-of-the-best/bonus-shed-christmas-boxset--six-of-the-best/52054"
+    },
+    {
+      "source": "PistonHeads Six of the Best",
+      "keep": true,
+      "reason": "Six of the Best",
       "title": "Panzer-grade prowess for less | Six of the Best",
       "link": "https://www.pistonheads.com/features/ph-six-of-the-best/panzer-grade-prowess-for-less--six-of-the-best/52017"
     },
@@ -701,13 +708,6 @@
       "reason": "Six of the Best",
       "title": "Pedigree '90s choice | Six of the Best",
       "link": "https://www.pistonheads.com/features/ph-six-of-the-best/pedigree-90s-choice--six-of-the-best/51671"
-    },
-    {
-      "source": "PistonHeads Six of the Best",
-      "keep": true,
-      "reason": "Six of the Best",
-      "title": "Unmissable JDM all-stars | Six of the Best",
-      "link": "https://www.pistonheads.com/features/ph-six-of-the-best/unmissable-jdm-all-stars--six-of-the-best/51644"
     },
     {
       "source": "PistonHeads Shed of the Week",
@@ -1209,6 +1209,46 @@
     {
       "source": "The Autopian",
       "keep": false,
+      "reason": "dagelijks nieuws / geen autofeature",
+      "title": "Wait, You Mean To Tell Me This Nearly New Car Has An Air Conditioner? No Way! COTD",
+      "link": "https://www.theautopian.com/wait-you-mean-to-tell-me-this-nearly-new-car-has-an-air-conditioner-no-way-cotd/"
+    },
+    {
+      "source": "The Autopian",
+      "keep": false,
+      "reason": "geen unieke liefhebbersfeature",
+      "title": "Autopian Membership Is The Perfect Late Christmas Present, And Now We Have A Partnership With The Lane Motor Museum!",
+      "link": "https://www.theautopian.com/autopian-membership-is-the-perfect-late-christmas-present-and-now-we-have-a-partnership-with-the-lane-motor-museum/"
+    },
+    {
+      "source": "The Autopian",
+      "keep": false,
+      "reason": "geen unieke liefhebbersfeature",
+      "title": "Honda Wants To Alert You To Creeps Near You Via AI And Project Their Location Onto Your Car’s Window",
+      "link": "https://www.theautopian.com/honda-wants-to-alert-you-to-creeps-near-you-via-ai-and-project-their-location-onto-your-cars-window/"
+    },
+    {
+      "source": "The Autopian",
+      "keep": false,
+      "reason": "EV-extra",
+      "title": "Harley-Davidson’s Bankrupt Electric Motorcycle Brand Just Kneecapped Its Best Bet For Survival",
+      "link": "https://www.theautopian.com/harley-davidsons-bankrupt-electric-motorcycle-brand-just-kneecapped-its-best-bet-for-survival/",
+      "details": {
+        "ev": [
+          "electric"
+        ]
+      }
+    },
+    {
+      "source": "The Autopian",
+      "keep": false,
+      "reason": "geen unieke liefhebbersfeature",
+      "title": "These Are The Etiquette Rules For Attending Either Happy Honda Days Or Toyotathon Parties",
+      "link": "https://www.theautopian.com/these-are-the-etiquette-rules-for-attending-either-happy-honda-days-or-toyotathon-parties/"
+    },
+    {
+      "source": "The Autopian",
+      "keep": false,
       "reason": "geen unieke liefhebbersfeature",
       "title": "Nissan’s Own College Students Built A 370Z That Looks Like An Ariya",
       "link": "https://www.theautopian.com/nissans-own-college-students-built-a-370z-that-looks-like-an-ariya/"
@@ -1240,46 +1280,6 @@
       "reason": "historie / ontwerp",
       "title": "Help Me Wrap My Head Around This Mysterious VW Turn Signal Mystery",
       "link": "https://www.theautopian.com/help-me-wrap-my-head-around-this-mysterious-vw-turn-signal-mystery/"
-    },
-    {
-      "source": "The Autopian",
-      "keep": false,
-      "reason": "geen unieke liefhebbersfeature",
-      "title": "Here’s How A Plane Parachute Can Save A Pilot’s Life On Their Worst Day, And Why Not All Aircraft Have Them",
-      "link": "https://www.theautopian.com/heres-how-a-plane-parachute-can-save-a-pilots-life-on-their-worst-day-and-why-not-all-aircraft-have-them/"
-    },
-    {
-      "source": "The Autopian",
-      "keep": false,
-      "reason": "geen syndicatie",
-      "title": "",
-      "link": ""
-    },
-    {
-      "source": "The Autopian",
-      "keep": false,
-      "reason": "geen unieke liefhebbersfeature",
-      "title": "NASA Once Modified A Radio-Control Model Tank To Neutralize Explodable Space Shuttle Tires",
-      "link": "https://www.theautopian.com/nasa-once-modified-a-radio-control-model-tank-to-neutralize-explodable-space-shuttle-tires/"
-    },
-    {
-      "source": "The Autopian",
-      "keep": false,
-      "reason": "geen unieke liefhebbersfeature",
-      "title": "There’s A Crazy Fan Theory About The Next Season Of ‘The Gilded Age’ Being About The Development Of Cars And It Makes A Lot Of Sense",
-      "link": "https://www.theautopian.com/theres-a-crazy-fan-theory-about-the-next-season-of-the-gilded-age-being-about-the-development-of-cars-and-it-makes-a-lot-of-sense/"
-    },
-    {
-      "source": "The Autopian",
-      "keep": false,
-      "reason": "EV-extra",
-      "title": "The $30,000 Ford Fathom EV Pickup Is America’s Chance To Prove It Doesn’t Need China",
-      "link": "https://www.theautopian.com/the-30000-ford-fathom-ev-pickup-is-americas-chance-to-prove-it-doesnt-need-china/",
-      "details": {
-        "ev": [
-          "ev"
-        ]
-      }
     }
   ],
   "duplicates": [],

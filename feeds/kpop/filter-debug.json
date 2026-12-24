@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T07:52:05.873646+00:00",
+  "generated_at": "2026-12-24T15:40:20.678049+00:00",
   "sources": [
     {
       "name": "Korea Herald",
       "url": "https://www.koreaherald.com/rss/kh_Kpop",
       "status": "ok",
-      "items": 30
+      "items": 31
     },
     {
       "name": "Music Business Worldwide",
@@ -33,6 +33,14 @@
     }
   ],
   "decisions": [
+    {
+      "source": "Korea Herald",
+      "title": "Lightsum refuses to fade",
+      "link": "https://www.koreaherald.com/article/10980165",
+      "keep": false,
+      "category": null,
+      "reason": "no meaningful-change event matched"
+    },
     {
       "source": "Korea Herald",
       "title": "BTS' Jimin earns 1.5 b Spotify streams with solo track 'Like Crazy'",
@@ -355,6 +363,14 @@
     },
     {
       "source": "Soompi Music",
+      "title": "Stars Rock The Red Carpet At 2026 SBS Gayo Daejeon – Day 1",
+      "link": "https://www.soompi.com/article/1900198wpp/stars-rock-the-red-carpet-at-2026-sbs-gayo-daejeon-day-1",
+      "keep": false,
+      "category": null,
+      "reason": "routine PR/fandom noise: red carpet"
+    },
+    {
+      "source": "Soompi Music",
       "title": "Hearts2Hearts And KiiiKiii Make NME’s “The 50 Best Songs Of 2026” List",
       "link": "https://www.soompi.com/article/1900036wpp/hearts2hearts-and-kiiikiii-make-nmes-the-50-best-songs-of-2026-list",
       "keep": false,
@@ -395,11 +411,11 @@
     },
     {
       "source": "Soompi Music",
-      "title": "Update: Stray Kids’ Lee Know Gears Up For Solo Debut With “KNOW” Timetable",
+      "title": "Update: Stray Kids’ Lee Know Drops Track List And Teaser Images For Solo Debut Album “KNOW”",
       "link": "https://www.soompi.com/article/1899507wpp/watch-stray-kids-lee-know-and-han-ga-in-star-in-trailer-for-his-solo-debut",
-      "keep": true,
-      "category": "Debut / new group",
-      "reason": "whitelisted event"
+      "keep": false,
+      "category": null,
+      "reason": "teaser/rollout post"
     },
     {
       "source": "Soompi Music",
@@ -826,12 +842,20 @@
       "reason": "no meaningful-change event matched"
     },
     {
-      "source": "Soompi Music",
-      "title": "TXT, ATEEZ, Stray Kids, ILLIT, CORTIS, ENHYPEN, P1Harmony, BTS, LNGSHOT, And NewJeans Sweep Top Spots On Billboard World Albums Chart",
-      "link": "https://www.soompi.com/article/1894322wpp/txt-ateez-stray-kids-illit-cortis-enhypen-p1harmony-bts-lngshot-and-newjeans-sweep-top-spots-on-billboard-world-albums-chart",
+      "source": "Soompi Celeb",
+      "title": "Watch: Gabee Announces Marriage And Pregnancy",
+      "link": "https://www.soompi.com/article/1900255wpp/watch-gabee-announces-marriage-and-pregnancy",
       "keep": false,
       "category": null,
-      "reason": "routine PR/fandom noise: billboard, world albums chart"
+      "reason": "celebrity/lifestyle noise: marriage, pregnancy"
+    },
+    {
+      "source": "Soompi Celeb",
+      "title": "Eunha, SinB, And Umji To Resume Activities As VIVIZ + Unveil New Logo",
+      "link": "https://www.soompi.com/article/1900247wpp/eunha-sinb-and-umji-to-resume-activities-as-viviz-unveil-new-logo",
+      "keep": true,
+      "category": "Group / member status",
+      "reason": "whitelisted event"
     },
     {
       "source": "Soompi Celeb",
@@ -1293,22 +1317,6 @@
       "source": "Soompi Celeb",
       "title": "BIGBANG’s G-Dragon’s Agency Denies Rumors Of His Departure",
       "link": "https://www.soompi.com/article/1893538wpp/bigbangs-g-dragons-agency-denies-rumors-of-his-departure",
-      "keep": false,
-      "category": null,
-      "reason": "no meaningful-change event matched"
-    },
-    {
-      "source": "Soompi Celeb",
-      "title": "TWS’s Hanjin To Sit Out 2026 AAA And This Week’s Activities Due To Health Reasons",
-      "link": "https://www.soompi.com/article/1893419wpp/twss-hanjin-to-sit-out-2026-aaa-and-this-weeks-activities-due-to-health-reasons",
-      "keep": false,
-      "category": null,
-      "reason": "no meaningful-change event matched"
-    },
-    {
-      "source": "Soompi Celeb",
-      "title": "Park Bo Gum Warns Against Selling His Flight Or Hotel Information",
-      "link": "https://www.soompi.com/article/1893213wpp/park-bo-gum-warns-against-selling-his-flight-or-hotel-information",
       "keep": false,
       "category": null,
       "reason": "no meaningful-change event matched"

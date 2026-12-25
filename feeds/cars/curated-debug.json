@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:45:43.509227+00:00",
+  "generated_at": "2026-12-25T08:55:42.288776+00:00",
   "sources": [
     {
       "name": "AutoWeek core",
@@ -71,6 +71,36 @@
     }
   ],
   "decisions": [
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Ferrari-specialist doet met Enzo wat de Italianen nooit wilden doen",
+      "link": "https://www.autoblog.nl/nieuws/ferrari-enzo-krijgt-handbak-van-britse-specialist-dk-engineering",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Oldtimerregeling 2027: deze lekkere klassiekers worden wegenbelastingvrij!",
+      "link": "https://www.autoblog.nl/nieuws/oldtimerregeling-2027-deze-klassiekers-worden-wegenbelastingvrij",
+      "details": {
+        "feature": [],
+        "tags": [
+          "oldtimers"
+        ],
+        "news": [
+          "regeling",
+          "belasting",
+          "wegenbelasting"
+        ]
+      }
+    },
     {
       "source": "Autoblog",
       "keep": false,
@@ -329,30 +359,6 @@
         "ev": [
           "elektrisch"
         ]
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "EV-extra",
-      "title": "BMW wil dat je auto 's nachts zelf stiekem op pad gaat",
-      "link": "https://www.autoblog.nl/nieuws/bmw-wil-dat-je-auto-s-nachts-zelf-stiekem-de-deur-uitgaat",
-      "details": {
-        "ev": [
-          "elektrisch"
-        ]
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Je kunt nu door Nederland rijden alsof je in Vice City zit",
-      "link": "https://www.autoblog.nl/nieuws/deze-gta-6-truc-maakt-je-auto-een-stuk-leuker",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
       }
     },
     {
@@ -931,7 +937,7 @@
       "source": "Auto Motor Klassiek",
       "keep": true,
       "reason": "klassieker / youngtimer",
-      "title": "Geen algemene EU-deadline van vijf jaar voor oldtimerrestauraties",
+      "title": "Moet onze klassieker straks verplicht naar de sloop?",
       "link": "https://amklassiek.nl/eu-restauratiedeadline-voor-oldtimers/2026/12/24/"
     },
     {

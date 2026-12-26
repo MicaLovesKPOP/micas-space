@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:43:41.337000+00:00",
+  "generated_at": "2026-12-26T08:34:05.968967+00:00",
   "sources": [
     {
       "name": "AutoWeek core",
@@ -71,6 +71,25 @@
     }
   ],
   "decisions": [
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Martijns BMW M140i krijgt M4-stoelen en nieuwe gesmede velgen!",
+      "link": "https://www.autoblog.nl/video/m4-competition-stoelen-in-een-bmw-1-serie-past-dat",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": true,
+      "reason": "Autoblog mijn auto",
+      "title": "Leesvoer: Mark kocht deze speciale 911 Targa voor een habbekrats!",
+      "link": "https://www.autoblog.nl/nieuws/leesvoer-mark-kocht-deze-speciale-911-targa-voor-een-habbekrats"
+    },
     {
       "source": "Autoblog",
       "keep": false,
@@ -344,25 +363,6 @@
         "ev": [
           "byd",
           "elektrisch"
-        ]
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": true,
-      "reason": "Autoblog jubileum/terugblik",
-      "title": "Koop een zo goed als nieuwe RS6 Avant van 20 jaar oud bij The Collectabels!",
-      "link": "https://www.autoblog.nl/video/deze-audi-rs6-avant-met-bizar-lage-kilometerstand-kan-van-jou-zijn"
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "EV-extra",
-      "title": "Duitse topmerken zakken door het ijs bij betrouwbaarheidsonderzoek",
-      "link": "https://www.autoblog.nl/nieuws/duitse-topmerken-zakken-door-het-ijs-bij-betrouwbaarheidsonderzoek",
-      "details": {
-        "ev": [
-          "ev"
         ]
       }
     },

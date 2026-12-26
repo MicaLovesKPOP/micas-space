@@ -1,10 +1,23 @@
 {
-  "generated_at": "2026-12-26T01:43:30.439162+00:00",
+  "generated_at": "2026-12-26T08:33:54.790458+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
   "kept_items": 24,
   "dropped_items": 1,
   "decisions": [
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "'Veel lagere inruilprijs voor Opel Grandland, Duitse importoccasion bleek ex-schadeauto'",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/veel-lagere-inruilprijs-voor-opel-grandland-omdat-bleek-dat-deze-duitse-importoccasion-schade-heeft-gehad/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
     {
       "keep": true,
       "reason": "non-EV car news",
@@ -332,21 +345,6 @@
         "exceptional": [],
         "boring": [],
         "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Dit is waarom nieuwe auto's je steeds vaker op de vingers tikken: ‘Zijn we doorgeslagen?’",
-      "link": "https://www.autoweek.nl/autotests/artikel/dit-is-waarom-nieuwe-autos-je-steeds-vaker-op-de-vingers-tikken-zijn-we-doorgeslagen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "nieuwe "
-        ]
       }
     }
   ]

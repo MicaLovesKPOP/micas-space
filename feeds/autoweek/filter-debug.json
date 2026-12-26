@@ -1,10 +1,97 @@
 {
-  "generated_at": "2026-12-26T08:33:54.790458+00:00",
+  "generated_at": "2026-12-26T15:14:55.052410+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
-  "kept_items": 24,
-  "dropped_items": 1,
+  "kept_items": 23,
+  "dropped_items": 2,
   "decisions": [
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "'2026 werd het begin van een nieuw tijdperk'",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/2026-werd-het-begin-van-een-nieuw-tijdperk/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "800 kilometer in een carbon kuipje: met de Maserati GT2 Stradale bleven we braaf naast de Ring",
+      "link": "https://www.autoweek.nl/autotests/artikel/800-kilometer-in-een-carbon-kuipje-met-de-maserati-gt2-stradale-bleven-we-braaf-naast-de-nurburgring/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [
+          "nürburgring"
+        ],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "20 jaar C30: opeens konden we een Volvo met een Mini vergelijken",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/20-jaar-c30-opeens-konden-we-een-volvo-met-een-mini-vergelijken/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Geen camper komt zo dicht bij een personenauto als de Mercedes Marco Polo",
+      "link": "https://www.autoweek.nl/autotests/artikel/geen-camper-komt-zo-dicht-bij-een-personenauto-als-de-mercedes-marco-polo/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "EV article kept because no routine-consumer trigger matched",
+      "title": "Met de Polestar 7 telt Polestar lekker door - Vooruitblik",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/met-de-polestar-7-telt-polestar-lekker-door/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "polestar"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": false,
+      "reason": "routine EV consumer/review/charging/range content",
+      "title": "Bij gelijke uitrusting is een BMW iX4 ‘maar’ €2.000 duurder dan de iX3 – Back to basics",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/bij-gelijkte-uitrusting-is-een-bmw-ix4-maar-e2-000-duurder-dan-de-ix3-back-to-basics/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "bmw ix",
+          "ix3"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [
+          "duurder"
+        ],
+        "routine_product": []
+      }
+    },
     {
       "keep": true,
       "reason": "non-EV car news",
@@ -262,89 +349,6 @@
         "routine_product": [
           "nieuwe "
         ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "EV article kept because no routine-consumer trigger matched",
-      "title": "Tesla's kunnen stroom gaan leveren aan apparaten",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/teslas-kunnen-stroom-gaan-leveren-aan-apparaten/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "tesla"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Deze auto's zijn net te jong om ooit belastingvrij te worden",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/deze-autos-zijn-net-te-jong-om-ooit-belastingvrij-te-worden/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "BMW M2 CS komt mogelijk toch nog met handbak",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/bmw-m2-cs-komt-mogelijk-toch-nog-met-handbak/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Skoda Epiq als '40' nu toch weer wat goedkoper",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/skoda-epiq-als-40-nu-toch-weer-wat-goedkoper/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [
-          "goedkoper",
-          "duurder"
-        ],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Bedrijfsauto's worden veel vaker getroffen door inbraak dan personenauto's",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/bedrijfsautos-worden-veel-vaker-getroffen-door-inbraak-dan-personenautos/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Deze acht jaar oude Audi A1 zit nog in het plastic - Liefhebber gezocht",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/deze-acht-jaar-oude-audi-a1-zit-nog-in-het-plastic-liefhebber-gezocht/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
       }
     }
   ]

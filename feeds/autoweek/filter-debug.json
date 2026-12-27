@@ -1,10 +1,25 @@
 {
-  "generated_at": "2026-12-27T02:29:35.331517+00:00",
+  "generated_at": "2026-12-27T09:24:15.088046+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
   "kept_items": 23,
   "dropped_items": 2,
   "decisions": [
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Ford RS-adepten Bjorn en Roy hebben 3 Sierra Cosworths uit 1986: 'Makkelijk 400 pk uit te halen'",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/ford-rs-adepten-bjorn-en-roy-hebben-3-sierra-cosworths-uit-1986-makkelijk-400-pk-uit-te-halen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [
+          "rally"
+        ],
+        "boring": [],
+        "routine_product": []
+      }
+    },
     {
       "keep": true,
       "reason": "non-EV car news",
@@ -334,21 +349,6 @@
         "exceptional": [],
         "boring": [],
         "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Dit zijn de goedkoopste nieuwe auto's met vijf sterren bij EuroNCAP",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/dit-zijn-de-goedkoopste-nieuwe-autos-met-vijf-sterren-bij-euroncap/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "nieuwe "
-        ]
       }
     }
   ]

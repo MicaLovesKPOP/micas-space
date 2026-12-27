@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T02:29:46.136000+00:00",
+  "generated_at": "2026-12-27T09:24:26.362163+00:00",
   "sources": [
     {
       "name": "AutoWeek core",
@@ -71,6 +71,38 @@
     }
   ],
   "decisions": [
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "EV-extra",
+      "title": "Renault-dochtermerk roept EV-rijders op: stop onmiddellijk met rijden!",
+      "link": "https://www.autoblog.nl/nieuws/renault-dochtermerk-roept-ev-rijders-op-stop-onmiddellijk-met-rijden",
+      "details": {
+        "ev": [
+          "elektrisch",
+          "ev"
+        ]
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Politie kent regels niet: CLA-rijdster krijgt boete van 200 euro om bizarre reden",
+      "link": "https://www.autoblog.nl/nieuws/politie-kent-regels-niet-cla-rijdster-krijgt-boete-van-200-euro-om-bizarre-reden",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": true,
+      "reason": "Autoblog #mijnauto",
+      "title": "Ernst-Jan gaf zijn droomauto op voor een Alpine A110 #MijnAuto",
+      "link": "https://www.autoblog.nl/video/liever-een-alpine-a110-dan-een-porsche-911-voor-ernst-jan-mijnauto"
+    },
     {
       "source": "Autoblog",
       "keep": false,
@@ -329,42 +361,6 @@
       "reason": "geen unieke Autoblog-feature",
       "title": "Ook deze bekende volkszanger koopt een dikke BMW",
       "link": "https://www.autoblog.nl/nieuws/ook-deze-bekende-volkszanger-koopt-een-dikke-bmw",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Ford GT die crashte in Dieren is nog belachelijk duur",
-      "link": "https://www.autoblog.nl/nieuws/gecrashte-ford-gt-is-duurste-schadeauto-van-nederland",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Deze automobilist doet iets doms en 15 minuten later iets nog dommers",
-      "link": "https://www.autoblog.nl/nieuws/is-jouw-rijbewijs-ingenomen-doe-vooral-niet-wat-deze-man-deed",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Nog geen kerstcadeau? Deze supercar op Marktplaats heeft perfecte kerstkleuren",
-      "link": "https://www.autoblog.nl/nieuws/nog-geen-kerstcadeau-deze-supercar-op-marktplaats-heeft-perfecte-kerstkleuren",
       "details": {
         "feature": [],
         "tags": [],
@@ -945,6 +941,13 @@
     },
     {
       "source": "Auto Motor Klassiek",
+      "keep": true,
+      "reason": "eigenaarsverhaal",
+      "title": "Volvo Duett (1968): Scandinavische degelijkheid voor Piet en Agnes",
+      "link": "https://amklassiek.nl/volvo-duett/2026/12/27/"
+    },
+    {
+      "source": "Auto Motor Klassiek",
       "keep": false,
       "reason": "geen autofeature",
       "title": "Een zelfgebouwde 500 cc-V8 uit de schuur",
@@ -1153,8 +1156,8 @@
     },
     {
       "source": "Auto Motor Klassiek",
-      "keep": true,
-      "reason": "klassieker / youngtimer",
+      "keep": false,
+      "reason": "bronlimiet",
       "title": "Nissan Sunny (1986-1990). Meerdere modellijnen, één naam voor Europa",
       "link": "https://amklassiek.nl/nissan-sunny-1986-1990-meerdere-modellijnen-een-naam-voor-europa/2026/12/09/"
     },
@@ -1333,6 +1336,6 @@
     }
   ],
   "duplicates": [],
-  "input_items": 73,
-  "output_items": 73
+  "input_items": 74,
+  "output_items": 74
 }

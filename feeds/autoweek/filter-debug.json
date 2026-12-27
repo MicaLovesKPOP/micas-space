@@ -1,10 +1,96 @@
 {
-  "generated_at": "2026-12-27T09:24:15.088046+00:00",
+  "generated_at": "2026-12-27T16:36:26.096154+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
-  "kept_items": 23,
-  "dropped_items": 2,
+  "kept_items": 24,
+  "dropped_items": 1,
   "decisions": [
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "'Wij rijden wél in een ID Polo'",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/wij-rijden-wel-in-een-id-polo/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Hybride SUV's voor de stadsjungle: de Jeep Compass verslaat de Mitsubishi Grandis op dit terrein",
+      "link": "https://www.autoweek.nl/autotests/artikel/hybride-suvs-voor-de-stadsjungle-de-jeep-compass-verslaat-de-mitsubishi-grandis-op-dit-terrein/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Volkswagen ID Buzz-rijders prijzen de ruimte en rijeigenschappen, maar hekelen dode hoek",
+      "link": "https://www.autoweek.nl/autotests/artikel/volkswagen-id-buzz-rijders-prijzen-de-ruimte-en-rijeigenschappen-maar-hebben-ook-last-van-de-dode-hoek/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [
+          "review"
+        ],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "major EV industry/technology news",
+      "title": "Renault waarschuwt voor brandgevaar elektrische Alpine A390",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/renault-waarschuwt-voor-brandgevaar-elektrische-alpine-a390/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "elektrisch"
+        ],
+        "major": [
+          "brandgevaar"
+        ],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Deze diesels waren mijlpalen in hun tijd",
+      "link": "https://www.autoweek.nl/autotests/artikel/deze-diesels-waren-mijlpalen-in-hun-tijd/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Deze BMW 3-serie Coupé met dieselmotor liet Sjoukje (37) een compleet nieuwe wereld ontdekken",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/deze-bmw-3-serie-coupe-met-dieselmotor-liet-sjoukje-37-een-voor-haar-compleet-nieuwe-wereld-ontdekken/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": [
+          "nieuwe "
+        ]
+      }
+    },
     {
       "keep": true,
       "reason": "non-EV car news",
@@ -263,90 +349,6 @@
         "exceptional": [
           "rally"
         ],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": false,
-      "reason": "routine EV product/update coverage",
-      "title": "'Nieuwe Nissan GT-R niet elektrisch, maar met bekende V6'",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/nieuwe-nissan-gt-r-niet-elektrisch-maar-met-bekende-v6/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "elektrisch"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "nieuwe "
-        ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "EV article kept because no routine-consumer trigger matched",
-      "title": "Tesla Cybertruck lijkt als occasion wél gewild",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/tesla-cybertruck-lijkt-als-occasion-wel-gewild/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "tesla"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Dit is het verzekeringsrisico als je onder invloed achter het stuur stapt",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/dit-is-het-verzekeringsrisico-als-je-onder-invloed-achter-het-stuur-stapt/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Deze Citroën Xantia geeft menig sportauto het nakijken - In het wild",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/deze-citroen-xantia-geeft-menig-sportauto-het-nakijken-in-het-wild/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Toyota krijgt mogelijk vinger in de pap bij Nissan",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/toyota-krijgt-mogelijk-vinger-in-de-pap-bij-nissan/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Brian kocht 'onze' VW ID Buzz, maar heeft hem weer verkocht: 'Liep leeg op het winterverbruik'",
-      "link": "https://www.autoweek.nl/autotests/artikel/brian-kocht-onze-vw-id-buzz-maar-heeft-hem-weer-verkocht-liep-leeg-op-het-winterverbruik/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
         "boring": [],
         "routine_product": []
       }

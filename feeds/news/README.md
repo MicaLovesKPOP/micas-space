@@ -1,6 +1,8 @@
 # Reuters World — Mica: consequential developments
 
-The existing subscription URL and original Reuters article GUIDs are unchanged:
+> **Publication interrupted · checked 27 December 2026.** The [published XML](reuters-world.xml) still contains the 13 items from [26 October](https://github.com/MicaLovesKPOP/micas-space/commit/1cd8827d9b1a0b7c07f536d43c35da58abd28fa9). The [27 December build (Amsterdam time)](https://github.com/MicaLovesKPOP/micas-space/actions/runs/52027166808) failed with HTTP 401 before publication. Treat this snapshot as historical. For current reporting, try [Reuters World](https://www.reuters.com/world/) in your browser. If access is unavailable, check another current source.
+
+Keep the existing subscription. Resubscribing cannot refresh the publisher's copy. The feed URL and original Reuters article GUIDs are unchanged.
 
 ```
 https://raw.githubusercontent.com/MicaLovesKPOP/micas-space/main/feeds/news/reuters-world.xml
@@ -62,13 +64,21 @@ without a clear major-development signal can be missed, and unfamiliar wording
 can require new tests/rules. It also cannot recover stories absent from the
 upstream `/world/` sitemap scope. It is not a guarantee of complete world coverage.
 
-`reuters-world-debug.json` records the policy version, source errors, every keep /
-reject decision, duplicate target, rejection totals and selected articles, so
-mistakes can be diagnosed rather than hidden behind a score.
+## Is the feed current?
 
-On a source failure, the workflow fails without publishing a replacement feed or
-resetting state. A successful fetch with zero relevant stories is different:
-recent accepted items remain until they age out, and noise is never used as filler.
+Check the channel's `lastBuildDate` in the [RSS file](reuters-world.xml) alongside `generated_at` in the [published selection record](reuters-world-debug.json). Both use UTC. A quiet news day can produce a fresh build with no new stories. An old build date warrants checking the [workflow history](https://github.com/MicaLovesKPOP/micas-space/actions/workflows/reuters-world-feed.yml), even if the XML still opens.
+
+| What happened? | Where to look |
+| --- | --- |
+| A story is missing from a fresh build | Check the selection record for the candidate, rejection reason or duplicate match. A story absent from the source may have no decision. |
+| Tests passed and the live build failed | Read the failed build step. The [builder](build_reuters_world.py) writes the error to the runner's debug file. The [workflow](../../.github/workflows/reuters-world-feed.yml) skips publication, so the committed record still describes the earlier successful build. |
+| The build succeeded but the feed looks old | Check the publication step and the files on `main` before troubleshooting the reader's cache. |
+
+### Confirming recovery
+
+Preserve the subscription URL and [publication history](reuters-world-state.json). Keep the [selection rules](world_selection.py) unchanged while diagnosing source access. A looser filter cannot fix a failed request.
+
+After a successful publication, verify that both timestamps advanced, the XML item count matches `final_items`, and retained stories kept their GUIDs and original dates. An empty 72-hour window is valid if the source was read successfully and no stories qualified. Update the [feed directory](../../README.md) and the notice above with the verified result and link the publishing commit.
 
 ## Reader migration
 
@@ -85,7 +95,7 @@ python -m unittest discover -s feeds/news/tests -v
 python feeds/news/build_reuters_world.py
 ```
 
-The hourly GitHub Actions workflow runs offline regression tests before publishing
+The workflow is scheduled hourly. It runs offline regression tests before publishing
 RSS, debug output and state together. Tests cover supplied example headlines,
 synthetic important/noise cases, cross-run deduplication, distinct developments,
 persistent timestamps, migration, corrupt state and source failure. Example

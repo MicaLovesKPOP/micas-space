@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T18:55:56.116612+00:00",
+  "generated_at": "2026-12-29T02:20:42.909782+00:00",
   "sources": [
     {
       "name": "AutoWeek core",
@@ -71,6 +71,30 @@
     }
   ],
   "decisions": [
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Wat koop jij als je de loterij hebt gewonnen?",
+      "link": "https://www.autoblog.nl/nieuws/wat-koop-jij-als-je-de-loterij-hebt-gewonnen",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Deze M5 op Marktplaats heeft een trucje",
+      "link": "https://www.autoblog.nl/nieuws/deze-bmw-m5-op-marktplaats-is-niet-zo-duur-aan-de-pomp",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
     {
       "source": "Autoblog",
       "keep": false,
@@ -337,30 +361,6 @@
       "reason": "geen unieke Autoblog-feature",
       "title": "Buitenkansje: koop de enige echte Alfa Romeo Giulia SWB Zagato",
       "link": "https://www.autoblog.nl/nieuws/buitenkansje-koop-de-enige-echte-alfa-romeo-giulia-swb-zagato",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Chinese Defender-kloon breekt door de helft bij opmerkelijke crash",
-      "link": "https://www.autoblog.nl/nieuws/chinese-defender-kloon-breekt-door-de-helft-bij-opmerkelijke-crash",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Koop de beschadigde ex van Rico Verhoeven",
-      "link": "https://www.autoblog.nl/nieuws/ex-van-rico-verhoeven-is-nu-de-goedkoopste-mclaren-720s-van-nederland",
       "details": {
         "feature": [],
         "tags": [],
@@ -831,6 +831,13 @@
       "source": "PistonHeads Spotted",
       "keep": true,
       "reason": "Spotted / Brave Pill",
+      "title": "Ford Mondeo ST220 | Spotted",
+      "link": "https://www.pistonheads.com/regulars/ph-spottedykywt/ford-mondeo-st220--spotted/52052"
+    },
+    {
+      "source": "PistonHeads Spotted",
+      "keep": true,
+      "reason": "Spotted / Brave Pill",
       "title": "Honda S2000 | Spotted",
       "link": "https://www.pistonheads.com/regulars/ph-spottedykywt/honda-s2000--spotted/52057"
     },
@@ -840,13 +847,6 @@
       "reason": "Spotted / Brave Pill",
       "title": "The year that was 2026 | Gavelled!",
       "link": "https://www.pistonheads.com/regulars/ph-spottedykywt/the-year-that-was-2026--gavelled/52056"
-    },
-    {
-      "source": "PistonHeads Spotted",
-      "keep": true,
-      "reason": "Spotted / Brave Pill",
-      "title": "Ford Mondeo ST220 | Spotted",
-      "link": "https://www.pistonheads.com/regulars/ph-spottedykywt/ford-mondeo-st220--spotted/52052"
     },
     {
       "source": "PistonHeads Spotted",
@@ -1276,6 +1276,62 @@
     {
       "source": "The Autopian",
       "keep": false,
+      "reason": "dagelijks nieuws / geen autofeature",
+      "title": "When You Reach For Your F-16’s Ejector Seat And Get Chocolate: COTD",
+      "link": "https://www.theautopian.com/when-you-reach-for-your-f-16s-ejector-seat-and-get-chocolate-cotd/"
+    },
+    {
+      "source": "The Autopian",
+      "keep": false,
+      "reason": "geen unieke liefhebbersfeature",
+      "title": "This Weird Teardrop Camper Has A Built-In Beer Keg Tap, Two Televisions, And As Many Speakers As A Car",
+      "link": "https://www.theautopian.com/this-weird-teardrop-camper-has-a-built-in-beer-keg-tap-two-televisions-and-as-many-speakers-as-a-car/"
+    },
+    {
+      "source": "The Autopian",
+      "keep": false,
+      "reason": "dagelijks nieuws / geen autofeature",
+      "title": "What Car Commercials Actually Made You Want The Car?",
+      "link": "https://www.theautopian.com/what-car-commercials-actually-made-you-want-the-car/"
+    },
+    {
+      "source": "The Autopian",
+      "keep": false,
+      "reason": "EV-extra",
+      "title": "The Best Sub-$15,000 Used Car Might Finally Be A Cheap EV",
+      "link": "https://www.theautopian.com/the-best-sub-15000-used-car-might-finally-be-a-cheap-ev/",
+      "details": {
+        "ev": [
+          "electric",
+          "ev",
+          "tesla"
+        ]
+      }
+    },
+    {
+      "source": "The Autopian",
+      "keep": false,
+      "reason": "geen unieke liefhebbersfeature",
+      "title": "Someone Ordered A Bunch Of Chocolate And Got A Fighter Jet Ejector Seat Component In The Box",
+      "link": "https://www.theautopian.com/someone-ordered-a-bunch-of-chocolate-and-got-a-fighter-jet-ejector-seat-component-in-the-box/"
+    },
+    {
+      "source": "The Autopian",
+      "keep": false,
+      "reason": "geen unieke liefhebbersfeature",
+      "title": "The EPA’s Very Useful Fuel Economy Website Has Been Down For Weeks And No One Will Say Why",
+      "link": "https://www.theautopian.com/the-epas-very-useful-fuel-economy-website-has-been-down-for-weeks-and-no-one-will-say-why/"
+    },
+    {
+      "source": "The Autopian",
+      "keep": false,
+      "reason": "dagelijks nieuws / geen autofeature",
+      "title": "How America’s Chinese Car Ban Might Destroy The Market Of Affordable Motorcycles From China",
+      "link": "https://www.theautopian.com/how-americas-chinese-car-ban-might-destroy-the-market-of-affordable-motorcycles-from-china/"
+    },
+    {
+      "source": "The Autopian",
+      "keep": false,
       "reason": "geen unieke liefhebbersfeature",
       "title": "My BMW i3’s 10-Year-Old Cabin Air Filter Looks Horrible And I Feel Guilty",
       "link": "https://www.theautopian.com/my-bmw-i3s-10-year-old-cabin-air-filter-looks-horrible-and-i-feel-guilty/"
@@ -1299,58 +1355,9 @@
       "reason": "dagelijks nieuws / geen autofeature",
       "title": "The Nissan-Toyota-Honda Love Triangle Just Got Super Awkward",
       "link": "https://www.theautopian.com/the-nissan-toyota-honda-love-triangle-just-got-super-awkward/"
-    },
-    {
-      "source": "The Autopian",
-      "keep": false,
-      "reason": "geen unieke liefhebbersfeature",
-      "title": "This Is The Strangest Vehicle In The Original ‘Rocky’ Movie",
-      "link": "https://www.theautopian.com/this-is-the-strangest-vehicle-in-the-original-rocky-movie/"
-    },
-    {
-      "source": "The Autopian",
-      "keep": false,
-      "reason": "geen unieke liefhebbersfeature",
-      "title": "You Can Buy A Badass F-150 Raptor For Less Than A New Maverick",
-      "link": "https://www.theautopian.com/you-can-buy-a-badass-f-150-raptor-for-less-than-a-new-maverick/"
-    },
-    {
-      "source": "The Autopian",
-      "keep": false,
-      "reason": "geen unieke liefhebbersfeature",
-      "title": "This Must Be The Rarest Chevy Pickup Truck In America",
-      "link": "https://www.theautopian.com/this-must-be-the-rarest-chevy-pickup-truck-in-america/"
-    },
-    {
-      "source": "The Autopian",
-      "keep": false,
-      "reason": "geen syndicatie",
-      "title": "",
-      "link": ""
-    },
-    {
-      "source": "The Autopian",
-      "keep": false,
-      "reason": "geen unieke liefhebbersfeature",
-      "title": "The Autopian Christmas Special: A Director’s Cut Of A 1000 Mile Miracle In A WW2 Jeep I Assembled From Scratch",
-      "link": "https://www.theautopian.com/the-autopian-christmas-special-a-directors-cut-of-a-1000-mile-miracle-in-a-ww2-jeep-i-assembled-from-scratch/"
-    },
-    {
-      "source": "The Autopian",
-      "keep": true,
-      "reason": "historie / ontwerp",
-      "title": "Happy Holidays From The Autopian!",
-      "link": "https://www.theautopian.com/happy-holidays-from-the-autopian/"
-    },
-    {
-      "source": "The Autopian",
-      "keep": false,
-      "reason": "dagelijks nieuws / geen autofeature",
-      "title": "Wait, You Mean To Tell Me This Nearly New Car Has An Air Conditioner? No Way! COTD",
-      "link": "https://www.theautopian.com/wait-you-mean-to-tell-me-this-nearly-new-car-has-an-air-conditioner-no-way-cotd/"
     }
   ],
   "duplicates": [],
-  "input_items": 73,
-  "output_items": 73
+  "input_items": 72,
+  "output_items": 72
 }

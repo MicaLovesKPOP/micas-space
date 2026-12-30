@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-29T22:26:46.594202+00:00",
+  "generated_at": "2026-12-30T02:59:50.498731+00:00",
   "sources": [
     {
       "name": "Korea Herald",
       "url": "https://www.koreaherald.com/rss/kh_Kpop",
       "status": "ok",
-      "items": 28
+      "items": 33
     },
     {
       "name": "Music Business Worldwide",
@@ -33,6 +33,46 @@
     }
   ],
   "decisions": [
+    {
+      "source": "Korea Herald",
+      "title": "TXT leaps back onto Billboard 200",
+      "link": "https://www.koreaherald.com/article/10984058",
+      "keep": false,
+      "category": null,
+      "reason": "routine PR/fandom noise: billboard"
+    },
+    {
+      "source": "Korea Herald",
+      "title": "JYP Entertainment apologizes for recirculating false post on Hyunjin of Stray Kids",
+      "link": "https://www.koreaherald.com/article/10984038",
+      "keep": false,
+      "category": null,
+      "reason": "no meaningful-change event matched"
+    },
+    {
+      "source": "Korea Herald",
+      "title": "Baekhyun, Chen and Xiumin to be removed from Exo lineup in January",
+      "link": "https://www.koreaherald.com/article/10983972",
+      "keep": false,
+      "category": null,
+      "reason": "no meaningful-change event matched"
+    },
+    {
+      "source": "Korea Herald",
+      "title": "Seventeen’s Joshua drops birthday single",
+      "link": "https://www.koreaherald.com/article/10983908",
+      "keep": false,
+      "category": null,
+      "reason": "celebrity/lifestyle noise: birthday"
+    },
+    {
+      "source": "Korea Herald",
+      "title": "BTS’ Jungkook, V hit new Spotify milestones",
+      "link": "https://www.koreaherald.com/article/10983810",
+      "keep": false,
+      "category": null,
+      "reason": "no meaningful-change event matched"
+    },
     {
       "source": "Korea Herald",
       "title": "Karina, BTS' V lead K-pop stars on top 100 faces",
@@ -336,6 +376,22 @@
       "keep": false,
       "category": null,
       "reason": "legal story unrelated to contracts/agency business/artist rights"
+    },
+    {
+      "source": "Soompi Music",
+      "title": "YG Announces Plans To Debut New Boy Group And Girl Group In 2027",
+      "link": "https://www.soompi.com/article/1901436wpp/yg-announces-plans-to-debut-new-boy-group-and-girl-group-in-2027",
+      "keep": true,
+      "category": "Debut / new group",
+      "reason": "whitelisted event"
+    },
+    {
+      "source": "Soompi Music",
+      "title": "Watch: Performances From 2026 Music Bank Global Festival In Japan Day 1",
+      "link": "https://www.soompi.com/article/1901426wpp/watch-performances-from-2026-music-bank-global-festival-in-japan-day-1",
+      "keep": false,
+      "category": null,
+      "reason": "no meaningful-change event matched"
     },
     {
       "source": "Soompi Music",
@@ -802,20 +858,20 @@
       "reason": "no meaningful-change event matched"
     },
     {
-      "source": "Soompi Music",
-      "title": "BESTie, ENHYPEN, ATEEZ, ILLIT, And MEOMURU Top Circle Weekly Charts",
-      "link": "https://www.soompi.com/article/1895800wpp/bestie-enhypen-ateez-illit-and-meomuru-top-circle-weekly-charts",
+      "source": "Soompi Celeb",
+      "title": "SM Entertainment Officially Announces Chen, Baekhyun, And Xiumin’s Departure From EXO",
+      "link": "https://www.soompi.com/article/1901444wpp/sm-entertainment-officially-announces-chen-baekhyun-and-xiumins-departure-from-exo",
       "keep": false,
       "category": null,
-      "reason": "routine PR/fandom noise: weekly chart"
+      "reason": "no meaningful-change event matched"
     },
     {
-      "source": "Soompi Music",
-      "title": "BTS, TWICE, And SEVENTEEN Make Billboard’s Year-End List Of Highest-Grossing Tours",
-      "link": "https://www.soompi.com/article/1895794wpp/bts-twice-and-seventeen-make-billboards-year-end-list-of-highest-grossing-tours",
+      "source": "Soompi Celeb",
+      "title": "December Star Brand Reputation Rankings Announced",
+      "link": "https://www.soompi.com/article/1901432wpp/december-star-brand-reputation-rankings-announced-6",
       "keep": false,
       "category": null,
-      "reason": "routine PR/fandom noise: billboard"
+      "reason": "routine PR/fandom noise: brand reputation"
     },
     {
       "source": "Soompi Celeb",
@@ -1282,17 +1338,9 @@
       "reason": "legal story unrelated to contracts/agency business/artist rights"
     },
     {
-      "source": "Soompi Celeb",
-      "title": "SF9’s Chani Announces Military Enlistment Date",
-      "link": "https://www.soompi.com/article/1895557wpp/sf9s-chani-announces-military-enlistment-date",
-      "keep": false,
-      "category": null,
-      "reason": "routine PR/fandom noise: military enlistment"
-    },
-    {
-      "source": "Soompi Celeb",
-      "title": "KATSEYE’s Sophia Personally Announces Return",
-      "link": "https://www.soompi.com/article/1895442wpp/katseyes-sophia-personally-announces-return",
+      "source": "Yonhap K-pop",
+      "title": "Chen, Baekhyun and Xiumin to leave K-pop boy band EXO",
+      "link": "https://en.yna.co.kr/view/AEN20261230003300315?section=culture/k-pop",
       "keep": false,
       "category": null,
       "reason": "no meaningful-change event matched"
@@ -1448,14 +1496,6 @@
       "keep": false,
       "category": null,
       "reason": "no meaningful-change event matched"
-    },
-    {
-      "source": "Yonhap K-pop",
-      "title": "SM to acquire 74.6 pct stake in High Up Entertainment",
-      "link": "https://en.yna.co.kr/view/AEN20261201012100315?section=culture/k-pop",
-      "keep": true,
-      "category": "Industry / label",
-      "reason": "whitelisted event"
     }
   ],
   "duplicates": [

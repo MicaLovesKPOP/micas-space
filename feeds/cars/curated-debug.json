@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:42:59.937526+00:00",
+  "generated_at": "2026-12-30T11:16:32.613268+00:00",
   "sources": [
     {
       "name": "AutoWeek core",
@@ -71,6 +71,66 @@
     }
   ],
   "decisions": [
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Populaire sluiproute voor Nederlandse vakantiegangers wordt toltunnel!",
+      "link": "https://www.autoblog.nl/nieuws/einde-van-de-gratis-vakantiesluiproute-dit-staat-er-op-de-fernpass-te-gebeuren",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "EV-extra",
+      "title": "FIA-president onthult opmerkelijk dreigement richting Max Verstappen en co",
+      "link": "https://www.autoblog.nl/nieuws/fia-president-onthult-opmerkelijk-dreigement-richting-max-verstappen-en-co",
+      "details": {
+        "ev": [
+          "bev"
+        ]
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "EV-extra",
+      "title": "Geef mij maar nepversnellingen in een elektrische sportauto",
+      "link": "https://www.autoblog.nl/nieuws/nepversnellingen-in-een-elektrische-sportauto-het-werkt",
+      "details": {
+        "ev": [
+          "elektrisch"
+        ]
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Man in gestolen vrachtwagen beukt anderen omver",
+      "link": "https://www.autoblog.nl/video/man-in-gestolen-vrachtwagen-beukt-anderen-omver",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Deze gezins-SUV heeft 430 pk en staat gewoon op Marktplaats",
+      "link": "https://www.autoblog.nl/nieuws/deze-volkswagen-t-roc-op-marktplaats-is-sneller-dan-een-porsche-911",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
     {
       "source": "Autoblog",
       "keep": false,
@@ -299,68 +359,6 @@
         "feature": [],
         "tags": [],
         "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "EV-extra",
-      "title": "Waarom de nieuwe EV-plannen van Renault in Nederland lastig kunnen uitpakken",
-      "link": "https://www.autoblog.nl/nieuws/waarom-de-nieuwe-ev-plannen-van-renault-in-nederland-lastig-kunnen-uitpakken",
-      "details": {
-        "ev": [
-          "electric",
-          "elektrisch",
-          "ev"
-        ]
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Wat koop jij als je de loterij hebt gewonnen?",
-      "link": "https://www.autoblog.nl/nieuws/wat-koop-jij-als-je-de-loterij-hebt-gewonnen",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Deze M5 op Marktplaats heeft een trucje",
-      "link": "https://www.autoblog.nl/nieuws/deze-bmw-m5-op-marktplaats-is-niet-zo-duur-aan-de-pomp",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "EV-extra",
-      "title": "Tesla troeft BMW met gigantische accu af tijdens monstertrip",
-      "link": "https://www.autoblog.nl/nieuws/tesla-zet-veel-duurdere-bmw-te-kijk",
-      "details": {
-        "ev": [
-          "tesla"
-        ]
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "EV-extra",
-      "title": "Dit veelgehoorde argument tegen de EV gaat steeds minder op",
-      "link": "https://www.autoblog.nl/nieuws/dit-veelgehoorde-argument-tegen-de-ev-gaat-steeds-minder-op",
-      "details": {
-        "ev": [
-          "ev"
-        ]
       }
     },
     {
@@ -939,6 +937,20 @@
       "source": "Auto Motor Klassiek",
       "keep": false,
       "reason": "geen autofeature",
+      "title": "De wintertip: koop NU!",
+      "link": "https://amklassiek.nl/de-wintertip-koop-nu/2026/12/30/"
+    },
+    {
+      "source": "Auto Motor Klassiek",
+      "keep": true,
+      "reason": "klassieke techniek",
+      "title": "Klassieker klaar voor het voorjaar? Werk kleine lakschade bij",
+      "link": "https://amklassiek.nl/lakschade-klassieker-bijwerken/2026/12/30/"
+    },
+    {
+      "source": "Auto Motor Klassiek",
+      "keep": false,
+      "reason": "geen autofeature",
       "title": "Mijn klassieker van het jaar 2026. Méér dan nostalgie",
       "link": "https://amklassiek.nl/mijn-klassieker-van-het-jaar-2026-meer-dan-nostalgie/2026/12/29/"
     },
@@ -1159,8 +1171,8 @@
     },
     {
       "source": "Auto Motor Klassiek",
-      "keep": true,
-      "reason": "eigenaarsverhaal",
+      "keep": false,
+      "reason": "bronlimiet",
       "title": "Renault 4 GTL (1986) en Simca 1000 S (1966): de kunst van de herinnering voor Jippe",
       "link": "https://amklassiek.nl/renault-4-gtl/2026/12/13/"
     },
@@ -1261,13 +1273,6 @@
       "reason": "geen autofeature",
       "title": "TOCA 2. Het PlayStationgeluk van toen.",
       "link": "https://amklassiek.nl/toca-2-het-playstationgeluk-van-toen/2026/12/01/"
-    },
-    {
-      "source": "Auto Motor Klassiek",
-      "keep": false,
-      "reason": "bronlimiet",
-      "title": "Peugeot 305 GL Break (1980): zin in een kennismakingsdate?",
-      "link": "https://amklassiek.nl/peugeot-305-gl/2026/11/30/"
     },
     {
       "source": "The Autopian",

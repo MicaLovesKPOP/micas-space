@@ -1,10 +1,53 @@
 {
-  "generated_at": "2026-12-30T03:42:49.313731+00:00",
+  "generated_at": "2026-12-30T11:16:21.731812+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
   "kept_items": 25,
   "dropped_items": 0,
   "decisions": [
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Dacia Striker: meer keuze, vooral bij goedkoopste aandrijflijn",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/dacia-striker-meer-keuze-vooral-bij-goedkoopste-aandrijflijn/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "EV article kept because no routine-consumer trigger matched",
+      "title": "Toezichthouder VS onderzoekt miljoenen Tesla's om deurgrepen",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/toezichthouder-vs-onderzoekt-miljoenen-teslas-om-deurgrepen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "tesla"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Gedupeerde Ford Kuga-eigenaren opgeroepen zich te melden",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/gedupeerde-ford-kuga-eigenaren-opgeroepen-zich-te-melden/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [
+          "private lease"
+        ],
+        "routine_product": []
+      }
+    },
     {
       "keep": true,
       "reason": "non-EV car news",
@@ -299,49 +342,6 @@
       "reason": "non-EV car news",
       "title": "Deze diesels waren mijlpalen in hun tijd",
       "link": "https://www.autoweek.nl/autotests/artikel/deze-diesels-waren-mijlpalen-in-hun-tijd/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Deze BMW 3-serie Coupé met dieselmotor liet Sjoukje (37) een compleet nieuwe wereld ontdekken",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/deze-bmw-3-serie-coupe-met-dieselmotor-liet-sjoukje-37-een-voor-haar-compleet-nieuwe-wereld-ontdekken/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": [
-          "nieuwe "
-        ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Ford RS-adepten Bjorn en Roy hebben 3 Sierra Cosworths uit 1986: 'Makkelijk 400 pk uit te halen'",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/ford-rs-adepten-bjorn-en-roy-hebben-3-sierra-cosworths-uit-1986-makkelijk-400-pk-uit-te-halen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [
-          "rally"
-        ],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "'2026 werd het begin van een nieuw tijdperk'",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/2026-werd-het-begin-van-een-nieuw-tijdperk/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
       "matches": {
         "ev": [],
         "major": [],

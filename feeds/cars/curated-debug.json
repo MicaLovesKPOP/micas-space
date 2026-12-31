@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:42:12.420172+00:00",
+  "generated_at": "2026-12-31T00:02:59.651539+00:00",
   "sources": [
     {
       "name": "AutoWeek core",
@@ -71,6 +71,30 @@
     }
   ],
   "decisions": [
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Deze auto is in Nederland 2 keer zo duur als in zijn thuisland",
+      "link": "https://www.autoblog.nl/nieuws/deze-auto-is-in-nederland-2-keer-zo-duur-als-in-zijn-thuisland",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Deze V12 is écht van een oud vrouwtje geweest",
+      "link": "https://www.autoblog.nl/nieuws/deze-heerlijke-v12-werd-jarenlang-niet-aangeraakt",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
     {
       "source": "Autoblog",
       "keep": false,
@@ -332,31 +356,6 @@
         "feature": [],
         "tags": [],
         "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Porsche komt volgend jaar met drie bizarre nieuwe 911's",
-      "link": "https://www.autoblog.nl/nieuws/porsche-brengt-een-legendarische-911-terug-en-heeft-meer-verrassingen",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "EV-extra",
-      "title": "Bijna alle exemplaren van deze dure EV moeten terug naar de dealer!",
-      "link": "https://www.autoblog.nl/nieuws/bijna-alle-exemplaren-van-deze-dure-ev-moeten-terug-naar-de-dealer",
-      "details": {
-        "ev": [
-          "ev",
-          "lucid"
-        ]
       }
     },
     {
@@ -1282,6 +1281,34 @@
     {
       "source": "The Autopian",
       "keep": false,
+      "reason": "geen unieke liefhebbersfeature",
+      "title": "Toyota Seems To Be Teasing A New Previa And They Best Not Be Playing With Us",
+      "link": "https://www.theautopian.com/toyota-seems-to-be-teasing-a-new-previa-and-they-best-not-be-playing-with-us/"
+    },
+    {
+      "source": "The Autopian",
+      "keep": true,
+      "reason": "autotechniek / project",
+      "title": "This Completely Reworked Fiat Panda Is A Restomod For The Rest Of Us",
+      "link": "https://www.theautopian.com/this-completely-reworked-fiat-panda-is-a-restomod-for-the-rest-of-us/"
+    },
+    {
+      "source": "The Autopian",
+      "keep": false,
+      "reason": "geen unieke liefhebbersfeature",
+      "title": "The U.S. Just Eliminated Limp Mode Requirements For Running A Diesel Truck With A Broken DEF System",
+      "link": "https://www.theautopian.com/the-u-s-just-eliminated-limp-mode-requirements-for-running-a-diesel-truck-with-a-broken-def-system/"
+    },
+    {
+      "source": "The Autopian",
+      "keep": false,
+      "reason": "geen unieke liefhebbersfeature",
+      "title": "I’m Giving Away The Jeep Project I’ve Been Planning For 5 Years Because Sometimes Dreams Change",
+      "link": "https://www.theautopian.com/im-giving-away-the-jeep-project-ive-been-planning-for-5-years-because-sometimes-dreams-change/"
+    },
+    {
+      "source": "The Autopian",
+      "keep": false,
       "reason": "dagelijks nieuws / geen autofeature",
       "title": "Which Cars Have The Strangest Interiors?",
       "link": "https://www.theautopian.com/which-cars-have-the-strangest-interiors/"
@@ -1325,42 +1352,9 @@
       "reason": "geen unieke liefhebbersfeature",
       "title": "Our First Autopian Member Car Has Been Posted To Cars & Bids And It’s A Doozy",
       "link": "https://www.theautopian.com/our-first-autopian-member-car-has-been-posted-to-cars-bids-and-its-a-doozy/"
-    },
-    {
-      "source": "The Autopian",
-      "keep": false,
-      "reason": "geen unieke liefhebbersfeature",
-      "title": "This Shop Is Figuring Out How To Make Your Broken Early Porsche Cayenne Reliable With LS V8 Power",
-      "link": "https://www.theautopian.com/this-shop-is-figuring-out-how-to-make-your-broken-early-porsche-cayenne-reliable-with-ls-v8-power/"
-    },
-    {
-      "source": "The Autopian",
-      "keep": false,
-      "reason": "geen unieke liefhebbersfeature",
-      "title": "This Amsterdam Art Collective Is Doing More For Taillight Art Than Anyone Else On The Planet",
-      "link": "https://www.theautopian.com/this-amsterdam-art-collective-is-doing-more-for-taillight-art-than-anyone-else-on-the-planet/"
-    },
-    {
-      "source": "The Autopian",
-      "keep": false,
-      "reason": "EV-extra",
-      "title": "Is There A Car You’d Be Embarrassed To Be Seen Driving?",
-      "link": "https://www.theautopian.com/is-there-a-car-youd-be-embarrassed-to-be-seen-driving/",
-      "details": {
-        "ev": [
-          "tesla"
-        ]
-      }
-    },
-    {
-      "source": "The Autopian",
-      "keep": false,
-      "reason": "geen unieke liefhebbersfeature",
-      "title": "Fastbacks With Trunks Make No Damn Sense",
-      "link": "https://www.theautopian.com/fastbacks-with-trunks-make-no-damn-sense/"
     }
   ],
   "duplicates": [],
-  "input_items": 75,
-  "output_items": 75
+  "input_items": 76,
+  "output_items": 76
 }

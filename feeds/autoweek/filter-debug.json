@@ -1,10 +1,77 @@
 {
-  "generated_at": "2027-01-01T09:39:58.753434+00:00",
+  "generated_at": "2027-01-01T17:42:53.975063+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
   "kept_items": 25,
   "dropped_items": 0,
   "decisions": [
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "'2027 wordt een keigaaf jaar met die kleintjes'",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/2027-wordt-een-keigaaf-jaar-met-die-kleintjes/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Giga-groei bij Chinese merken, maar Skoda, Ford en Hyundai vangen enorme klappen",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/giga-groei-bij-chinese-merken-maar-skoda-ford-en-hyundai-vangen-enorme-klappen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Hiernaar kijkt AutoWeek-redactie uit in 2027",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/hiernaar-kijkt-autoweek-redactie-uit-in-2027/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "EV article kept because no routine-consumer trigger matched",
+      "title": "Tesla Model Y is de populairste auto van Nederland, maar Kia slaat Tesla om de oren",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/tesla-model-y-is-de-populairste-auto-van-nederland-maar-kia-slaat-tesla-om-de-oren/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "tesla"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Dit wordt het jaar van de Audi A2: maar eerst superzuinig over de A2 met de oude A2",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/dit-wordt-het-jaar-van-de-audi-a2-maar-eerst-superzuinig-over-de-a2-met-de-oude-a2/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
     {
       "keep": true,
       "reason": "non-EV car news",
@@ -270,75 +337,6 @@
       "reason": "non-EV car news",
       "title": "Dacia Striker: meer keuze, vooral bij goedkoopste aandrijflijn",
       "link": "https://www.autoweek.nl/autonieuws/artikel/dacia-striker-meer-keuze-vooral-bij-goedkoopste-aandrijflijn/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "EV article kept because no routine-consumer trigger matched",
-      "title": "Toezichthouder VS onderzoekt miljoenen Tesla's om deurgrepen",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/toezichthouder-vs-onderzoekt-miljoenen-teslas-om-deurgrepen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [
-          "tesla"
-        ],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Gedupeerde Ford Kuga-eigenaren opgeroepen zich te melden",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/gedupeerde-ford-kuga-eigenaren-opgeroepen-zich-te-melden/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [
-          "private lease"
-        ],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Deze Citroën BX kwam op 42-jarige leeftijd deze kant op - In het wild",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/deze-citroen-bx-kwam-op-42-jarige-leeftijd-deze-kant-op-in-het-wild/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "'Wanneer gaan we de eindejaarsvideo nou eens in de zomer opnemen?'",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/wanneer-gaan-we-de-eindejaarsvideo-nou-eens-in-de-zomer-opnemen/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Deze immens populaire Volvo koop je nu al voor 15 mille",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/deze-immens-populaire-volvo-koop-je-nu-al-voor-15-mille/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
       "matches": {
         "ev": [],
         "major": [],

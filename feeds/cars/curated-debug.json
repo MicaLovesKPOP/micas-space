@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:01:51.460802+00:00",
+  "generated_at": "2027-01-01T01:52:53.324059+00:00",
   "sources": [
     {
       "name": "AutoWeek core",
@@ -71,6 +71,18 @@
     }
   ],
   "decisions": [
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Autoblog wenst je een gelukkig 2027!",
+      "link": "https://www.autoblog.nl/nieuws/autoblog-wenst-je-een-gelukkig-2027",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
     {
       "source": "Autoblog",
       "keep": false,
@@ -343,18 +355,6 @@
       "reason": "geen unieke Autoblog-feature",
       "title": "Dit is de coolste stationwagen die je vandaag gaat zien",
       "link": "https://www.autoblog.nl/nieuws/dit-is-de-coolste-stationwagen-die-je-vandaag-gaat-zien",
-      "details": {
-        "feature": [],
-        "tags": [],
-        "news": []
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "geen unieke Autoblog-feature",
-      "title": "Deze auto is in Nederland 2 keer zo duur als in zijn thuisland",
-      "link": "https://www.autoblog.nl/nieuws/deze-auto-is-in-nederland-2-keer-zo-duur-als-in-zijn-thuisland",
       "details": {
         "feature": [],
         "tags": [],
@@ -1291,6 +1291,20 @@
     {
       "source": "The Autopian",
       "keep": false,
+      "reason": "geen unieke liefhebbersfeature",
+      "title": "I’m Obsessed With Buying Pieces Of Scrapped Airplane Fuselages, Here Are The Coolest Ones I’ve Found Over The Years",
+      "link": "https://www.theautopian.com/im-obsessed-with-buying-pieces-of-scrapped-airplane-fuselages-here-are-the-coolest-ones-ive-found-over-the-years/"
+    },
+    {
+      "source": "The Autopian",
+      "keep": false,
+      "reason": "geen unieke liefhebbersfeature",
+      "title": "These Are The Autopian’s Best Stories of 2026, According To Vibes, I Guess",
+      "link": "https://www.theautopian.com/these-are-the-autopians-best-stories-of-2026-according-to-vibes-i-guess/"
+    },
+    {
+      "source": "The Autopian",
+      "keep": false,
       "reason": "EV-extra",
       "title": "The Old Fiat 500e Is A ‘Compliance Car’ That’s Also Amazing To Drive In The City",
       "link": "https://www.theautopian.com/the-old-fiat-500e-may-be-a-compliance-car-but-its-also-an-amazing-car-to-drive-in-the-city/",
@@ -1363,23 +1377,9 @@
           "electric"
         ]
       }
-    },
-    {
-      "source": "The Autopian",
-      "keep": false,
-      "reason": "geen unieke liefhebbersfeature",
-      "title": "Toyota Seems To Be Teasing A New Previa And They Best Not Be Playing With Us",
-      "link": "https://www.theautopian.com/toyota-seems-to-be-teasing-a-new-previa-and-they-best-not-be-playing-with-us/"
-    },
-    {
-      "source": "The Autopian",
-      "keep": true,
-      "reason": "autotechniek / project",
-      "title": "This Completely Reworked Fiat Panda Is A Restomod For The Rest Of Us",
-      "link": "https://www.theautopian.com/this-completely-reworked-fiat-panda-is-a-restomod-for-the-rest-of-us/"
     }
   ],
   "duplicates": [],
-  "input_items": 76,
-  "output_items": 76
+  "input_items": 75,
+  "output_items": 75
 }

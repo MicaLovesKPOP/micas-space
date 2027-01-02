@@ -1,10 +1,102 @@
 {
-  "generated_at": "2027-01-02T10:47:45.370772+00:00",
+  "generated_at": "2027-01-02T17:22:15.537891+00:00",
   "source": "https://www.autoweek.nl/rss",
   "source_items": 25,
-  "kept_items": 25,
-  "dropped_items": 0,
+  "kept_items": 24,
+  "dropped_items": 1,
   "decisions": [
+    {
+      "keep": true,
+      "reason": "EV article kept because no routine-consumer trigger matched",
+      "title": "De Lotus Eletre is bizar sportief voor zijn formaat, maar stalgenoot Polestar 3 betere allrounder",
+      "link": "https://www.autoweek.nl/autotests/artikel/de-lotus-eletre-is-bizar-sportief-voor-zijn-formaat-maar-stalgenoot-polestar-3-blijkt-een-betere-allrounder/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "polestar"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "De Lotus Cortina was de Ford Sierra Cosworth van zijn tijd",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/de-lotus-cortina-was-de-ford-sierra-cosworth-van-zijn-tijd/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [
+          "rally"
+        ],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Deze autoreclames zouden nu niet meer kunnen, maar pin-ups zijn zo oud als de autobranche zelf",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/nu-kan-het-niet-meer-maar-pin-ups-zijn-zo-oud-als-de-autobranche-zelf/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": []
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Ook al kost goedkoopste BMW dik €45.000, het merk eindigt steevast in Nederlandse top 5",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/ook-al-kost-goedkoopste-bmw-dik-e45-000-het-merk-eindigt-steevast-in-nederlandse-top-5/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [
+          "marktaandeel"
+        ],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": [
+          "in nederland"
+        ]
+      }
+    },
+    {
+      "keep": false,
+      "reason": "routine EV product/update coverage",
+      "title": "Dit zijn de populairste tweedehands auto's in Nederland: Tesla Model Y is geen winnaar",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/dit-zijn-de-meest-verkochte-occasions-in-nederland/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [
+          "tesla"
+        ],
+        "major": [],
+        "exceptional": [],
+        "boring": [],
+        "routine_product": [
+          "in nederland"
+        ]
+      }
+    },
+    {
+      "keep": true,
+      "reason": "non-EV car news",
+      "title": "Robin (52) kan niet kiezen, dus heeft hij twee Opels Kadett Coupé",
+      "link": "https://www.autoweek.nl/autonieuws/artikel/robin-52-kan-niet-kiezen-dus-heeft-twee-opels-kadett-coupe/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
+      "matches": {
+        "ev": [],
+        "major": [],
+        "exceptional": [],
+        "boring": [
+          "goedkoper"
+        ],
+        "routine_product": []
+      }
+    },
     {
       "keep": true,
       "reason": "non-EV car news",
@@ -260,89 +352,6 @@
         "routine_product": [
           "nieuwe "
         ]
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Vuurwerkschade aan auto’s bijna verdrievoudigd, maar schadelast daalt: hoe kan dat?",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/vuurwerkschade-aan-autos-bijna-verdrievoudigd-maar-schadelast-daalt-hoe-kan-dat/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [
-          "verbod"
-        ],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Trump bekrachtigt verbod op Chinese auto's in VS tot 2042",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/trump-bekrachtigt-verbod-op-chinese-autos-in-vs-tot-2042/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [
-          "verbod",
-          "wetgeving"
-        ],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Dertienduizend paardenkrachten bulderend op onze rollenbank in 2026",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/dertienduizend-paardekrachten-bulderend-op-onze-rollenbank-in-2026/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Deze opmerkelijke auto komt uit Oekraïne - In het wild",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/deze-opmerkelijke-auto-komt-uit-oekraine-in-het-wild/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "'Passie voor occasions bestaat echt'",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/eindejaarsvideo-passie-voor-occasions-bestaat-echt/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
-      }
-    },
-    {
-      "keep": true,
-      "reason": "non-EV car news",
-      "title": "Na Toyota wil nu ook Honda mogelijk nauwere banden met Nissan",
-      "link": "https://www.autoweek.nl/autonieuws/artikel/na-toyota-wil-nu-ook-honda-mogelijk-nauwere-banden-met-nissan/?utm_source=rss&utm_medium=rssdefault&utm_campaign=rss",
-      "matches": {
-        "ev": [],
-        "major": [],
-        "exceptional": [],
-        "boring": [],
-        "routine_product": []
       }
     }
   ]

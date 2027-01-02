@@ -1,11 +1,11 @@
 {
-  "generated_at": "2027-01-02T10:47:56.045555+00:00",
+  "generated_at": "2027-01-02T17:22:26.803321+00:00",
   "sources": [
     {
       "name": "AutoWeek core",
       "url": "/home/runner/work/micas-space/micas-space/feeds/autoweek/autoweek-filtered.xml",
       "status": "ok",
-      "items": 25
+      "items": 24
     },
     {
       "name": "Autoblog",
@@ -71,6 +71,18 @@
     }
   ],
   "decisions": [
+    {
+      "source": "Autoblog",
+      "keep": false,
+      "reason": "geen unieke Autoblog-feature",
+      "title": "Dit legendarische rallykanon is gloednieuw en kan van jou zijn",
+      "link": "https://www.autoblog.nl/nieuws/dit-legendarische-rallykanon-is-gloednieuw-en-kan-van-jou-zijn",
+      "details": {
+        "feature": [],
+        "tags": [],
+        "news": []
+      }
+    },
     {
       "source": "Autoblog",
       "keep": false,
@@ -339,18 +351,6 @@
         "tags": [],
         "news": [
           "motie"
-        ]
-      }
-    },
-    {
-      "source": "Autoblog",
-      "keep": false,
-      "reason": "EV-extra",
-      "title": "Protesterende Duitsers vervangen 30-bord voor 80-borden",
-      "link": "https://www.autoblog.nl/nieuws/duitsers-maken-van-30-borden-stiekem-80-borden",
-      "details": {
-        "ev": [
-          "bev"
         ]
       }
     },
@@ -936,6 +936,13 @@
     {
       "source": "Auto Motor Klassiek",
       "keep": false,
+      "reason": "dagelijks/politiek/veilingnieuws",
+      "title": "Milieuzone Eindhoven: belastingvrije diesel mag niet altijd naar binnen",
+      "link": "https://amklassiek.nl/milieuzone-eindhoven/2027/01/02/"
+    },
+    {
+      "source": "Auto Motor Klassiek",
+      "keep": false,
       "reason": "geen unieke liefhebbersfeature",
       "title": "Alfa Romeo Giulietta (116). Prachtmodel op weg naar de vijftigste verjaardag",
       "link": "https://amklassiek.nl/alfa-romeo-giulietta-116-op-weg-naar-de-vijftigste-verjaardag/2027/01/01/"
@@ -1375,6 +1382,6 @@
     }
   ],
   "duplicates": [],
-  "input_items": 76,
-  "output_items": 76
+  "input_items": 75,
+  "output_items": 75
 }
